@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T21:07:53",
+  "generated_at": "2026-12-25T23:00:14",
   "passed": true,
   "baseline": {
-    "article_pages": 14,
+    "article_pages": 15,
     "amazon_specific_pages": 0,
     "amazon_fallback_pages": 0,
     "ebay_specific_pages": 0,
@@ -57,6 +57,12 @@
         "ebay_fallback": false
       },
       "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
@@ -193,7 +199,7 @@
       }
     }
   },
-  "shared_pages_compared": 14,
+  "shared_pages_compared": 15,
   "regressions": [],
   "commerce_intent": false,
   "commerce_intent_reason": "brief_excludes_commerce: Affiliate sales pitches or single-brand marketing",

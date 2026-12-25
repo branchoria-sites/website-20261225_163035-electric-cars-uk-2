@@ -64,7 +64,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -337,12 +337,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -406,6 +406,8 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
+date: '2026-12-25 21:02:44'
+last_modified_at: '2026-12-25 21:02:44'
 parent_title: UK Electric Cars Guide 2026
 parent_permalink: /uk-electric-cars-in-2026-new-vs-used/
 parent_nav_short_title: UK Electric Cars Guide 2026
@@ -530,8 +532,6 @@ next_link:
   permalink: /sources-and-verification/
   short_title: Sources and verification
   heading_title: Sources, official data and how to verify claims
-date: '2026-12-25 21:02:44'
-last_modified_at: '2026-12-25 21:02:44'
 header:
   og_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948-overview-social-04abd03a9c.jpg
   preview_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948-overview.webp
@@ -549,9 +549,8 @@ overview_data:
   - Charge off-peak where you can. Ultra-rapid off-peak averaged 45p/kWh in the AA’s December report, against higher peak rates, and adding 80% could cost under £20.
   - Do not charge to 100% on a rapid charger unless you need it. Charging slows at high states of charge and ties up a costly charger; most long trips need only enough to reach the next stop or home.
   - Prefer destination and on-street chargers when you are parked for hours. Standard and standard-plus chargers averaged 54p/kWh in November 2026, well below the rapid average of 83p/kWh.
-  - Keep home charging for routine miles. Public charging averaged about 3.5 times home charging in fleet data. Even the standard home price cap is cheaper per kWh than the average rapid charger.
-  summary: Public charging in the UK in 2026 is fast, plentiful and increasingly expensive relative to charging at home. Zapmap’s November 2026 price index put the weighted average pay-as-you-go price at 83p/kWh on rapid and ultra-rapid chargers and 54p/kWh on slower standard and standard-plus chargers, based on usage data covering around 75% of UK public chargers and about three million sessions a month. At those rates, rapid…
-  intro: Public charging in the UK in 2026 is fast, plentiful and increasingly expensive relative to charging at home. Zapmap’s November 2026 price index put the weighted average pay-as-you-go price at 83p/kWh on rapid and ultra-rapid chargers and 54p/kWh on slower standard and standard-plus chargers, based on usage data covering around 75% of UK public chargers and about three million sessions a month. At those rates, rapid…
+  summary: Public charging in the UK in 2026 is fast, plentiful and increasingly expensive relative to charging at home. Zapmap’s November 2026 price index put the weighted average pay-as-you-go price at 83p/kWh on rapid and ultra-rapid chargers and 54p/kWh on slower standard and standard-plus chargers, based on usage data covering around 75% of UK public chargers and about three million sessions a month.
+  intro: Public charging in the UK in 2026 is fast, plentiful and increasingly expensive relative to charging at home. Zapmap’s November 2026 price index put the weighted average pay-as-you-go price at 83p/kWh on rapid and ultra-rapid chargers and 54p/kWh on slower standard and standard-plus chargers, based on usage data covering around 75% of UK public chargers and about three million sessions a month.
   heading: 'Public charging costs on the road in 2026: rapid, ultra rapid and destination charging'
 source_count: 12
 decision_summary:
@@ -567,13 +566,13 @@ decision_summary:
   - A rapid charger at 82p/kWh cost about 17.8p a mile in a Kia EV3, close to 17.5p a mile for a 40mpg petrol car [2].
   - Public charging carries 20% VAT, while home electricity was zero-rated from 1 October 2026 to 30 June 2027 [2].
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=14 grounding=retrieved citations=from-retrieved-sources -->
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948-overview.webp" | relative_url }}" alt="Overview image for Public charging costs" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948-overview.webp" | relative_url }}" alt="An explainer page for UK electric car drivers that answers what public charging costs in 2026 for slow, fast, rapid and ultra-rapid chargers, how membership..." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">An explainer page for UK electric car drivers that answers what public charging costs in 2026 for slow, fast, rapid and ultra-rapid chargers, how membership...</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -591,7 +590,7 @@ Public charging in the UK in 2026 is fast, plentiful and increasingly expensive 
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>
-<li><a href="{{ '/electric-car-glossary-key-terms-units/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Electric car glossary: key terms, units and standards</span></a></li>
+<li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
 <li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
 <li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
 <li><a href="{{ '/home-charging-costs-and-the-cheapest/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Home charging and tariffs</span><span class="article-branch-link-heading">Home charging costs and the cheapest tariffs for electric cars in the UK in 2026</span></a></li>
@@ -615,9 +614,9 @@ That is why the per-mile comparison matters more than the per-kWh figure. EV Cab
 
 ## Public charging prices by speed {#public-charging-prices-by-speed}
 
-Public charge points are not one product. Zapmap counted 128,430 public charge points at 49,090 locations across the UK at the end of November 2026, 10.7% more than a year earlier<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.evcompared.co.uk/news/state-of-public-charging/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: EV Compared. Published 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV Compared. Published 2026</span><span class="citation-popover-title">UK Public Charging Statistics 2026: 128,430 Points, 83p/kWh</span></span></span>. Of those, 30,468 were rapid or ultra-rapid (50 kW and above), about 24% of the total, and the number of hubs with eight or more rapid chargers had reached 1,111<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.evcompared.co.uk/news/state-of-public-charging/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: EV Compared. Published 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV Compared. Published 2026</span><span class="citation-popover-title">UK Public Charging Statistics 2026: 128,430 Points, 83p/kWh</span></span></span>.<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Electric vehicle charging infrastructure statistics: 1 October 2026. GOV.UK. Published 2026. https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026. Accessed 25 December 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Electric vehicle charging infrastructure statistics: 1 October 2026. GOV.UK. Published 2026. https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026. Accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span> That mix matters because slow chargers are cheaper per kWh but take hours, while rapid chargers are faster and cost far more.
+Public charge points are not one product. Zapmap counted 128,430 public charge points at 49,090 locations across the UK at the end of November 2026, 10.7% more than a year earlier<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.evcompared.co.uk/news/state-of-public-charging/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: EV Compared. Published 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV Compared. Published 2026</span><span class="citation-popover-title">UK Public Charging Statistics 2026: 128,430 Points, 83p/kWh</span></span></span>. Of those, 30,468 were rapid or ultra-rapid (50 kW and above), about 24% of the total, and the number of hubs with eight or more rapid chargers had reached 1,111<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.evcompared.co.uk/news/state-of-public-charging/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: EV Compared. Published 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV Compared. Published 2026</span><span class="citation-popover-title">UK Public Charging Statistics 2026: 128,430 Points, 83p/kWh</span></span></span>.<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Electric vehicle charging infrastructure statistics: 1 October 2026. GOV.UK. Published 2026. https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026. Accessed 25 December 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Electric vehicle charging infrastructure statistics: 1 October 2026. GOV.UK. Published 2026. https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 10.</span></span></span> That mix matters because slow chargers are cheaper per kWh but take hours, while rapid chargers are faster and cost far more.
 
-Consumer protection also improved: the Public Charge Point Regulations 2023, in force since 24 November 2023, require contactless payment on new public charge points of 8 kW and above and on all existing 50 kW and above chargers, a 99% reliability average across each operator's rapid network, and a free 24/7 helpline advertised at every charge point<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.legislation.gov.uk/uksi/2023/1168/contents/made" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: The Public Charge Point Regulations 2023. legislation.gov.uk. Published 2023. https://www.legislation.gov.uk/uksi/2023/1168/contents/made. Accessed 25 December 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Public Charge Point Regulations 2023. legislation.gov.uk. Published 2023. https://www.legislation.gov.uk/uksi/2023/1168/contents/made. Accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/government/publications/the-public-charge-point-regulations-2023-guidance/public-charge-point-regulations-2023-guidance" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Public Charge Point Regulations 2023 guidance. GOV.UK. Published 2023. https://www.gov.uk/government/publications/the-public-charge-point-regulations-2023-guidance/public-charge-point-regulations-2023-guidance. Accessed 25 December 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Public Charge Point Regulations 2023 guidance. GOV.UK. Published 2023. https://www.gov.uk/government/publications/the-public-charge-point-regulations-2023-guidance/public-charge-point-regulations-2023-guidance. Accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+Consumer protection also improved: the Public Charge Point Regulations 2023, in force since 24 November 2023, require contactless payment on new public charge points of 8 kW and above and on all existing 50 kW and above chargers, a 99% reliability average across each operator's rapid network, and a free 24/7 helpline advertised at every charge point<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.legislation.gov.uk/uksi/2023/1168/contents/made" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: The Public Charge Point Regulations 2023. legislation.gov.uk. Published 2023. https://www.legislation.gov.uk/uksi/2023/1168/contents/made. Accessed 25 December 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Public Charge Point Regulations 2023. legislation.gov.uk. Published 2023. https://www.legislation.gov.uk/uksi/2023/1168/contents/made. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 11.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/government/publications/the-public-charge-point-regulations-2023-guidance/public-charge-point-regulations-2023-guidance" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Public Charge Point Regulations 2023 guidance. GOV.UK. Published 2023. https://www.gov.uk/government/publications/the-public-charge-point-regulations-2023-guidance/public-charge-point-regulations-2023-guidance. Accessed 25 December 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Public Charge Point Regulations 2023 guidance. GOV.UK. Published 2023. https://www.gov.uk/government/publications/the-public-charge-point-regulations-2023-guidance/public-charge-point-regulations-2023-guidance. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 12.</span></span></span>.
 
 <section class="decision-component decision-comparison" data-decision-component="comparison_table" aria-labelledby="decision-comparison-0-heading">
 <h2 id="decision-comparison-0-heading" class="decision-component-title">Public charging options in the UK in 2026</h2>

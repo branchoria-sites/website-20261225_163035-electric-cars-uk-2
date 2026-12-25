@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T21:07:29.947743Z",
+  "generated_at_utc": "2026-12-25T23:00:05.663698Z",
   "report_schema_version": 1,
   "summary": {
     "total_pages_with_permalink": 15,
@@ -160,18 +160,12 @@
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
         "title": "Electric car glossary: key terms, units and standards",
         "permalink": "/electric-car-glossary-key-terms-units/",
-        "related_panel_inbound_count": 8
+        "related_panel_inbound_count": 9
       },
       {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
         "title": "FAQ and myths",
         "permalink": "/faq-and-myths/",
-        "related_panel_inbound_count": 4
-      },
-      {
-        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
-        "title": "New EV prices 2026",
-        "permalink": "/new-ev-prices-2026/",
         "related_panel_inbound_count": 4
       },
       {
@@ -185,6 +179,12 @@
         "title": "Which driver are you?",
         "permalink": "/which-driver-are-you/",
         "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "title": "New EV prices 2026",
+        "permalink": "/new-ev-prices-2026/",
+        "related_panel_inbound_count": 3
       },
       {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
@@ -1646,13 +1646,13 @@
       },
       {
         "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
-        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
-        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
         "type": "related_report",
         "cross_root": false
       },
@@ -1706,7 +1706,7 @@
       },
       {
         "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
-        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
         "type": "related_report",
         "cross_root": false
       },
@@ -1724,13 +1724,13 @@
       },
       {
         "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
-        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
-        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
         "type": "related_report",
         "cross_root": false
       },
@@ -1742,7 +1742,7 @@
       },
       {
         "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
-        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
         "type": "related_report",
         "cross_root": false
       },
@@ -1802,7 +1802,7 @@
       },
       {
         "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
-        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
         "type": "related_report",
         "cross_root": false
       },
@@ -1838,7 +1838,7 @@
       },
       {
         "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
-        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
         "type": "related_report",
         "cross_root": false
       },
@@ -1898,7 +1898,7 @@
       },
       {
         "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
-        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
         "type": "related_report",
         "cross_root": false
       },
@@ -1922,7 +1922,7 @@
       },
       {
         "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
-        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
         "type": "related_report",
         "cross_root": false
       },

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 228,
+  "links_scanned": 231,
   "unreadable_destination_total": 76,
   "links": [
     {
@@ -327,8 +327,8 @@
     },
     {
       "page": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef.md",
-      "anchor": "https://www.loveelectric.cars/blog/ev-tax-incentives-uk",
-      "target": "https://www.loveelectric.cars/blog/ev-tax-incentives-uk",
+      "anchor": "https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye",
+      "target": "https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye",
       "generic": false,
       "probable_mismatch": false
     },
@@ -439,8 +439,8 @@
     },
     {
       "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
-      "anchor": "https://www.webtech360.com/detail/could-an-ofgem-rate-rise-affect-ev-charging-costs-en-trend-hp2-99933876.html",
-      "target": "https://www.webtech360.com/detail/could-an-ofgem-rate-rise-affect-ev-charging-costs-en-trend-hp2-99933876.html",
+      "anchor": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-explained",
+      "target": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-explained",
       "generic": false,
       "probable_mismatch": false
     },
@@ -497,6 +497,27 @@
       "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
       "anchor": "https://www.legislation.gov.uk/uksi/2021/1467/contents/made",
       "target": "https://www.legislation.gov.uk/uksi/2021/1467/contents/made",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
+      "anchor": "https://octopus.energy/smart/intelligent-octopus-go/",
+      "target": "https://octopus.energy/smart/intelligent-octopus-go/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
+      "anchor": "https://www.eonnext.com/electric-vehicles",
+      "target": "https://www.eonnext.com/electric-vehicles",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
+      "anchor": "https://www.edfenergy.com/electric-cars/tariffs",
+      "target": "https://www.edfenergy.com/electric-cars/tariffs",
       "generic": false,
       "probable_mismatch": false
     },

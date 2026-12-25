@@ -1,13 +1,13 @@
 {
  "schema": "phoenix-knowledge/1",
  "page_count": 14,
- "source_count": 166,
+ "source_count": 169,
  "pages": [
   {
    "url": "/uk-electric-cars-in-2026-new-vs-used/",
    "title": "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs",
    "description": "In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an off-peak tariff.",
-   "word_count": 2706,
+   "word_count": 2708,
    "section_count": 13,
    "sections": [
     {
@@ -66,16 +66,16 @@
    "citation_count": 69,
    "unique_sources": 17,
    "modality_counts": {
-    "reported_fact": 6,
+    "reported_fact": 7,
     "inference": 19,
-    "statement": 78
+    "statement": 77
    }
   },
   {
    "url": "/faq-and-myths/",
    "title": "Electric cars in the UK in 2026: common questions and myths",
    "description": "An FAQ page for UK drivers that answers the most common questions and corrects myths about electric cars, costs, charging, grants, battery life and resale...",
-   "word_count": 1473,
+   "word_count": 1475,
    "section_count": 7,
    "sections": [
     {
@@ -119,7 +119,7 @@
    "url": "/electric-car-glossary-key-terms-units/",
    "title": "Electric car glossary: key terms, units and standards",
    "description": "A glossary page for UK drivers that defines the key electric car terms, units, standards and certifications in plain English.",
-   "word_count": 1398,
+   "word_count": 1400,
    "section_count": 8,
    "sections": [
     {
@@ -167,7 +167,7 @@
    "url": "/grants-tax-and-salary-sacrifice-savings/",
    "title": "Grants, tax and salary sacrifice savings for electric cars in the UK in 2026",
    "description": "An explainer page for UK drivers that answers which grants, tax breaks and salary-sacrifice savings are available for electric cars in 2026, including...",
-   "word_count": 2005,
+   "word_count": 2007,
    "section_count": 9,
    "sections": [
     {
@@ -219,7 +219,7 @@
    "url": "/home-charging-costs-and-the-cheapest/",
    "title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026",
    "description": "An explainer page for UK electric car owners that answers how much home charging costs in 2026, which off-peak EV tariffs are cheapest, what a home charger...",
-   "word_count": 2136,
+   "word_count": 2138,
    "section_count": 9,
    "sections": [
     {
@@ -259,8 +259,8 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 40,
-   "unique_sources": 15,
+   "citation_count": 43,
+   "unique_sources": 18,
    "modality_counts": {
     "statement": 77,
     "inference": 10,
@@ -272,7 +272,7 @@
    "url": "/how-electric-cars-work-and-what-a-uk/",
    "title": "How electric cars work and what a UK driver can expect in 2026",
    "description": "An explainer page for UK drivers that explains how a battery electric car works, what range, battery sizes and charging speeds a typical driver can expect...",
-   "word_count": 1485,
+   "word_count": 1487,
    "section_count": 8,
    "sections": [
     {
@@ -321,7 +321,7 @@
    "url": "/new-ev-prices-2026/",
    "title": "New electric car prices and deals in the UK in 2026",
    "description": "An explainer page for UK buyers that answers what new electric cars cost in 2026 by segment, what grants, VAT treatment and discounts apply, and how PCP,...",
-   "word_count": 1494,
+   "word_count": 1496,
    "section_count": 7,
    "sections": [
     {
@@ -365,7 +365,7 @@
    "url": "/new-vs-used-electric-car/",
    "title": "New vs used electric car: which is cheaper and which suits you?",
    "description": "A comparison page for UK buyers that compares buying a new electric car, a used electric car, a new EV on PCP and leasing on purchase price, depreciation,...",
-   "word_count": 1704,
+   "word_count": 1706,
    "section_count": 10,
    "sections": [
     {
@@ -422,7 +422,7 @@
    "url": "/public-charging-costs-on-the-road/",
    "title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging",
    "description": "An explainer page for UK electric car drivers that answers what public charging costs in 2026 for slow, fast, rapid and ultra-rapid chargers, how membership...",
-   "word_count": 1589,
+   "word_count": 1591,
    "section_count": 8,
    "sections": [
     {
@@ -470,7 +470,7 @@
    "url": "/sources-and-verification/",
    "title": "Sources, official data and how to verify claims",
    "description": "A sources page for UK drivers that lists the official datasets, regulations, reports and independent sources behind this guide, including GOV.UK, DVLA, DVSA,...",
-   "word_count": 2562,
+   "word_count": 2564,
    "section_count": 8,
    "sections": [
     {
@@ -520,7 +520,7 @@
    "url": "/the-big-picture-how-uk-electric-cars/",
    "title": "The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together",
    "description": "A section overview page for UK drivers and households considering buying or running an electric car in 2026 \u2014 private buyers, commuters, families and drivers...",
-   "word_count": 1829,
+   "word_count": 1831,
    "section_count": 7,
    "sections": [
     {
@@ -564,7 +564,7 @@
    "url": "/total-running-costs-of-an-electric-car/",
    "title": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol",
    "description": "An explainer page for UK drivers that answers what an electric car costs to run per year and per mile in 2026, including charging, insurance, servicing,...",
-   "word_count": 2011,
+   "word_count": 2013,
    "section_count": 7,
    "sections": [
     {
@@ -596,7 +596,7 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 43,
+   "citation_count": 51,
    "unique_sources": 12,
    "modality_counts": {
     "statement": 61,
@@ -608,7 +608,7 @@
    "url": "/used-ev-prices-and-battery-health/",
    "title": "Used electric car prices, battery health and how to buy safely in 2026",
    "description": "An explainer page for UK buyers that answers what used electric cars cost in 2026 by age and budget, how to check battery state of health (SoH), what...",
-   "word_count": 1951,
+   "word_count": 1953,
    "section_count": 9,
    "sections": [
     {
@@ -661,7 +661,7 @@
    "url": "/which-driver-are-you/",
    "title": "Which electric car and charging setup suits your driving? Recommendations by driver type",
    "description": "A decision guide for UK drivers that gives a clear recommendation by driver type (low-mileage driver, high-mileage commuter, driver with no off-street...",
-   "word_count": 1457,
+   "word_count": 1459,
    "section_count": 11,
    "sections": [
     {
@@ -747,6 +747,12 @@
    "href": "https://www.bestchargers.co.uk/electric-cars/",
    "label": "Best Chargers, \u201cSwitching to an Electric Car in the UK: The Complete 2026 Guide.\u201d https://www.bestchargers.co.uk/electric-cars/ Updated 2026. Accessed December 25, 2026",
    "domain": "bestchargers.co.uk",
+   "cited_by": 14
+  },
+  {
+   "href": "https://evallday.com/ev-guides/electric-car-running-costs",
+   "label": "Evallday. Published 2026",
+   "domain": "evallday.com",
    "cited_by": 14
   },
   {
@@ -921,12 +927,6 @@
    "href": "https://www.electricvehiclestatistics.com/uk",
    "label": "UK Electric Vehicle Statistics 2026. https://www.electricvehiclestatistics.com/uk. Updated 2026. Accessed 18 December 2026",
    "domain": "electricvehiclestatistics.com",
-   "cited_by": 6
-  },
-  {
-   "href": "https://evallday.com/ev-guides/electric-car-running-costs",
-   "label": "Evallday. Published 2026",
-   "domain": "evallday.com",
    "cited_by": 6
   },
   {
@@ -1320,9 +1320,9 @@
    "cited_by": 2
   },
   {
-   "href": "https://www.loveelectric.cars/blog/ev-tax-incentives-uk",
-   "label": "Love Electric. Published 2026",
-   "domain": "loveelectric.cars",
+   "href": "https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye",
+   "label": "Salary sacrifice for employers. GOV.UK. https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye. Accessed 25 December 2026",
+   "domain": "gov.uk",
    "cited_by": 2
   },
   {
@@ -1338,9 +1338,9 @@
    "cited_by": 2
   },
   {
-   "href": "https://www.webtech360.com/detail/could-an-ofgem-rate-rise-affect-ev-charging-costs-en-trend-hp2-99933876.html",
-   "label": "Webtech360. Published 2026. . Published 2026",
-   "domain": "webtech360.com",
+   "href": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-explained",
+   "label": "Energy price cap and standing charges explained. Ofgem. Published 2021. Updated 2026. https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-explained. Accessed 25 December 2026",
+   "domain": "ofgem.gov.uk",
    "cited_by": 2
   },
   {
@@ -1527,6 +1527,24 @@
    "href": "https://www.mdpi.com/1996-1073/12/3/499",
    "label": "Energies (MDPI). Published 2019",
    "domain": "mdpi.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.edfenergy.com/electric-cars/tariffs",
+   "label": "EV tariffs for your car and home. EDF. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026",
+   "domain": "edfenergy.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://octopus.energy/smart/intelligent-octopus-go/",
+   "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026",
+   "domain": "octopus.energy",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.eonnext.com/electric-vehicles",
+   "label": "Electric vehicles. E.ON Next. Published 2026. https://www.eonnext.com/electric-vehicles. Accessed 25 December 2026",
+   "domain": "eonnext.com",
    "cited_by": 1
   },
   {
@@ -2400,8 +2418,8 @@
   },
   {
    "page": "/uk-electric-cars-in-2026-new-vs-used/",
-   "text": "The supplied sources give a petrol benchmark of 45mpg and 15.5p per mile; diesel will vary with mpg and pump price, but the arithmetic is the same .",
-   "modality": "statement",
+   "text": "The published sources give a petrol benchmark of 45mpg and 15.5p per mile; diesel will vary with mpg and pump price, but the arithmetic is the same .",
+   "modality": "reported_fact",
    "markers": [
     7
    ],
@@ -4138,9 +4156,9 @@
    "refs": [
     {
      "marker": 8,
-     "href": "https://www.loveelectric.cars/blog/ev-tax-incentives-uk",
-     "domain": "loveelectric.cars",
-     "label": "Love Electric. Published 2026"
+     "href": "https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye",
+     "domain": "gov.uk",
+     "label": "Salary sacrifice for employers. GOV.UK. https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye. Accessed 25 December 2026"
     }
    ]
   },
@@ -4385,9 +4403,9 @@
    "refs": [
     {
      "marker": 8,
-     "href": "https://www.loveelectric.cars/blog/ev-tax-incentives-uk",
-     "domain": "loveelectric.cars",
-     "label": "Love Electric. Published 2026"
+     "href": "https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye",
+     "domain": "gov.uk",
+     "label": "Salary sacrifice for employers. GOV.UK. https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye. Accessed 25 December 2026"
     }
    ]
   },
@@ -4552,9 +4570,9 @@
    "refs": [
     {
      "marker": 7,
-     "href": "https://www.webtech360.com/detail/could-an-ofgem-rate-rise-affect-ev-charging-costs-en-trend-hp2-99933876.html",
-     "domain": "webtech360.com",
-     "label": "Webtech360. Published 2026. . Published 2026"
+     "href": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-explained",
+     "domain": "ofgem.gov.uk",
+     "label": "Energy price cap and standing charges explained. Ofgem. Published 2021. Updated 2026. https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-explained. Accessed 25 December 2026"
     },
     {
      "marker": 11,
@@ -4669,7 +4687,8 @@
    "text": "UK Home Energy found that every whole-house EV tariff it compared had a day rate above the 26.32p cap; for a typical home using 2,500 kWh a year and a car doing 7,100 miles, EDF GoElectric at 6.66p at night and 32.99p in the day was cheapest of the whole-house tariffs, about \u00a3322 a year below the price cap .",
    "modality": "inference",
    "markers": [
-    10
+    10,
+    18
    ],
    "refs": [
     {
@@ -4677,6 +4696,12 @@
      "href": "https://www.ukhomeenergy.co.uk/guides/best-ev-tariff-uk/",
      "domain": "ukhomeenergy.co.uk",
      "label": "UK Home Energy. Updated 2026. . Published 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.edfenergy.com/electric-cars/tariffs",
+     "domain": "edfenergy.com",
+     "label": "EV tariffs for your car and home. EDF. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
     }
    ]
   },
@@ -4702,7 +4727,9 @@
    "modality": "statement",
    "markers": [
     2,
-    3
+    3,
+    16,
+    17
    ],
    "refs": [
     {
@@ -4716,6 +4743,18 @@
      "href": "https://evtariff.co.uk/blog/best-ev-tariffs-uk-2026/",
      "domain": "evtariff.co.uk",
      "label": "EV Tariff. Updated 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://octopus.energy/smart/intelligent-octopus-go/",
+     "domain": "octopus.energy",
+     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://www.eonnext.com/electric-vehicles",
+     "domain": "eonnext.com",
+     "label": "Electric vehicles. E.ON Next. Published 2026. https://www.eonnext.com/electric-vehicles. Accessed 25 December 2026"
     }
    ]
   },
@@ -8505,6 +8544,22 @@
   },
   {
    "page": "/total-running-costs-of-an-electric-car/",
+   "text": "One 2026 estimate puts EV servicing at about \u00a3165 a year against \u00a3205-\u00a3300 for petrol .",
+   "modality": "inference",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://evallday.com/ev-guides/electric-car-running-costs",
+     "domain": "evallday.com",
+     "label": "Evallday. Published 2026"
+    }
+   ]
+  },
+  {
+   "page": "/total-running-costs-of-an-electric-car/",
    "text": "Every 2026 source that mentions insurance says EV premiums are generally higher than for equivalent petrol cars .",
    "modality": "statement",
    "markers": [
@@ -8570,7 +8625,8 @@
    "text": "At 5,000 miles, the EV on an overnight tariff spends about \u00a390 a year on energy against \u00a3873 for petrol, but VED and servicing add roughly \u00a3365 to the EV and \u00a3452 to the petrol car, so the annual gap before insurance and depreciation is still around \u00a3470 in the EV's favour .",
    "modality": "inference",
    "markers": [
-    6
+    6,
+    8
    ],
    "refs": [
     {
@@ -8578,6 +8634,12 @@
      "href": "https://evstats.org/blog/electric-car-running-costs",
      "domain": "evstats.org",
      "label": "evstats.org. Published 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://evallday.com/ev-guides/electric-car-running-costs",
+     "domain": "evallday.com",
+     "label": "Evallday. Published 2026"
     }
    ]
   },
@@ -8586,7 +8648,8 @@
    "text": "At 10,000 miles, the EV's energy advantage widens to about \u00a31,566 over petrol, and the energy-plus-VED-and-servicing gap is around \u00a31,653 .",
    "modality": "inference",
    "markers": [
-    6
+    6,
+    8
    ],
    "refs": [
     {
@@ -8594,6 +8657,12 @@
      "href": "https://evstats.org/blog/electric-car-running-costs",
      "domain": "evstats.org",
      "label": "evstats.org. Published 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://evallday.com/ev-guides/electric-car-running-costs",
+     "domain": "evallday.com",
+     "label": "Evallday. Published 2026"
     }
    ]
   },
@@ -8618,7 +8687,8 @@
    "text": "At 10,000 miles the energy-plus-VED-and-servicing total is about \u00a31,075 for the standard-tariff EV against \u00a32,198 for petrol, before insurance and depreciation .",
    "modality": "inference",
    "markers": [
-    6
+    6,
+    8
    ],
    "refs": [
     {
@@ -8626,6 +8696,12 @@
      "href": "https://evstats.org/blog/electric-car-running-costs",
      "domain": "evstats.org",
      "label": "evstats.org. Published 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://evallday.com/ev-guides/electric-car-running-costs",
+     "domain": "evallday.com",
+     "label": "Evallday. Published 2026"
     }
    ]
   },
@@ -8634,7 +8710,8 @@
    "text": "At 10,000 miles the rapid-only EV spends about \u00a32,240 on energy, more than the 40mpg petrol car's \u00a31,746, and its energy-plus-VED-and-servicing total is about \u00a32,605 against \u00a32,198 for petrol .",
    "modality": "inference",
    "markers": [
-    6
+    6,
+    8
    ],
    "refs": [
     {
@@ -8642,6 +8719,12 @@
      "href": "https://evstats.org/blog/electric-car-running-costs",
      "domain": "evstats.org",
      "label": "evstats.org. Published 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://evallday.com/ev-guides/electric-car-running-costs",
+     "domain": "evallday.com",
+     "label": "Evallday. Published 2026"
     }
    ]
   },
@@ -8667,7 +8750,8 @@
    "modality": "reported_fact",
    "markers": [
     3,
-    4
+    4,
+    8
    ],
    "refs": [
     {
@@ -8681,6 +8765,12 @@
      "href": "https://www.carcostcheck.co.uk/blog/electric-car-vs-petrol-running-costs",
      "domain": "carcostcheck.co.uk",
      "label": "Car Cost Check. Updated 2026. . Published 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://evallday.com/ev-guides/electric-car-running-costs",
+     "domain": "evallday.com",
+     "label": "Evallday. Published 2026"
     }
    ]
   },
@@ -8705,7 +8795,8 @@
    "text": "For a driver with a driveway, an overnight tariff and 10,000-15,000 miles a year, the electric car wins on the running-cost evidence: about 1.8p a mile for energy against 17.5p for a 40mpg petrol car, lower servicing, and a five-year energy-plus-VED-and-servicing total well below petrol .",
    "modality": "inference",
    "markers": [
-    6
+    6,
+    8
    ],
    "refs": [
     {
@@ -8713,6 +8804,12 @@
      "href": "https://evstats.org/blog/electric-car-running-costs",
      "domain": "evstats.org",
      "label": "evstats.org. Published 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://evallday.com/ev-guides/electric-car-running-costs",
+     "domain": "evallday.com",
+     "label": "Evallday. Published 2026"
     }
    ]
   },
@@ -8721,7 +8818,8 @@
    "text": "The AA's estimate of around \u00a31,200 saved over 10,000 miles on home charging supports that conclusion , as does the \u00a3700-\u00a31,200 annual saving in the wider EV running-cost range .",
    "modality": "statement",
    "markers": [
-    2
+    2,
+    8
    ],
    "refs": [
     {
@@ -8729,6 +8827,12 @@
      "href": "https://fleetworld.co.uk/uks-ev-readiness-index-climbs-on-back-of-cost-savings-and-surging-used-demand/",
      "domain": "fleetworld.co.uk",
      "label": "Fleet World. Published 2026. . Published 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://evallday.com/ev-guides/electric-car-running-costs",
+     "domain": "evallday.com",
+     "label": "Evallday. Published 2026"
     }
    ]
   },

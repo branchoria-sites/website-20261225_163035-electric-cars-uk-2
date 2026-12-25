@@ -1604,7 +1604,9 @@
   "year": 2026,
   "date": "2026",
   "text": "One 2026 estimate puts EV servicing at about \u00a3165 a year against \u00a3205-\u00a3300 for petrol .",
-  "markers": [],
+  "markers": [
+   8
+  ],
   "page": "/total-running-costs-of-an-electric-car/",
   "page_title": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol"
  },
@@ -1684,7 +1686,8 @@
   "text": "Energy costs are measured precisely; servicing has a usable estimate; insurance is consistently described as higher for EVs but comes with no UK-wide average premium in the sources reviewed; and depreciation is acknowledged as a risk without a reliable 2026 UK rate by model .",
   "markers": [
    3,
-   4
+   4,
+   8
   ],
   "page": "/total-running-costs-of-an-electric-car/",
   "page_title": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol"

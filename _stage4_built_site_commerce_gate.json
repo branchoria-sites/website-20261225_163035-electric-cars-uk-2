@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-25T21:36:29",
+  "gate": "stage4_built_site_commerce",
+  "mode": "fail",
+  "passed": true,
+  "measured": true,
+  "reason": "",
+  "site_roots": [
+    "D:\\Pholi2\\worktrees\\pm-ev-2026\\output\\_WORKFLOW_2026-12-25_114851\\_stage4_publish_repo_20261225_213232\\_site_local_smoke"
+  ],
+  "html_pages": 23,
+  "rendered_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 0,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 0
+  },
+  "pre_build_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 0,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 0
+  },
+  "census_status": "commerce_disabled",
+  "defect": "",
+  "commerce_intent": false,
+  "commerce_intent_reason": "brief_excludes_commerce: Affiliate sales pitches or single-brand marketing",
+  "waived_commerce_findings": []
+}

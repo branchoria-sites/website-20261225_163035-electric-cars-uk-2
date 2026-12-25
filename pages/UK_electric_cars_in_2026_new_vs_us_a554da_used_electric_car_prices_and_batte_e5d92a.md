@@ -64,7 +64,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -337,12 +337,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -546,8 +546,14 @@ share_hook: 'The short answer: what a used electric car costs in 2026'
 social_card_layout: image
 social_image_alt: Preview card for "Used electric car prices, battery health and how to buy safely in 2026", with the selected article image beside the title.
 overview_data:
-  summary: In 2026 the used electric car market stopped being a niche. Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%, and early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000. Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is…
-  intro: In 2026 the used electric car market stopped being a niche. Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%, and early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000. Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is…
+  key_facts:
+  - In 2026 the used electric car market stopped being a niche.
+  - Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%, and early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000.
+  - Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is a safe buy.
+  - 'That turns on something no petrol or diesel car has to prove: the state of health of a battery pack that typically accounts for 30-50% of the car''s value, and which many sellers still do not publish in their adverts.'
+  - The short answer is that used electric cars in 2026 start at under £5,000 for older, short-range models and around £13,000 for the earliest larger-battery family cars, but you should buy on evidence rather than headline price.
+  summary: In 2026 the used electric car market stopped being a niche. Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%, and early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000. Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is a safe buy.
+  intro: In 2026 the used electric car market stopped being a niche. Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%, and early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000. Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is a safe buy.
   heading: Used electric car prices, battery health and how to buy safely in 2026
 source_count: 12
 decision_summary:
@@ -563,13 +569,13 @@ decision_summary:
   - A 10 kWh larger battery is worth about 15% more across models but only 6-9% within the same model range [6].
   - Most makers offer an 8-year/100,000-mile battery warranty that transfers, but few dealers publish SoH; MPs want standardised certification [1][3][10].
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=13 grounding=retrieved citations=from-retrieved-sources -->
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a-overview.webp" | relative_url }}" alt="Overview image for Used EV prices and battery health" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a-overview.webp" | relative_url }}" alt="An explainer page for UK buyers that answers what used electric cars cost in 2026 by age and budget, how to check battery state of health (SoH), what..." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">An explainer page for UK buyers that answers what used electric cars cost in 2026 by age and budget, how to check battery state of health (SoH), what...</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -724,7 +730,7 @@ The checks that matter split into two groups: what the battery can prove, and wh
 </section>
 
 
-The history side deserves its own moment. A service record for an electric car is usually thin — there is no oil, timing belt or exhaust to replace — so the valuable evidence is the battery inspection, the software update record and the MOT history's mileage progression.<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/getting-an-mot" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Getting an MOT. GOV.UK. Published 2012. https://www.gov.uk/getting-an-mot. Accessed 25 December 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Getting an MOT. GOV.UK. Published 2012. https://www.gov.uk/getting-an-mot. Accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span> Outstanding finance and insurance write-off markers are the two classic ways a cheap EV turns out to be a costly one. For an ex-lease or fleet car, the paperwork should also show whether the vehicle was maintained to the schedule the battery warranty requires, because a missed scheduled inspection can complicate a later claim.
+The history side deserves its own moment. A service record for an electric car is usually thin — there is no oil, timing belt or exhaust to replace — so the valuable evidence is the battery inspection, the software update record and the MOT history's mileage progression.<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/getting-an-mot" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Getting an MOT. GOV.UK. Published 2012. https://www.gov.uk/getting-an-mot. Accessed 25 December 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Getting an MOT. GOV.UK. Published 2012. https://www.gov.uk/getting-an-mot. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 11.</span></span></span> Outstanding finance and insurance write-off markers are the two classic ways a cheap EV turns out to be a costly one. For an ex-lease or fleet car, the paperwork should also show whether the vehicle was maintained to the schedule the battery warranty requires, because a missed scheduled inspection can complicate a later claim.
 
 
 
@@ -732,7 +738,7 @@ The history side deserves its own moment. A service record for an electric car i
 
 ## Warranties, write-offs and the paper trail {#warranties-write-offs-and-the-paper-trail}
 
-The battery warranty is the most valuable single asset attached to a used electric car, and most manufacturers offer eight years or 100,000 miles with cover passing to later owners<span class="citation-chip-wrap"><a class="citation-chip" href="https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: isitagoodcar.com">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">isitagoodcar.com</span><span class="citation-popover-title">Buying a Used EV UK 2026: Battery Health &amp; Range Guide</span></span></span>.<span class="citation-chip-wrap"><a class="citation-chip" href="https://energysavingtrust.org.uk/advice/electric-vehicles/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Electric vehicles: all you need to know. Energy Saving Trust. Published 2026. https://energysavingtrust.org.uk/advice/electric-vehicles/. Accessed 25 December 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Electric vehicles: all you need to know. Energy Saving Trust. Published 2026. https://energysavingtrust.org.uk/advice/electric-vehicles/. Accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span> Warranty length is also part of why certain models are favoured used buys: Hyundai's standard five-year cover means most examples of the Ioniq 5 are still within manufacturer warranty, which is one reason Auto Express named it its Used Car of the Year for 2026<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.autoexpress.co.uk/hyundai/ioniq-5/370714/used-car-year-2026-hyundai-ioniq-5" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Auto Express. Published 2026. . Published 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Auto Express. Published 2026. . Published 2026</span><span class="citation-popover-title">Used Car of the Year 2026 is the Hyundai Ioniq 5</span></span></span>.
+The battery warranty is the most valuable single asset attached to a used electric car, and most manufacturers offer eight years or 100,000 miles with cover passing to later owners<span class="citation-chip-wrap"><a class="citation-chip" href="https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: isitagoodcar.com">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">isitagoodcar.com</span><span class="citation-popover-title">Buying a Used EV UK 2026: Battery Health &amp; Range Guide</span></span></span>.<span class="citation-chip-wrap"><a class="citation-chip" href="https://energysavingtrust.org.uk/advice/electric-vehicles/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Electric vehicles: all you need to know. Energy Saving Trust. Published 2026. https://energysavingtrust.org.uk/advice/electric-vehicles/. Accessed 25 December 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Electric vehicles: all you need to know. Energy Saving Trust. Published 2026. https://energysavingtrust.org.uk/advice/electric-vehicles/. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 12.</span></span></span> Warranty length is also part of why certain models are favoured used buys: Hyundai's standard five-year cover means most examples of the Ioniq 5 are still within manufacturer warranty, which is one reason Auto Express named it its Used Car of the Year for 2026<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.autoexpress.co.uk/hyundai/ioniq-5/370714/used-car-year-2026-hyundai-ioniq-5" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Auto Express. Published 2026. . Published 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Auto Express. Published 2026. . Published 2026</span><span class="citation-popover-title">Used Car of the Year 2026 is the Hyundai Ioniq 5</span></span></span>.
 
 Two caveats matter. A warranty that runs for eight years is not the same as a guarantee that the pack will stay above a particular SoH percentage, and manufacturers differ both on the threshold and on how a claim is proven. It is also common for cover to depend on scheduled inspections. A seller who cannot show those inspections has handed you a risk to price in — or to walk away from.
 
