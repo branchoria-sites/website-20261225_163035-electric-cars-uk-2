@@ -1,0 +1,21 @@
+{
+ "brand_config_error": "",
+ "brand_name": "UK Electric Cars Guide 2026",
+ "brand_tokens_searched": [
+  "uk",
+  "electric",
+  "cars",
+  "guide",
+  "2026"
+ ],
+ "full_phrase_match_count": 1,
+ "generated_at": "2026-12-25T21:07:27",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...new-vs-used/' | relative_url }}\" title=\"uk electric cars guide 2026\"> <div class=\"ct-node-thumb\">...\"",
+ "page_sources_scanned": 16,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 15,
+ "verdict": "coherent",
+ "warning": false
+}

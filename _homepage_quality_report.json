@@ -1,0 +1,13 @@
+{
+  "audience_mode": "production",
+  "qa_mode_enabled": false,
+  "test_view_switcher_enabled": false,
+  "home_shape_variant": "vertical",
+  "home_shape_variant_auto": "catalog",
+  "home_shape_hierarchy_viz": "cluster-diagram",
+  "home_shape_selection_strategy": "legacy-resolvers",
+  "copy_policy": "polished",
+  "hero_title": "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs",
+  "hero_description": "A practical guide to UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs, from the main overview to focused routes through the topic.",
+  "weak_landing_copy": []
+}

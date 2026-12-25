@@ -1,0 +1,1980 @@
+{
+  "generated_at_utc": "2026-12-25T21:07:29.947743Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 15,
+    "visible_pages": 15,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 66,
+    "inline_internal_target_page_count": 14,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 15,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 4.4,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 70,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 13,
+    "visible_pages_with_related_report_panel": 14,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 93.33,
+    "average_related_report_links_per_visible_page": 4.67,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 200
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "title": "All Topics",
+        "permalink": "/uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "title": "All Topics",
+        "permalink": "/uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "title": "Sources and verification",
+        "permalink": "/sources-and-verification/",
+        "inline_inbound_count": 10
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "title": "FAQ and myths",
+        "permalink": "/faq-and-myths/",
+        "inline_inbound_count": 8
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "title": "New EV prices 2026",
+        "permalink": "/new-ev-prices-2026/",
+        "inline_inbound_count": 8
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "title": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol",
+        "permalink": "/total-running-costs-of-an-electric-car/",
+        "inline_inbound_count": 7
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "title": "Used EV prices and battery health",
+        "permalink": "/used-ev-prices-and-battery-health/",
+        "inline_inbound_count": 7
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging",
+        "permalink": "/public-charging-costs-on-the-road/",
+        "inline_inbound_count": 5
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "title": "Electric car glossary: key terms, units and standards",
+        "permalink": "/electric-car-glossary-key-terms-units/",
+        "inline_inbound_count": 4
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "title": "Home charging and tariffs",
+        "permalink": "/home-charging-costs-and-the-cheapest/",
+        "inline_inbound_count": 4
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "title": "New vs used electric car: which is cheaper and which suits you?",
+        "permalink": "/new-vs-used-electric-car/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "title": "Which driver are you?",
+        "permalink": "/which-driver-are-you/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "title": "Grants, tax and salary sacrifice savings for electric cars in the UK in 2026",
+        "permalink": "/grants-tax-and-salary-sacrifice-savings/",
+        "inline_inbound_count": 2
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "title": "How electric cars work and what a UK driver can expect in 2026",
+        "permalink": "/how-electric-cars-work-and-what-a-uk/",
+        "inline_inbound_count": 2
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "title": "The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together",
+        "permalink": "/the-big-picture-how-uk-electric-cars/",
+        "inline_inbound_count": 2
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "title": "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs",
+        "permalink": "/uk-electric-cars-in-2026-new-vs-used/",
+        "inline_inbound_count": 1
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "title": "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs",
+        "permalink": "/uk-electric-cars-in-2026-new-vs-used/",
+        "related_panel_inbound_count": 13
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "title": "How electric cars work and what a UK driver can expect in 2026",
+        "permalink": "/how-electric-cars-work-and-what-a-uk/",
+        "related_panel_inbound_count": 12
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "title": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol",
+        "permalink": "/total-running-costs-of-an-electric-car/",
+        "related_panel_inbound_count": 11
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "title": "Electric car glossary: key terms, units and standards",
+        "permalink": "/electric-car-glossary-key-terms-units/",
+        "related_panel_inbound_count": 8
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "title": "FAQ and myths",
+        "permalink": "/faq-and-myths/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "title": "New EV prices 2026",
+        "permalink": "/new-ev-prices-2026/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "title": "Used EV prices and battery health",
+        "permalink": "/used-ev-prices-and-battery-health/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "title": "Which driver are you?",
+        "permalink": "/which-driver-are-you/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "title": "New vs used electric car: which is cheaper and which suits you?",
+        "permalink": "/new-vs-used-electric-car/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "title": "Sources and verification",
+        "permalink": "/sources-and-verification/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "title": "Grants, tax and salary sacrifice savings for electric cars in the UK in 2026",
+        "permalink": "/grants-tax-and-salary-sacrifice-savings/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "title": "Home charging and tariffs",
+        "permalink": "/home-charging-costs-and-the-cheapest/",
+        "related_panel_inbound_count": 1
+      },
+      {
+        "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging",
+        "permalink": "/public-charging-costs-on-the-road/",
+        "related_panel_inbound_count": 1
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "child"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "sibling"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "parent"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "ancestor"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "inline_internal"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "inline_internal"
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_index",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
+        "to": "UK_electric_cars_in_2026_new_vs_us_a554da",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

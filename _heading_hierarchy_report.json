@@ -1,0 +1,1614 @@
+{
+  "site_id": "uk-electric-cars-guide-2026",
+  "status": "measured",
+  "pages_read": 15,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 700,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2384,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2529,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: home charging decides the maths",
+            "position": 4041,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why 2026 is a different decision",
+            "position": 11413,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a 2026 electric car can do",
+            "position": 23297,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "New electric car prices, grants and the £37,000 line",
+            "position": 30369,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Used prices, battery health and avoiding a bad buy",
+            "position": 36504,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Home charging and the cheapest tariffs",
+            "position": 41672,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Public charging costs on the road",
+            "position": 50453,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Total running costs , tax and depreciation",
+            "position": 57379,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Grants, tax and salary sacrifice",
+            "position": 69282,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Which electric car and charging setup suits your driving?",
+            "position": 75894,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Which electric car and charging setup suits your driving?",
+            "position": 76800,
+            "id": "decision-recommendations-0-heading"
+          },
+          {
+            "level": 3,
+            "text": "Low-mileage private buyer",
+            "position": 77182,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "High-mileage commuter",
+            "position": 78406,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Driver with no off-street parking",
+            "position": 79631,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Company-car or salary-sacrifice driver",
+            "position": 80915,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Family with children",
+            "position": 82194,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What this guide covers and how to use it",
+            "position": 85145,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 90413,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 22,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Electric cars in the UK in 2026: common questions and myths",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 662,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3614,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3759,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: which EV myths still survive scrutiny",
+            "position": 6171,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Common EV myths versus 2026 UK evidence",
+            "position": 11422,
+            "id": "decision-comparison-0-heading"
+          },
+          {
+            "level": 2,
+            "text": "Costs and buying",
+            "position": 17641,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Charging and range",
+            "position": 24464,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Battery life and reliability",
+            "position": 30420,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the evidence does not settle",
+            "position": 39018,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 44869,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Electric car glossary: key terms, units and standards",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 985,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3782,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3927,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Essential terms explained",
+            "position": 6458,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vehicle types",
+            "position": 6493,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Battery and energy terms",
+            "position": 12890,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Charging terms and connectors",
+            "position": 16439,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Units, standards and certifications",
+            "position": 24649,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Commonly confused terms",
+            "position": 34206,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 39211,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Grants, tax and salary sacrifice savings for electric cars in the UK in 2026",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 726,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3239,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3384,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: what support is worth in 2026",
+            "position": 5041,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Grants for electric cars and chargers",
+            "position": 14754,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Grants, tax and salary-sacrifice support for electric cars in the UK in 2026",
+            "position": 15132,
+            "id": "decision-comparison-0-heading"
+          },
+          {
+            "level": 2,
+            "text": "VED and Benefit-in-Kind in 2026-27",
+            "position": 27275,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Salary sacrifice: how the saving is actually calculated",
+            "position": 38071,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Other support: charging at work, clean air zones and Scotland",
+            "position": 47618,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What to check before you claim",
+            "position": 50241,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Grant, tax and salary-sacrifice checklist",
+            "position": 50598,
+            "id": "decision-checklist-1-heading"
+          },
+          {
+            "level": 2,
+            "text": "Who these mechanisms actually help",
+            "position": 57133,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 60869,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 870,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3616,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3761,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: what home charging costs in 2026",
+            "position": 5385,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Cost per kWh and per mile at home",
+            "position": 10195,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "EV tariffs compared",
+            "position": 18787,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "EV home charging tariffs compared, late 2026",
+            "position": 20965,
+            "id": "decision-comparison-0-heading"
+          },
+          {
+            "level": 2,
+            "text": "Five-year cost of home charging",
+            "position": 36995,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Five-year home charging costs at 7,000 miles a year",
+            "position": 38378,
+            "id": "decision-tco-1-heading"
+          },
+          {
+            "level": 2,
+            "text": "Charger installation: costs and grants",
+            "position": 43406,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Before you install a home EV charger",
+            "position": 47859,
+            "id": "decision-checklist-2-heading"
+          },
+          {
+            "level": 2,
+            "text": "If you have no off-street parking",
+            "position": 53883,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Choosing the cheapest home tariff for your household",
+            "position": 56275,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 62487,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How electric cars work and what a UK driver can expect in 2026",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1037,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1835,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1980,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: range is rarely the daily problem",
+            "position": 4476,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How an electric car works",
+            "position": 10396,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Range, battery sizes and charging speeds in 2026",
+            "position": 20998,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Real-world range and mi/kWh",
+            "position": 32795,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Buying an electric car: pros and cons",
+            "position": 37517,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Buying an electric car in the UK in 2026: pros and cons",
+            "position": 38022,
+            "id": "decision-pros-cons-0-heading"
+          },
+          {
+            "level": 3,
+            "text": "Pros",
+            "position": 38324,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Cons",
+            "position": 39973,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What varies by driver and car",
+            "position": 46348,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 54477,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "UK electric cars in 2026 new vs used charging at h: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in UK electric cars in 2026 new vs used charging at h",
+            "position": 72,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "New electric car prices and deals in the UK in 2026",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 684,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3049,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3194,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: what a new electric car costs in 2026",
+            "position": 5713,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "New electric car prices by segment",
+            "position": 10272,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "New electric car segments in the UK in 2026",
+            "position": 10832,
+            "id": "decision-comparison-0-heading"
+          },
+          {
+            "level": 2,
+            "text": "New EV deal checklist",
+            "position": 16912,
+            "id": "decision-checklist-1-heading"
+          },
+          {
+            "level": 2,
+            "text": "Grants, VAT and discounts: where the deal is made",
+            "position": 23416,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How PCP, hire purchase and leasing change the monthly cost",
+            "position": 31205,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Who the 2026 new-car deal suits",
+            "position": 35944,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 38886,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 12,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "New vs used electric car: which is cheaper and which suits you?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 685,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4471,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4616,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: used usually wins on cash, new can win on package",
+            "position": 6168,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The four buying routes compared",
+            "position": 10622,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Four ways to buy an electric car in the UK in 2026",
+            "position": 11943,
+            "id": "decision-comparison-0-heading"
+          },
+          {
+            "level": 2,
+            "text": "New versus used on a cash purchase",
+            "position": 23637,
+            "id": "decision-pros-cons-1-heading"
+          },
+          {
+            "level": 3,
+            "text": "Pros",
+            "position": 23914,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Cons",
+            "position": 25110,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Purchase price, monthly cost and total cost",
+            "position": 26671,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Purchase price: the grant is only one lever",
+            "position": 26724,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Monthly cost: PCP and leasing hide the total",
+            "position": 32508,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Total cost over three to five years",
+            "position": 35720,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Which suits you",
+            "position": 40127,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Who each buying route suits",
+            "position": 40287,
+            "id": "decision-who-for-2-heading"
+          },
+          {
+            "level": 3,
+            "text": "Who this is for",
+            "position": 40472,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Who should avoid it",
+            "position": 41719,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to compare without being misled",
+            "position": 43669,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 46477,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 20,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 720,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2496,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2641,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: what public charging costs in 2026",
+            "position": 5129,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Public charging prices by speed",
+            "position": 11505,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Public charging options in the UK in 2026",
+            "position": 16384,
+            "id": "decision-comparison-0-heading"
+          },
+          {
+            "level": 2,
+            "text": "Relying on public charging for most of your charging",
+            "position": 27322,
+            "id": "decision-pros-cons-1-heading"
+          },
+          {
+            "level": 3,
+            "text": "Pros",
+            "position": 27644,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Cons",
+            "position": 28896,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Memberships, subscriptions and payment",
+            "position": 30471,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Destination and on-street charging",
+            "position": 36351,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to keep public charging cheap",
+            "position": 40103,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Is public charging now more expensive than petrol?",
+            "position": 45132,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 47470,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Sources, official data and how to verify claims",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1028,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Which source settles which claim",
+            "position": 2499,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 9711,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 9856,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Which source can settle which claim",
+            "position": 15865,
+            "id": "decision-comparison-0-heading"
+          },
+          {
+            "level": 2,
+            "text": "Official data and regulations: check the rule, not the summary",
+            "position": 28256,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Independent research and consumer bodies: what each can prove",
+            "position": 56978,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Industry and technical standards: what a specification promises",
+            "position": 68146,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Five checks that catch most bad EV numbers",
+            "position": 77014,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the evidence is thin, and how to label it",
+            "position": 90844,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 99034,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 12,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 767,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3026,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3171,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The big picture: charging access is the first domino",
+            "position": 4685,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "New versus used is a depreciation-and-risk trade",
+            "position": 10504,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the 2026 numbers pull in different directions",
+            "position": 18241,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How the guide’s pages fit together",
+            "position": 29809,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How the main routes compare when the pieces are combined",
+            "position": 31061,
+            "id": "decision-matrix-0-heading"
+          },
+          {
+            "level": 2,
+            "text": "Key takeaways across the section",
+            "position": 40212,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 49309,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1286,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: what an electric car costs to run in 2026",
+            "position": 3364,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 6482,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 6627,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Running costs line by line",
+            "position": 11443,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Five-year running costs at 7,100 miles a year (energy, VED and servicing)",
+            "position": 25497,
+            "id": "decision-tco-0-heading"
+          },
+          {
+            "level": 2,
+            "text": "Cost per mile and annual energy at 5,000, 10,000 and 15,000 miles",
+            "position": 28702,
+            "id": "decision-comparison-1-heading"
+          },
+          {
+            "level": 2,
+            "text": "Insurance, servicing, tax and annual running costs: EV versus petrol",
+            "position": 34325,
+            "id": "decision-comparison-2-heading"
+          },
+          {
+            "level": 2,
+            "text": "Depreciation and total-cost picture: EV versus petrol",
+            "position": 37821,
+            "id": "decision-comparison-3-heading"
+          },
+          {
+            "level": 2,
+            "text": "Weighted comparison of powertrain and charging routes",
+            "position": 41421,
+            "id": "decision-matrix-4-heading"
+          },
+          {
+            "level": 2,
+            "text": "Cost per mile at 5,000, 10,000 and 15,000 miles",
+            "position": 47157,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Depreciation, insurance and the missing evidence",
+            "position": 52212,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Which powertrain wins for which driver",
+            "position": 56225,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 60561,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Used electric car prices, battery health and how to buy safely in 2026",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 724,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 5775,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 5920,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: what a used electric car costs in 2026",
+            "position": 7675,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Used electric car prices by age and budget",
+            "position": 12131,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Used electric cars by budget band in 2026",
+            "position": 15573,
+            "id": "decision-comparison-0-heading"
+          },
+          {
+            "level": 2,
+            "text": "Checking battery state of health: what 95% and 78% mean",
+            "position": 27255,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The battery and history checklist",
+            "position": 32329,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Battery health and history checklist for a used EV",
+            "position": 33497,
+            "id": "decision-checklist-1-heading"
+          },
+          {
+            "level": 2,
+            "text": "Warranties, write-offs and the paper trail",
+            "position": 41724,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why used buyers still cannot get a battery certificate",
+            "position": 44412,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Who a used electric car suits, and who it does not",
+            "position": 48969,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Who a used electric car suits in 2026",
+            "position": 50100,
+            "id": "decision-who-for-2-heading"
+          },
+          {
+            "level": 3,
+            "text": "Who this is for",
+            "position": 50295,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Who should avoid it",
+            "position": 51640,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 54483,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Which electric car and charging setup suits your driving? Recommendations by driver type",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 716,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3514,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3659,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: charging access picks the setup",
+            "position": 5228,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use this page",
+            "position": 11113,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Recommended setups by driver type",
+            "position": 16368,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Which electric car and charging setup suits your driving?",
+            "position": 16924,
+            "id": "decision-recommendations-0-heading"
+          },
+          {
+            "level": 3,
+            "text": "Low-mileage driver",
+            "position": 17311,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "High-mileage commuter",
+            "position": 18530,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Driver with no off-street parking",
+            "position": 19823,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Company-car or salary-sacrifice driver",
+            "position": 21157,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Family with children",
+            "position": 22349,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Weighted fit of each driver type",
+            "position": 23523,
+            "id": "decision-matrix-1-heading"
+          },
+          {
+            "level": 2,
+            "text": "Who these recommendations are for",
+            "position": 30271,
+            "id": "decision-who-for-2-heading"
+          },
+          {
+            "level": 3,
+            "text": "Who this is for",
+            "position": 30462,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Who should avoid it",
+            "position": 32012,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Low-mileage drivers",
+            "position": 34467,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "High-mileage commuters",
+            "position": 37449,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Drivers with no off-street parking",
+            "position": 43759,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Company-car and salary-sacrifice drivers",
+            "position": 48496,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Families with children",
+            "position": 52131,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the evidence stops",
+            "position": 55734,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 57653,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 24,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}
