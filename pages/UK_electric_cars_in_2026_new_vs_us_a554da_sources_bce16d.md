@@ -411,80 +411,80 @@ last_modified_at: '2026-12-25 16:11:40'
 parent_title: UK Electric Cars Guide 2026
 parent_permalink: /uk-electric-cars-in-2026-new-vs-used/
 parent_nav_short_title: UK Electric Cars Guide 2026
-parent_heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+parent_heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 ancestor_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da
   title: UK Electric Cars Guide 2026
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK Electric Cars Guide 2026
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 breadcrumb_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da
   title: UK Electric Cars Guide 2026
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK Electric Cars Guide 2026
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 sibling_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257
-  title: 'Electric car glossary: key terms, units and standards | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Electric car glossary: key terms, units and standards | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /electric-car-glossary-key-terms-units/
   short_title: 'Electric car glossary: key terms, units and standards'
   heading_title: 'Electric car glossary: key terms, units and standards'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0
-  title: 'FAQ and myths | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'FAQ and myths | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /faq-and-myths/
   short_title: FAQ and myths
   heading_title: 'Electric cars in the UK in 2026: common questions and myths'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef
-  title: 'Grants, tax and salary sacrifice | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /grants-tax-and-salary-sacrifice-savings/
+  title: 'Grants, tax and salary sacrifice | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /grants-tax-and-salary-sacrifice/
   short_title: Grants, tax and salary sacrifice
-  heading_title: Grants, tax and salary sacrifice savings for electric cars in the UK in 2026
+  heading_title: Grants, tax and salary sacrifice for electric cars in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276
-  title: 'Home charging and tariffs | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /home-charging-costs-and-the-cheapest/
+  title: 'Home charging and tariffs | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /home-charging-costs-and-the-cheapest-ev/
   short_title: Home charging and tariffs
-  heading_title: Home charging costs and the cheapest tariffs for electric cars in the UK in 2026
+  heading_title: Home charging costs and the cheapest EV tariffs in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76
-  title: 'How electric cars work and what a UK driver can expect in 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /how-electric-cars-work-and-what-a-uk/
-  short_title: How electric cars work and what a UK driver can expect in 2026
-  heading_title: How electric cars work and what a UK driver can expect in 2026
+  title: 'How electric cars work: what UK drivers can expect in 2026 | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /how-electric-cars-work-what-uk-drivers/
+  short_title: 'How electric cars work: what UK drivers can expect in 2026'
+  heading_title: 'How electric cars work: what UK drivers can expect in 2026'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401
-  title: 'New EV prices 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'New EV prices 2026 | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /new-ev-prices-2026/
   short_title: New EV prices 2026
   heading_title: New electric car prices and deals in the UK in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c
-  title: 'New vs used | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'New vs used | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /new-vs-used-electric-car/
   short_title: New vs used
-  heading_title: 'New vs used electric car: which is cheaper and which suits you?'
+  heading_title: 'New vs used electric car: which is cheaper and suits you?'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948
-  title: 'Public charging costs | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Public charging costs | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /public-charging-costs-on-the-road/
   short_title: Public charging costs
-  heading_title: 'Public charging costs on the road in 2026: rapid, ultra rapid and destination charging'
+  heading_title: Public charging costs on the road in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be
-  title: 'The big picture | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'The big picture: how UK electric cars in 2026 fit together | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /the-big-picture-how-uk-electric-cars/
-  short_title: The big picture
-  heading_title: 'The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together'
+  short_title: 'The big picture: how UK electric cars in 2026 fit together'
+  heading_title: 'The big picture: how UK electric cars in 2026 fit together'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac
-  title: 'Total running costs of an electric car in the UK in 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Total running costs of an electric car in the UK in 2026 | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /total-running-costs-of-an-electric-car/
   short_title: Total running costs of an electric car in the UK in 2026
-  heading_title: 'Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol'
+  heading_title: Total running costs of an electric car in the UK in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a
-  title: 'Used EV prices and battery health | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Used EV prices and battery health | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /used-ev-prices-and-battery-health/
   short_title: Used EV prices and battery health
-  heading_title: Used electric car prices, battery health and how to buy safely in 2026
+  heading_title: Used electric car prices and battery health in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089
-  title: 'Which driver are you? | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Which driver are you? | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /which-driver-are-you/
   short_title: Which driver are you?
-  heading_title: Which electric car and charging setup suits your driving? Recommendations by driver type
+  heading_title: Which electric car and charging setup suits your driving?
 branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
@@ -492,7 +492,7 @@ up_link:
   title: UK electric cars in 2026 new vs used charging at h
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK electric cars in 2026 new vs used charging at h
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 toc_items:
 - level: 2
   text: Introduction
@@ -522,16 +522,16 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948
-  title: 'Public charging costs | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Public charging costs | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /public-charging-costs-on-the-road/
   short_title: Public charging costs
-  heading_title: 'Public charging costs on the road in 2026: rapid, ultra rapid and destination charging'
+  heading_title: Public charging costs on the road in 2026
 next_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be
-  title: 'The big picture | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'The big picture: how UK electric cars in 2026 fit together | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /the-big-picture-how-uk-electric-cars/
-  short_title: The big picture
-  heading_title: 'The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together'
+  short_title: 'The big picture: how UK electric cars in 2026 fit together'
+  heading_title: 'The big picture: how UK electric cars in 2026 fit together'
 header:
   og_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d-overview-social-7ebbb732b3.jpg
   preview_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d-overview.webp
@@ -614,11 +614,11 @@ The first test is competence: is this the body that makes the rule, measures the
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
-<li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>
-<li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
+<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK electric cars in 2026: new vs used, charging and costs</span></a></li>
+<li><a href="{{ '/how-electric-cars-work-what-uk-drivers/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work: what UK drivers can expect in 2026</span></a></li>
+<li><a href="{{ '/the-big-picture-how-uk-electric-cars/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how UK electric cars in 2026 fit together</span></a></li>
+<li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span></a></li>
 <li><a href="{{ '/electric-car-glossary-key-terms-units/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Electric car glossary: key terms, units and standards</span></a></li>
-<li><a href="{{ '/used-ev-prices-and-battery-health/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Used EV prices and battery health</span><span class="article-branch-link-heading">Used electric car prices, battery health and how to buy safely in 2026</span></a></li>
 </ul>
 </section>
 </div>

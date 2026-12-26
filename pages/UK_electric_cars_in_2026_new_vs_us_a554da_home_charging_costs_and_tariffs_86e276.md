@@ -27,16 +27,16 @@ show_ads: true
 description: An explainer page for UK electric car owners that answers how much home charging costs in 2026, which off-peak EV tariffs are cheapest, what a home charger...
 hero_summary: An explainer page for UK electric car owners that answers how much home charging costs in 2026, which off-peak EV tariffs are cheapest, what a home charger costs to install and what grants apply, and what drivers without off-street parking can do.
 layout: default
-permalink: /home-charging-costs-and-the-cheapest/
+permalink: /home-charging-costs-and-the-cheapest-ev/
 sidebar_expanded_urls:
 - /uk-electric-cars-in-2026-new-vs-used/
 nav_short_title: Home charging and tariffs
-title: Home charging costs and the cheapest tariffs for electric cars in the UK in 2026
-title_full: Home charging costs and the cheapest tariffs for electric cars in the UK in 2026 | UK Electric Cars Guide 2026
+title: Home charging costs and the cheapest EV tariffs in 2026
+title_full: Home charging costs and the cheapest EV tariffs in 2026 | UK Electric Cars Guide 2026
 display_title_short: Home charging and tariffs
 display_title: Home charging and tariffs
-heading_title: Home charging costs and the cheapest tariffs for electric cars in the UK in 2026
-page_heading_title: Home charging costs and the cheapest tariffs for electric cars in the UK in 2026
+heading_title: Home charging costs and the cheapest EV tariffs in 2026
+page_heading_title: Home charging costs and the cheapest EV tariffs in 2026
 infographic_count: 3
 site_visual_identity: signal-cobalt
 site_visual_identity_confidence: high
@@ -411,80 +411,80 @@ last_modified_at: '2026-12-25 16:12:46'
 parent_title: UK Electric Cars Guide 2026
 parent_permalink: /uk-electric-cars-in-2026-new-vs-used/
 parent_nav_short_title: UK Electric Cars Guide 2026
-parent_heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+parent_heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 ancestor_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da
   title: UK Electric Cars Guide 2026
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK Electric Cars Guide 2026
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 breadcrumb_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da
   title: UK Electric Cars Guide 2026
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK Electric Cars Guide 2026
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 sibling_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257
-  title: 'Electric car glossary: key terms, units and standards | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Electric car glossary: key terms, units and standards | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /electric-car-glossary-key-terms-units/
   short_title: 'Electric car glossary: key terms, units and standards'
   heading_title: 'Electric car glossary: key terms, units and standards'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0
-  title: 'FAQ and myths | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'FAQ and myths | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /faq-and-myths/
   short_title: FAQ and myths
   heading_title: 'Electric cars in the UK in 2026: common questions and myths'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef
-  title: 'Grants, tax and salary sacrifice | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /grants-tax-and-salary-sacrifice-savings/
+  title: 'Grants, tax and salary sacrifice | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /grants-tax-and-salary-sacrifice/
   short_title: Grants, tax and salary sacrifice
-  heading_title: Grants, tax and salary sacrifice savings for electric cars in the UK in 2026
+  heading_title: Grants, tax and salary sacrifice for electric cars in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76
-  title: 'How electric cars work and what a UK driver can... | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /how-electric-cars-work-and-what-a-uk/
-  short_title: How electric cars work and what a UK driver can...
-  heading_title: How electric cars work and what a UK driver can expect in 2026
+  title: 'How electric cars work: what UK drivers can expect... | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /how-electric-cars-work-what-uk-drivers/
+  short_title: 'How electric cars work: what UK drivers can expect...'
+  heading_title: 'How electric cars work: what UK drivers can expect in 2026'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401
-  title: 'New EV prices 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'New EV prices 2026 | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /new-ev-prices-2026/
   short_title: New EV prices 2026
   heading_title: New electric car prices and deals in the UK in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c
-  title: 'New vs used | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'New vs used | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /new-vs-used-electric-car/
   short_title: New vs used
-  heading_title: 'New vs used electric car: which is cheaper and which suits you?'
+  heading_title: 'New vs used electric car: which is cheaper and suits you?'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948
-  title: 'Public charging costs | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Public charging costs | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /public-charging-costs-on-the-road/
   short_title: Public charging costs
-  heading_title: 'Public charging costs on the road in 2026: rapid, ultra rapid and destination charging'
+  heading_title: Public charging costs on the road in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d
-  title: 'Sources and verification | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Sources and verification | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /sources-and-verification/
   short_title: Sources and verification
   heading_title: Sources, official data and how to verify claims
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be
-  title: 'The big picture | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'The big picture: how UK electric cars in 2026 fit together | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /the-big-picture-how-uk-electric-cars/
-  short_title: The big picture
-  heading_title: 'The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together'
+  short_title: 'The big picture: how UK electric cars in 2026 fit together'
+  heading_title: 'The big picture: how UK electric cars in 2026 fit together'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac
-  title: 'Total running costs of an electric car in the UK in 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Total running costs of an electric car in the UK in 2026 | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /total-running-costs-of-an-electric-car/
   short_title: Total running costs of an electric car in the UK in 2026
-  heading_title: 'Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol'
+  heading_title: Total running costs of an electric car in the UK in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a
-  title: 'Used EV prices and battery health | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Used EV prices and battery health | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /used-ev-prices-and-battery-health/
   short_title: Used EV prices and battery health
-  heading_title: Used electric car prices, battery health and how to buy safely in 2026
+  heading_title: Used electric car prices and battery health in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089
-  title: 'Which driver are you? | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Which driver are you? | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /which-driver-are-you/
   short_title: Which driver are you?
-  heading_title: Which electric car and charging setup suits your driving? Recommendations by driver type
+  heading_title: Which electric car and charging setup suits your driving?
 branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
@@ -492,7 +492,7 @@ up_link:
   title: UK electric cars in 2026 new vs used charging at h
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK electric cars in 2026 new vs used charging at h
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 toc_items:
 - level: 2
   text: Introduction
@@ -525,26 +525,26 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef
-  title: 'Grants, tax and salary sacrifice | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /grants-tax-and-salary-sacrifice-savings/
+  title: 'Grants, tax and salary sacrifice | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /grants-tax-and-salary-sacrifice/
   short_title: Grants, tax and salary sacrifice
-  heading_title: Grants, tax and salary sacrifice savings for electric cars in the UK in 2026
+  heading_title: Grants, tax and salary sacrifice for electric cars in 2026
 next_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76
-  title: 'How electric cars work and what a UK driver can... | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /how-electric-cars-work-and-what-a-uk/
-  short_title: How electric cars work and what a UK driver can...
-  heading_title: How electric cars work and what a UK driver can expect in 2026
+  title: 'How electric cars work: what UK drivers can expect... | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /how-electric-cars-work-what-uk-drivers/
+  short_title: 'How electric cars work: what UK drivers can expect...'
+  heading_title: 'How electric cars work: what UK drivers can expect in 2026'
 header:
-  og_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276-overview-social-9843b32547.jpg
+  og_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276-overview-social-fbf09be910.jpg
   preview_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276-overview-social-9843b32547.jpg
+image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276-overview-social-fbf09be910.jpg
 share_hook: 'The short answer: what home charging costs in 2026'
 social_card_layout: image
-social_image_alt: Preview card for "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026", with the selected article image beside the title.
+social_image_alt: Preview card for "Home charging costs and the cheapest EV tariffs in 2026", with the selected article image beside the title.
 archetype: consumer_research
 page_role: overview
 role_data:
@@ -556,7 +556,7 @@ role_data:
   - '"Charger installation typically costs around £800–£1,200; eligible renters and flat owners with private off-street parking can claim 75% up to £500 until 31 March 2027."'
   summary: Charging at home remained the cheapest way to run an electric car in the UK in 2026 — but only for drivers who can actually plug in at home and who choose the right electricity tariff. On a smart off-peak tariff, 7,000 miles of driving cost about £130 a year at 6.5p/kWh, against about £525 on the standard price cap at 26.32p/kWh and about £1,660 using public rapid chargers at 83p/kWh.
   intro: Charging at home remained the cheapest way to run an electric car in the UK in 2026 — but only for drivers who can actually plug in at home and who choose the right electricity tariff. On a smart off-peak tariff, 7,000 miles of driving cost about £130 a year at 6.5p/kWh, against about £525 on the standard price cap at 26.32p/kWh and about £1,660 using public rapid chargers at 83p/kWh.
-  heading: Home charging costs and the cheapest tariffs for electric cars in the UK in 2026
+  heading: Home charging costs and the cheapest EV tariffs in 2026
 source_count: 15
 decision_summary:
   verdict: Home charging is still the cheapest way to run an EV in 2026, but the cheapest tariff depends on your whole-house electricity use, your charging pattern and whether you can install a charger at all.
@@ -619,11 +619,11 @@ Charging at home remained the cheapest way to run an electric car in the UK in 2
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/public-charging-costs-on-the-road/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Public charging costs</span><span class="article-branch-link-heading">Public charging costs on the road in 2026: rapid, ultra rapid and destination charging</span></a></li>
-<li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>
+<li><a href="{{ '/public-charging-costs-on-the-road/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Public charging costs</span><span class="article-branch-link-heading">Public charging costs on the road in 2026</span></a></li>
+<li><a href="{{ '/how-electric-cars-work-what-uk-drivers/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work: what UK drivers can expect in 2026</span></a></li>
 <li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
-<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
-<li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
+<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK electric cars in 2026: new vs used, charging and costs</span></a></li>
+<li><a href="{{ '/the-big-picture-how-uk-electric-cars/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how UK electric cars in 2026 fit together</span></a></li>
 </ul>
 </section>
 </div>
@@ -632,11 +632,11 @@ Charging at home remained the cheapest way to run an electric car in the UK in 2
 
 ## The short answer: what home charging costs in 2026 {#the-short-answer-what-home-charging-costs-in-2026}
 
-The cost of home charging is mostly the cost of electricity, not the charger. A wallbox is a one-off installation cost; the running cost is the unit rate on your household tariff. At a typical 3.5 miles/kWh, 7,000 miles uses about 2,000 kWh. That costs about £130 on a 6.5p/kWh smart EV tariff<span class="citation-chip-wrap"><a class="citation-chip" href="https://octopus.energy/smart/intelligent-octopus-go/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 11.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.eonnext.com/electric-vehicles" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Electric vehicles. E.ON Next. Published 2026. https://www.eonnext.com/electric-vehicles. Accessed 25 December 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Electric vehicles. E.ON Next. Published 2026. https://www.eonnext.com/electric-vehicles. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 12.</span></span></span>, about £525 on the 26.32p/kWh standard price cap<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Energy price cap unit rates and standing charges. Ofgem. Updated 2026. https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges. Accessed 26 December 2026">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Energy price cap unit rates and standing charges. Ofgem. Updated 2026. https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges. Accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 15.</span></span></span>, and about £1,660 if you rely on public rapid chargers at Zapmap’s 83p/kWh average<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.zapmap.com/ev-stats/charging-price-index" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: UK EV Charging Price Index 2026: cost per kWh. Zapmap. Updated 2026. https://www.zapmap.com/ev-stats/charging-price-index. Accessed 26 December 2026">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">UK EV Charging Price Index 2026: cost per kWh. Zapmap. Updated 2026. https://www.zapmap.com/ev-stats/charging-price-index. Accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 14.</span></span></span>. Dividing those figures across 7,000 miles implies roughly 1.9p per mile on the smart tariff, 7.5p on the standard cap and 23.7p on public rapid charging, though your own figure will depend on the car’s efficiency and how much charging lands off-peak.
+The cost of home charging is mostly the cost of electricity, not the charger. A wallbox is a one-off installation cost; the running cost is the unit rate on your household tariff. At a typical 3.5 miles/kWh, 7,000 miles uses about 2,000 kWh. That costs about £130 on a 6.5p/kWh smart EV tariff<span class="citation-chip-wrap"><a class="citation-chip" href="https://octopus.energy/smart/intelligent-octopus-go/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 11.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.eonnext.com/electric-vehicles" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Electric vehicles. E.ON Next. Published 2026. https://www.eonnext.com/electric-vehicles. Accessed 25 December 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Electric vehicles. E.ON Next. Published 2026. https://www.eonnext.com/electric-vehicles. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 12.</span></span></span>, about £525 on the 26.32p/kWh standard price cap<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Energy price cap unit rates and standing charges. Ofgem. Updated 2026. https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges. Accessed 26 December 2026">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Energy price cap unit rates and standing charges. Ofgem. Updated 2026. https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges. Accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 15.</span></span></span>, and about £1,660 if you rely on public rapid chargers at Zapmap’s 83p/kWh average<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.zapmap.com/ev-stats/charging-price-index" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: UK EV Charging Price Index 2026: cost per kWh. Zapmap. Updated 2026. https://www.zapmap.com/ev-stats/charging-price-index. Accessed 26 December 2026">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">UK EV Charging Price Index 2026: cost per kWh. Zapmap. Updated 2026. https://www.zapmap.com/ev-stats/charging-price-index. Accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 14.</span></span></span>. Dividing those figures across 7,000 miles implies roughly 1.9p per mile on the smart tariff, 7.5p on the standard cap and 23.7p on public rapid charging. Your own figure will depend on the car’s efficiency and how much charging lands off-peak.
 
 The scale of the gap is easier to see per charge. Octopus EV estimates that a full charge at home can cost about £4.44 in a typical EV, compared with £33.20 for the same miles in an equivalent petrol car<span class="citation-chip-wrap"><a class="citation-chip" href="https://octopusev.com/ev-hub/electric-car-home-charging-cost" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Octopus EV. Updated 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Octopus EV. Updated 2026</span><span class="citation-popover-title">Electric car home charging cost: 2026 guide</span></span></span>. The exact numbers move with tariff rates and battery size, but the direction is clear: home charging is the cheapest route, and public rapid charging is the most expensive.
 
-The 2026 market has also become more competitive. By late 2026, headline EV rates on the main suppliers’ dedicated tariffs were around 6.5p–6.66p/kWh<span class="citation-chip-wrap"><a class="citation-chip" href="https://octopus.energy/smart/intelligent-octopus-go/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 11.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.eonnext.com/electric-vehicles" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Electric vehicles. E.ON Next. Published 2026. https://www.eonnext.com/electric-vehicles. Accessed 25 December 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Electric vehicles. E.ON Next. Published 2026. https://www.eonnext.com/electric-vehicles. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 12.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.edfenergy.com/electric-cars/tariffs" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 13.</span></span></span>, against a capped standard rate of 26.32p/kWh<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Energy price cap unit rates and standing charges. Ofgem. Updated 2026. https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges. Accessed 26 December 2026">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Energy price cap unit rates and standing charges. Ofgem. Updated 2026. https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges. Accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 15.</span></span></span> — a gap of about 20p/kWh, or roughly £400 a year for a driver using 2,000 kWh. Rates change frequently and vary by region, so treat any quoted rate as a snapshot rather than a fixed entitlement.
+The 2026 market has also become more competitive. By late 2026, headline EV rates on the main suppliers’ dedicated tariffs were around 6.5p–6.66p/kWh<span class="citation-chip-wrap"><a class="citation-chip" href="https://octopus.energy/smart/intelligent-octopus-go/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 11.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.eonnext.com/electric-vehicles" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Electric vehicles. E.ON Next. Published 2026. https://www.eonnext.com/electric-vehicles. Accessed 25 December 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Electric vehicles. E.ON Next. Published 2026. https://www.eonnext.com/electric-vehicles. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 12.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.edfenergy.com/electric-cars/tariffs" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 13.</span></span></span>, against a capped standard rate of 26.32p/kWh<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Energy price cap unit rates and standing charges. Ofgem. Updated 2026. https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges. Accessed 26 December 2026">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Energy price cap unit rates and standing charges. Ofgem. Updated 2026. https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges. Accessed 26 December 2026</span><span class="citation-popover-snippet">See endnote 15.</span></span></span>. That is a gap of about 20p/kWh, or roughly £400 a year for a driver using 2,000 kWh. Rates change frequently and vary by region, so treat any quoted rate as a snapshot rather than a fixed entitlement.
 
 
 

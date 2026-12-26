@@ -25,16 +25,16 @@ show_ads: true
 description: An explainer page for UK drivers that answers which grants, tax breaks and salary-sacrifice savings are available for electric cars in 2026, including...
 hero_summary: An explainer page for UK drivers that answers which grants, tax breaks and salary-sacrifice savings are available for electric cars in 2026, including vehicle grants, chargepoint grants, VED, Benefit-in-Kind company-car tax, salary sacrifice and local charges.
 layout: default
-permalink: /grants-tax-and-salary-sacrifice-savings/
+permalink: /grants-tax-and-salary-sacrifice/
 sidebar_expanded_urls:
 - /uk-electric-cars-in-2026-new-vs-used/
 nav_short_title: Grants, tax and salary sacrifice
-title: Grants, tax and salary sacrifice savings for electric cars in the UK in 2026
-title_full: Grants, tax and salary sacrifice savings for electric cars in the UK in 2026 | UK Electric Cars Guide 2026
+title: Grants, tax and salary sacrifice for electric cars in 2026
+title_full: Grants, tax and salary sacrifice for electric cars in 2026 | UK Electric Cars Guide 2026
 display_title_short: Grants, tax and salary sacrifice
-display_title: Grants, tax and salary sacrifice savings for electric cars in the UK in 2026
-heading_title: Grants, tax and salary sacrifice savings for electric cars in the UK in 2026
-page_heading_title: Grants, tax and salary sacrifice savings for electric cars in the UK in 2026
+display_title: Grants, tax and salary sacrifice for electric cars in 2026
+heading_title: Grants, tax and salary sacrifice for electric cars in 2026
+page_heading_title: Grants, tax and salary sacrifice for electric cars in 2026
 infographic_count: 3
 site_visual_identity: signal-cobalt
 site_visual_identity_confidence: high
@@ -409,80 +409,80 @@ last_modified_at: '2026-12-25 16:12:45'
 parent_title: UK Electric Cars Guide 2026
 parent_permalink: /uk-electric-cars-in-2026-new-vs-used/
 parent_nav_short_title: UK Electric Cars Guide 2026
-parent_heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+parent_heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 ancestor_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da
   title: UK Electric Cars Guide 2026
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK Electric Cars Guide 2026
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 breadcrumb_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da
   title: UK Electric Cars Guide 2026
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK Electric Cars Guide 2026
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 sibling_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257
-  title: 'Electric car glossary: key terms, units and standards | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Electric car glossary: key terms, units and standards | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /electric-car-glossary-key-terms-units/
   short_title: 'Electric car glossary: key terms, units and standards'
   heading_title: 'Electric car glossary: key terms, units and standards'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0
-  title: 'FAQ and myths | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'FAQ and myths | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /faq-and-myths/
   short_title: FAQ and myths
   heading_title: 'Electric cars in the UK in 2026: common questions and myths'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276
-  title: 'Home charging and tariffs | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /home-charging-costs-and-the-cheapest/
+  title: 'Home charging and tariffs | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /home-charging-costs-and-the-cheapest-ev/
   short_title: Home charging and tariffs
-  heading_title: Home charging costs and the cheapest tariffs for electric cars in the UK in 2026
+  heading_title: Home charging costs and the cheapest EV tariffs in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76
-  title: 'How electric cars work and what a UK driver can expect in 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /how-electric-cars-work-and-what-a-uk/
-  short_title: How electric cars work and what a UK driver can expect in 2026
-  heading_title: How electric cars work and what a UK driver can expect in 2026
+  title: 'How electric cars work: what UK drivers can expect in 2026 | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /how-electric-cars-work-what-uk-drivers/
+  short_title: 'How electric cars work: what UK drivers can expect in 2026'
+  heading_title: 'How electric cars work: what UK drivers can expect in 2026'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401
-  title: 'New EV prices 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'New EV prices 2026 | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /new-ev-prices-2026/
   short_title: New EV prices 2026
   heading_title: New electric car prices and deals in the UK in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c
-  title: 'New vs used | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'New vs used | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /new-vs-used-electric-car/
   short_title: New vs used
-  heading_title: 'New vs used electric car: which is cheaper and which suits you?'
+  heading_title: 'New vs used electric car: which is cheaper and suits you?'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948
-  title: 'Public charging costs | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Public charging costs | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /public-charging-costs-on-the-road/
   short_title: Public charging costs
-  heading_title: 'Public charging costs on the road in 2026: rapid, ultra rapid and destination charging'
+  heading_title: Public charging costs on the road in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d
-  title: 'Sources and verification | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Sources and verification | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /sources-and-verification/
   short_title: Sources and verification
   heading_title: Sources, official data and how to verify claims
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be
-  title: 'The big picture | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'The big picture: how UK electric cars in 2026 fit together | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /the-big-picture-how-uk-electric-cars/
-  short_title: The big picture
-  heading_title: 'The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together'
+  short_title: 'The big picture: how UK electric cars in 2026 fit together'
+  heading_title: 'The big picture: how UK electric cars in 2026 fit together'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac
-  title: 'Total running costs of an electric car in the UK in 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Total running costs of an electric car in the UK in 2026 | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /total-running-costs-of-an-electric-car/
   short_title: Total running costs of an electric car in the UK in 2026
-  heading_title: 'Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol'
+  heading_title: Total running costs of an electric car in the UK in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a
-  title: 'Used EV prices and battery health | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Used EV prices and battery health | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /used-ev-prices-and-battery-health/
   short_title: Used EV prices and battery health
-  heading_title: Used electric car prices, battery health and how to buy safely in 2026
+  heading_title: Used electric car prices and battery health in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089
-  title: 'Which driver are you? | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Which driver are you? | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /which-driver-are-you/
   short_title: Which driver are you?
-  heading_title: Which electric car and charging setup suits your driving? Recommendations by driver type
+  heading_title: Which electric car and charging setup suits your driving?
 branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
@@ -490,7 +490,7 @@ up_link:
   title: UK electric cars in 2026 new vs used charging at h
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK electric cars in 2026 new vs used charging at h
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 toc_items:
 - level: 2
   text: Introduction
@@ -523,26 +523,26 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0
-  title: 'FAQ and myths | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'FAQ and myths | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /faq-and-myths/
   short_title: FAQ and myths
   heading_title: 'Electric cars in the UK in 2026: common questions and myths'
 next_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276
-  title: 'Home charging and tariffs | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /home-charging-costs-and-the-cheapest/
+  title: 'Home charging and tariffs | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /home-charging-costs-and-the-cheapest-ev/
   short_title: Home charging and tariffs
-  heading_title: Home charging costs and the cheapest tariffs for electric cars in the UK in 2026
+  heading_title: Home charging costs and the cheapest EV tariffs in 2026
 header:
-  og_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef-overview-social-c659cf5517.jpg
+  og_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef-overview-social-092ecf3849.jpg
   preview_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef-overview-social-c659cf5517.jpg
+image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef-overview-social-092ecf3849.jpg
 share_hook: VED and Benefit in Kind in 2026 27
 social_card_layout: image
-social_image_alt: Preview card for "Grants, tax and salary sacrifice savings for electric cars in the UK in 2026", with the selected article image beside the title.
+social_image_alt: Preview card for "Grants, tax and salary sacrifice for electric cars in 2026", with the selected article image beside the title.
 archetype: consumer_research
 page_role: overview
 role_data:
@@ -554,7 +554,7 @@ role_data:
   - So every £1 sacrificed costs about 72p in take-home pay at the basic rate, 58p at 40% and 53p at 45%.
   summary: EV incentives in 2026 are not one grant but a stack of separate mechanisms, each aimed at a different buyer. A private buyer of a new electric car can get up to £3,750 off the purchase price because the dealer applies the Electric Car Grant at the point of sale. A renter or flat dweller with private parking can claim up to £500 towards a home charger, but homeowners with a driveway cannot, and the scheme ends on 31 March 2027.
   intro: EV incentives in 2026 are not one grant but a stack of separate mechanisms, each aimed at a different buyer. A private buyer of a new electric car can get up to £3,750 off the purchase price because the dealer applies the Electric Car Grant at the point of sale. A renter or flat dweller with private parking can claim up to £500 towards a home charger, but homeowners with a driveway cannot, and the scheme ends on 31 March 2027.
-  heading: Grants, tax and salary sacrifice savings for electric cars in the UK in 2026
+  heading: Grants, tax and salary sacrifice for electric cars in 2026
 source_count: 17
 decision_summary:
   verdict: The biggest 2026 subsidies are reserved for new cars, company-car drivers and renters with private parking; a private cash buyer of a used EV gets almost nothing from the grant system, which is why salary sacrifice and Benefit-in-Kind savings change the answer for employees.
@@ -611,11 +611,11 @@ EV incentives in 2026 are not one grant but a stack of separate mechanisms, each
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
-<li><a href="{{ '/which-driver-are-you/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which driver are you?</span><span class="article-branch-link-heading">Which electric car and charging setup suits your driving? Recommendations by driver type</span></a></li>
+<li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span></a></li>
+<li><a href="{{ '/which-driver-are-you/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which driver are you?</span><span class="article-branch-link-heading">Which electric car and charging setup suits your driving?</span></a></li>
 <li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Electric cars in the UK in 2026: common questions and myths</span></a></li>
-<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
-<li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>
+<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK electric cars in 2026: new vs used, charging and costs</span></a></li>
+<li><a href="{{ '/how-electric-cars-work-what-uk-drivers/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work: what UK drivers can expect in 2026</span></a></li>
 </ul>
 </section>
 </div>
@@ -754,12 +754,12 @@ Most of the missed money in 2026 comes from timing and eligibility rather than f
 <h2 id="decision-checklist-1-heading" class="decision-component-title">Grant, tax and salary-sacrifice checklist</h2>
 <p class="decision-component-intro">Work through this before ordering a car or opting into a scheme.</p>
 <ul class="decision-checklist-list">
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Confirm the exact version is on the current grant list<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The car grant is version-specific and the list changes as models are added and prices move.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check the exact trim against the current official list and look for the grant deduction on the dealer quote.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Confirm the exact version is on the current grant list<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The car grant is version-specific and the list changes as models are added and prices move.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check the exact trim against the current official list and the dealer quote.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check the list price is at or below £37,000<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The grant is capped at £37,000 list price, and factory options can push a car over the line.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask for the list price including your options, not the base price.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Confirm whether the grant is applied by the dealer<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">There is nothing for the buyer to claim; the dealer or leasing company deducts it.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask the dealer to show the deduction on the order form.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check your eligibility for the chargepoint grant</p><p class="decision-checklist-why">Up to £500 is limited to renters and flat owners with private parking and ends 31 March 2027.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Confirm your tenure, get written permission if you rent, and apply through an approved installer.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Establish the car&#x27;s VED position from its registration<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Cars registered on or after 1 April 2025 pay £10 first year then £200, but older registrations differ.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Check the individual vehicle&#x27;s registration date rather than assuming the new-car rule applies.</p></div></li>
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask your employer for the P11D value and the BIK rate for your tax year<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">BIK is charged on P11D value; the rate rises from 4% in 2026/27 to 10% by 2030/31.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Request the P11D value in writing and check the first and final year rates.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask your employer for the P11D value and the BIK rate for your tax year<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">BIK is charged on P11D value; the rate rises to 10% by 2030/31.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Request the P11D value in writing and check the first and final year rates.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check that sacrifice leaves you above the National Minimum Wage<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">A scheme cannot reduce pay below the legal minimum.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask HR to confirm in writing, and check the effect on take-home pay.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check pension and mortgage implications<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Salary sacrifice reduces pensionable pay and can affect affordability assessments.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask your employer and pension provider whether contributions are based on the reduced salary, and speak to a lender if you plan to borrow.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Ask what the scheme includes and what early exit costs</p><p class="decision-checklist-why">Inclusions such as maintenance and insurance, and early-termination cover, vary by scheme.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Get the inclusions and early-termination terms in writing, and compare the net monthly cost with a cash quote.</p></div></li>

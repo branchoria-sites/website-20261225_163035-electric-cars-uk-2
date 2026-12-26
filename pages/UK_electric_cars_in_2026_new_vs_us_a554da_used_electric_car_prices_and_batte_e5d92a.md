@@ -31,12 +31,12 @@ permalink: /used-ev-prices-and-battery-health/
 sidebar_expanded_urls:
 - /uk-electric-cars-in-2026-new-vs-used/
 nav_short_title: Used EV prices and battery health
-title: Used electric car prices, battery health and how to buy safely in 2026
-title_full: Used electric car prices, battery health and how to buy safely in 2026 | UK Electric Cars Guide 2026
+title: Used electric car prices and battery health in 2026
+title_full: Used electric car prices and battery health in 2026 | UK Electric Cars Guide 2026
 display_title_short: Used EV prices and battery health
 display_title: Used EV prices and battery health
-heading_title: Used electric car prices, battery health and how to buy safely in 2026
-page_heading_title: Used electric car prices, battery health and how to buy safely in 2026
+heading_title: Used electric car prices and battery health in 2026
+page_heading_title: Used electric car prices and battery health in 2026
 infographic_count: 3
 site_visual_identity: signal-cobalt
 site_visual_identity_confidence: high
@@ -411,80 +411,80 @@ last_modified_at: '2026-12-25 16:13:01'
 parent_title: UK Electric Cars Guide 2026
 parent_permalink: /uk-electric-cars-in-2026-new-vs-used/
 parent_nav_short_title: UK Electric Cars Guide 2026
-parent_heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+parent_heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 ancestor_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da
   title: UK Electric Cars Guide 2026
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK Electric Cars Guide 2026
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 breadcrumb_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da
   title: UK Electric Cars Guide 2026
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK Electric Cars Guide 2026
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 sibling_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257
-  title: 'Electric car glossary: key terms, units and standards | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Electric car glossary: key terms, units and standards | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /electric-car-glossary-key-terms-units/
   short_title: 'Electric car glossary: key terms, units and standards'
   heading_title: 'Electric car glossary: key terms, units and standards'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0
-  title: 'FAQ and myths | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'FAQ and myths | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /faq-and-myths/
   short_title: FAQ and myths
   heading_title: 'Electric cars in the UK in 2026: common questions and myths'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef
-  title: 'Grants, tax and salary sacrifice | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /grants-tax-and-salary-sacrifice-savings/
+  title: 'Grants, tax and salary sacrifice | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /grants-tax-and-salary-sacrifice/
   short_title: Grants, tax and salary sacrifice
-  heading_title: Grants, tax and salary sacrifice savings for electric cars in the UK in 2026
+  heading_title: Grants, tax and salary sacrifice for electric cars in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276
-  title: 'Home charging and tariffs | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /home-charging-costs-and-the-cheapest/
+  title: 'Home charging and tariffs | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /home-charging-costs-and-the-cheapest-ev/
   short_title: Home charging and tariffs
-  heading_title: Home charging costs and the cheapest tariffs for electric cars in the UK in 2026
+  heading_title: Home charging costs and the cheapest EV tariffs in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76
-  title: 'How electric cars work and what a UK driver can expect in 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /how-electric-cars-work-and-what-a-uk/
-  short_title: How electric cars work and what a UK driver can expect in 2026
-  heading_title: How electric cars work and what a UK driver can expect in 2026
+  title: 'How electric cars work: what UK drivers can expect in 2026 | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /how-electric-cars-work-what-uk-drivers/
+  short_title: 'How electric cars work: what UK drivers can expect in 2026'
+  heading_title: 'How electric cars work: what UK drivers can expect in 2026'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401
-  title: 'New EV prices 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'New EV prices 2026 | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /new-ev-prices-2026/
   short_title: New EV prices 2026
   heading_title: New electric car prices and deals in the UK in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c
-  title: 'New vs used | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'New vs used | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /new-vs-used-electric-car/
   short_title: New vs used
-  heading_title: 'New vs used electric car: which is cheaper and which suits you?'
+  heading_title: 'New vs used electric car: which is cheaper and suits you?'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948
-  title: 'Public charging costs | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Public charging costs | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /public-charging-costs-on-the-road/
   short_title: Public charging costs
-  heading_title: 'Public charging costs on the road in 2026: rapid, ultra rapid and destination charging'
+  heading_title: Public charging costs on the road in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d
-  title: 'Sources and verification | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Sources and verification | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /sources-and-verification/
   short_title: Sources and verification
   heading_title: Sources, official data and how to verify claims
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be
-  title: 'The big picture | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'The big picture: how UK electric cars in 2026 fit together | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /the-big-picture-how-uk-electric-cars/
-  short_title: The big picture
-  heading_title: 'The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together'
+  short_title: 'The big picture: how UK electric cars in 2026 fit together'
+  heading_title: 'The big picture: how UK electric cars in 2026 fit together'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac
-  title: 'Total running costs of an electric car in the UK in 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Total running costs of an electric car in the UK in 2026 | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /total-running-costs-of-an-electric-car/
   short_title: Total running costs of an electric car in the UK in 2026
-  heading_title: 'Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol'
+  heading_title: Total running costs of an electric car in the UK in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089
-  title: 'Which driver are you? | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Which driver are you? | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /which-driver-are-you/
   short_title: Which driver are you?
-  heading_title: Which electric car and charging setup suits your driving? Recommendations by driver type
+  heading_title: Which electric car and charging setup suits your driving?
 branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
@@ -492,7 +492,7 @@ up_link:
   title: UK electric cars in 2026 new vs used charging at h
   permalink: /uk-electric-cars-in-2026-new-vs-used/
   short_title: UK electric cars in 2026 new vs used charging at h
-  heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 toc_items:
 - level: 2
   text: Introduction
@@ -525,38 +525,38 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac
-  title: 'Total running costs of an electric car in the UK in 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Total running costs of an electric car in the UK in 2026 | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /total-running-costs-of-an-electric-car/
   short_title: Total running costs of an electric car in the UK in 2026
-  heading_title: 'Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol'
+  heading_title: Total running costs of an electric car in the UK in 2026
 next_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089
-  title: 'Which driver are you? | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Which driver are you? | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /which-driver-are-you/
   short_title: Which driver are you?
-  heading_title: Which electric car and charging setup suits your driving? Recommendations by driver type
+  heading_title: Which electric car and charging setup suits your driving?
 header:
-  og_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a-overview-social-23da963a61.jpg
+  og_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a-overview-social-99107fcef2.jpg
   preview_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a-overview-social-23da963a61.jpg
+image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a-overview-social-99107fcef2.jpg
 share_hook: 'The short answer: what a used electric car costs in 2026'
 social_card_layout: image
-social_image_alt: Preview card for "Used electric car prices, battery health and how to buy safely in 2026", with the selected article image beside the title.
+social_image_alt: Preview card for "Used electric car prices and battery health in 2026", with the selected article image beside the title.
 archetype: consumer_research
 page_role: overview
 role_data:
   key_facts:
   - In 2026 the used electric car market stopped being a niche.
-  - Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%, and early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000.
+  - Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%.
+  - Early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000.
   - Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is a safe buy.
   - 'That turns on something no petrol or diesel car has to prove: the state of health of a battery pack that typically accounts for 30-50% of the car''s value, and which many sellers still do not publish in their adverts.'
-  - The short answer is that used electric cars in 2026 start at under £5,000 for older, short-range models and around £13,000 for the earliest larger-battery family cars, but you should buy on evidence rather than headline price.
-  summary: In 2026 the used electric car market stopped being a niche. Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%, and early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000. Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is a safe buy.
-  intro: In 2026 the used electric car market stopped being a niche. Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%, and early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000. Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is a safe buy.
-  heading: Used electric car prices, battery health and how to buy safely in 2026
+  summary: In 2026 the used electric car market stopped being a niche. Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%. Early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000. Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is a safe buy.
+  intro: In 2026 the used electric car market stopped being a niche. Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%. Early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000. Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is a safe buy.
+  heading: Used electric car prices and battery health in 2026
 source_count: 12
 decision_summary:
   verdict: Used electric cars are good value in 2026, but only when the battery state of health and remaining warranty are documented; an undocumented car is a negotiation, not a purchase.
@@ -602,7 +602,7 @@ site_identity:
 
 ## Introduction {#introduction}
 
-In 2026 the used electric car market stopped being a niche. Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%<span class="citation-chip-wrap"><a class="citation-chip" href="https://octopusev.com/ev-hub/used-electric-cars-worth-it" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Octopus EV. . Published 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Octopus EV. . Published 2026</span><span class="citation-popover-title">Are used electric cars worth it? 2026 data</span></span></span>, and early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.autoexpress.co.uk/hyundai/ioniq-5/370714/used-car-year-2026-hyundai-ioniq-5" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Auto Express. Published 2026. . Published 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Auto Express. Published 2026. . Published 2026</span><span class="citation-popover-title">Used Car of the Year 2026 is the Hyundai Ioniq 5</span></span></span>. Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is a safe buy. That turns on something no petrol or diesel car has to prove: the state of health of a battery pack that typically accounts for 30-50% of the car's value<span class="citation-chip-wrap"><a class="citation-chip" href="https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: isitagoodcar.com. Published 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">isitagoodcar.com. Published 2026</span><span class="citation-popover-title">Buying a Used EV UK 2026: Battery Health &amp; Range Guide</span></span></span>, and which many sellers still do not publish in their adverts<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.autoexpress.co.uk/opinion/368959/its-time-to-be-clear-and-honest-about-battery-health-used-electric-cars" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Auto Express. Published 2026. . Published 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Auto Express. Published 2026. . Published 2026</span><span class="citation-popover-title">It&#x27;s time to be clear and honest about battery health on used electric cars</span></span></span>.
+In 2026 the used electric car market stopped being a niche. Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%<span class="citation-chip-wrap"><a class="citation-chip" href="https://octopusev.com/ev-hub/used-electric-cars-worth-it" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Octopus EV. . Published 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Octopus EV. . Published 2026</span><span class="citation-popover-title">Are used electric cars worth it? 2026 data</span></span></span>. Early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.autoexpress.co.uk/hyundai/ioniq-5/370714/used-car-year-2026-hyundai-ioniq-5" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Auto Express. Published 2026. . Published 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Auto Express. Published 2026. . Published 2026</span><span class="citation-popover-title">Used Car of the Year 2026 is the Hyundai Ioniq 5</span></span></span>. Prices have fallen far enough that the live question is no longer whether a used EV is affordable, but whether a particular one is a safe buy. That turns on something no petrol or diesel car has to prove: the state of health of a battery pack that typically accounts for 30-50% of the car's value<span class="citation-chip-wrap"><a class="citation-chip" href="https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: isitagoodcar.com. Published 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">isitagoodcar.com. Published 2026</span><span class="citation-popover-title">Buying a Used EV UK 2026: Battery Health &amp; Range Guide</span></span></span>, and which many sellers still do not publish in their adverts<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.autoexpress.co.uk/opinion/368959/its-time-to-be-clear-and-honest-about-battery-health-used-electric-cars" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Auto Express. Published 2026. . Published 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Auto Express. Published 2026. . Published 2026</span><span class="citation-popover-title">It&#x27;s time to be clear and honest about battery health on used electric cars</span></span></span>.
 
 The short answer is that used [electric cars in]({{ 'faq-and-myths/' | relative_url }}) 2026 start at under £5,000 for older, short-range models<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.autotrader.co.uk/content/features/buying-a-used-electric-car" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: AutoTrader. . Published 2023">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">AutoTrader. . Published 2023</span><span class="citation-popover-title">Used electric cars in 2026: Is it finally time to buy?</span></span></span> and around £13,000 for the earliest larger-battery family cars<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.autoexpress.co.uk/hyundai/ioniq-5/370714/used-car-year-2026-hyundai-ioniq-5" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Auto Express. Published 2026. . Published 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Auto Express. Published 2026. . Published 2026</span><span class="citation-popover-title">Used Car of the Year 2026 is the Hyundai Ioniq 5</span></span></span>, but you should buy on evidence rather than headline price. Ask for a written State of Health figure, confirm what is left of the battery warranty, and run the usual history checks. Age, more than mileage, is what shapes the asking price<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.mdpi.com/2032-6653/18/1/2" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: World Electric Vehicle Journal (Fraunhofer Institute for Systems and Innovation Research ISI). Published 2026. . Published 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">World Electric Vehicle Journal (Fraunhofer Institute for Systems and Innovation Research ISI). Published 2026. . Published 2026</span><span class="citation-popover-title">Prices and Resale Values of Used Battery Electric Vehicles: Evidence from Germany</span></span></span>, so a three- or four-year-old car with a documented test and warranty cover left is usually the strongest value.
 
@@ -617,11 +617,11 @@ The short answer is that used [electric cars in]({{ 'faq-and-myths/' | relative_
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
-<li><a href="{{ '/grants-tax-and-salary-sacrifice-savings/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants, tax and salary sacrifice</span><span class="article-branch-link-heading">Grants, tax and salary sacrifice savings for electric cars in the UK in 2026</span></a></li>
-<li><a href="{{ '/which-driver-are-you/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which driver are you?</span><span class="article-branch-link-heading">Which electric car and charging setup suits your driving? Recommendations by driver type</span></a></li>
+<li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span></a></li>
+<li><a href="{{ '/grants-tax-and-salary-sacrifice/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants, tax and salary sacrifice</span><span class="article-branch-link-heading">Grants, tax and salary sacrifice for electric cars in 2026</span></a></li>
+<li><a href="{{ '/which-driver-are-you/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which driver are you?</span><span class="article-branch-link-heading">Which electric car and charging setup suits your driving?</span></a></li>
 <li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Electric cars in the UK in 2026: common questions and myths</span></a></li>
-<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
+<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK electric cars in 2026: new vs used, charging and costs</span></a></li>
 </ul>
 </section>
 </div>
@@ -740,7 +740,7 @@ The checks that matter split into two groups: what the battery can prove, and wh
 <h2 id="decision-checklist-1-heading" class="decision-component-title">Battery health and history checklist for a used EV</h2>
 <p class="decision-component-intro">Use this before travelling to view a car, and again before handing over money.</p>
 <ul class="decision-checklist-list">
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Get the State of Health in writing<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The pack is typically 30-50% of the car&#x27;s value, and few dealers publish battery health on the advert.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask for a dated SoH report naming the percentage and how it was measured; insist it appears on the invoice.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Get the State of Health in writing<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">The pack is typically 30-50% of the car&#x27;s value, and few dealers publish battery health on the advert.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask for a dated SoH report naming the percentage and method; insist it appears on the invoice.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Check the remaining battery warranty<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Most makers offer an 8-year/100,000-mile battery warranty that transfers to later owners, but terms vary.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Confirm first registration date, mileage, transfer terms and the claim threshold.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Judge SoH against age and mileage<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">95% at 40,000 miles is excellent; 78% means real range loss and a resale hit.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Compare the quoted SoH with the car&#x27;s age and mileage.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Verify predicted range at full charge<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Real-world range runs 15-25% below WLTP even when new.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> On the test drive, note the car&#x27;s own predicted range at full charge and the trip-computer efficiency figure in miles per kWh.</p></div></li>
@@ -809,7 +809,7 @@ The evidence points to a clear split. Used makes most sense where the car's weak
 </section>
 
 
-Two useful comparisons sit outside this page's scope but drive the same decision. Whether a new or nearly new car is cheaper overall, after the grant and first-years depreciation, is settled by the new versus used comparison; the real monthly cost of ownership, including charging at home and on the road, belongs in the [total running costs]({{ 'total-running-costs-of-an-electric-car/' | relative_url }}) analysis. This page's job is narrower: know what the used car is worth, prove the battery, and check the history before money changes hands.
+Two useful comparisons sit outside this page's scope but drive the same decision. Whether a new or nearly new car is cheaper overall, after the grant and first-years depreciation, is settled by the new versus used comparison. The real monthly cost of ownership, including charging at home and on the road, belongs in the [total running costs]({{ 'total-running-costs-of-an-electric-car/' | relative_url }}) analysis. This page's job is narrower: know what the used car is worth, prove the battery, and check the history before money changes hands.
 
 
 

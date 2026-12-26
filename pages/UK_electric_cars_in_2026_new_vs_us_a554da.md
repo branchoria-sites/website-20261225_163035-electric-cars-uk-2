@@ -27,13 +27,13 @@ description: In 2026, the cheapest way to run an electric car in the UK is usual
 hero_summary: In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an off-peak tariff. That combination can cut energy costs to about 1.4p per mile in an efficient car, against about 15.5p per mile for a 45mpg petrol car.
 layout: default
 permalink: /uk-electric-cars-in-2026-new-vs-used/
-nav_short_title: 'UK Electric Cars in 2026: New vs Used, Charging...'
-title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-title_full: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-display_title_short: 'UK Electric Cars in 2026: New vs Used, Charging...'
-display_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-page_heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+nav_short_title: 'UK electric cars in 2026: new vs used, charging...'
+title: 'UK electric cars in 2026: new vs used, charging and costs'
+title_full: 'UK electric cars in 2026: new vs used, charging and costs'
+display_title_short: 'UK electric cars in 2026: new vs used, charging...'
+display_title: 'UK electric cars in 2026: new vs used, charging and costs'
+heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
+page_heading_title: 'UK electric cars in 2026: new vs used, charging and costs'
 infographic_count: 3
 page_website_name: UK Electric Cars Guide 2026
 page_banner_line: 'An independent, evidence-led guide to buying and running an electric car in the UK in 2026: new vs used prices, home and public...'
@@ -404,75 +404,75 @@ date: '2026-12-25 16:11:39'
 last_modified_at: '2026-12-25 16:11:39'
 child_links:
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_index
-  title: 'All Topics | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'All Topics | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
   short_title: All Topics
   heading_title: 'UK electric cars in 2026 new vs used charging at h: All Topics'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257
-  title: 'Electric car glossary: key terms, units and standards | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Electric car glossary: key terms, units and standards | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /electric-car-glossary-key-terms-units/
   short_title: 'Electric car glossary: key terms, units and standards'
   heading_title: 'Electric car glossary: key terms, units and standards'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0
-  title: 'FAQ and myths | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'FAQ and myths | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /faq-and-myths/
   short_title: FAQ and myths
   heading_title: 'Electric cars in the UK in 2026: common questions and myths'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef
-  title: 'Grants, tax and salary sacrifice | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /grants-tax-and-salary-sacrifice-savings/
+  title: 'Grants, tax and salary sacrifice | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /grants-tax-and-salary-sacrifice/
   short_title: Grants, tax and salary sacrifice
-  heading_title: Grants, tax and salary sacrifice savings for electric cars in the UK in 2026
+  heading_title: Grants, tax and salary sacrifice for electric cars in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276
-  title: 'Home charging and tariffs | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /home-charging-costs-and-the-cheapest/
+  title: 'Home charging and tariffs | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /home-charging-costs-and-the-cheapest-ev/
   short_title: Home charging and tariffs
-  heading_title: Home charging costs and the cheapest tariffs for electric cars in the UK in 2026
+  heading_title: Home charging costs and the cheapest EV tariffs in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76
-  title: 'How electric cars work and what a UK driver can expect in 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
-  permalink: /how-electric-cars-work-and-what-a-uk/
-  short_title: How electric cars work and what a UK driver can expect in 2026
-  heading_title: How electric cars work and what a UK driver can expect in 2026
+  title: 'How electric cars work: what UK drivers can expect in 2026 | UK electric cars in 2026: new vs used, charging and costs'
+  permalink: /how-electric-cars-work-what-uk-drivers/
+  short_title: 'How electric cars work: what UK drivers can expect in 2026'
+  heading_title: 'How electric cars work: what UK drivers can expect in 2026'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401
-  title: 'New EV prices 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'New EV prices 2026 | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /new-ev-prices-2026/
   short_title: New EV prices 2026
   heading_title: New electric car prices and deals in the UK in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c
-  title: 'New vs used | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'New vs used | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /new-vs-used-electric-car/
   short_title: New vs used
-  heading_title: 'New vs used electric car: which is cheaper and which suits you?'
+  heading_title: 'New vs used electric car: which is cheaper and suits you?'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948
-  title: 'Public charging costs | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Public charging costs | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /public-charging-costs-on-the-road/
   short_title: Public charging costs
-  heading_title: 'Public charging costs on the road in 2026: rapid, ultra rapid and destination charging'
+  heading_title: Public charging costs on the road in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d
-  title: 'Sources and verification | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Sources and verification | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /sources-and-verification/
   short_title: Sources and verification
   heading_title: Sources, official data and how to verify claims
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be
-  title: 'The big picture | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'The big picture: how UK electric cars in 2026 fit together | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /the-big-picture-how-uk-electric-cars/
-  short_title: The big picture
-  heading_title: 'The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together'
+  short_title: 'The big picture: how UK electric cars in 2026 fit together'
+  heading_title: 'The big picture: how UK electric cars in 2026 fit together'
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac
-  title: 'Total running costs of an electric car in the UK in 2026 | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Total running costs of an electric car in the UK in 2026 | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /total-running-costs-of-an-electric-car/
   short_title: Total running costs of an electric car in the UK in 2026
-  heading_title: 'Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol'
+  heading_title: Total running costs of an electric car in the UK in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a
-  title: 'Used EV prices and battery health | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Used EV prices and battery health | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /used-ev-prices-and-battery-health/
   short_title: Used EV prices and battery health
-  heading_title: Used electric car prices, battery health and how to buy safely in 2026
+  heading_title: Used electric car prices and battery health in 2026
 - basename: UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089
-  title: 'Which driver are you? | UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  title: 'Which driver are you? | UK electric cars in 2026: new vs used, charging and costs'
   permalink: /which-driver-are-you/
   short_title: Which driver are you?
-  heading_title: Which electric car and charging setup suits your driving? Recommendations by driver type
+  heading_title: Which electric car and charging setup suits your driving?
 branch_preview_limit: 8
 contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 toc_items:
@@ -512,15 +512,15 @@ toc_items:
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 header:
-  og_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da-overview-social-55e34d3a8b.jpg
+  og_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da-overview-social-9e0bbb557a.jpg
   preview_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da-overview-social-55e34d3a8b.jpg
+image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da-overview-social-9e0bbb557a.jpg
 share_hook: In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an off-peak tariff.
 social_card_layout: image
-social_image_alt: 'Preview card for "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs", with the selected article image beside the title.'
+social_image_alt: 'Preview card for "UK electric cars in 2026: new vs used, charging and costs", with the selected article image beside the title.'
 archetype: consumer_research
 page_role: overview
 role_data:
@@ -532,7 +532,7 @@ role_data:
   - This hub explains the trade-offs, the 2026 prices and incentives, and how to compare a new and used electric car on total cost rather than headline price.
   summary: In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an off-peak tariff. That combination can cut energy costs to about 1.4p per mile in an efficient car, against about 15.5p per mile for a 45mpg petrol car. But if you rely on rapid public charging, the same electric car can cost about 17.9p per mile, more than petrol.
   intro: In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an off-peak tariff. That combination can cut energy costs to about 1.4p per mile in an efficient car, against about 15.5p per mile for a 45mpg petrol car. But if you rely on rapid public charging, the same electric car can cost about 17.9p per mile, more than petrol.
-  heading: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
+  heading: 'UK electric cars in 2026: new vs used, charging and costs'
 source_count: 17
 decision_summary:
   verdict: For most UK households in 2026, a used or nearly new electric car charged at home on an off-peak tariff is the cheapest route; a new car only makes sense if the grant, warranty, company-car tax or salary-sacrifice savings outweigh the first-years depreciation.
@@ -595,11 +595,11 @@ The AA’s EV Readiness Index reported in late 2026 that home charging was 65% c
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>
-<li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
+<li><a href="{{ '/how-electric-cars-work-what-uk-drivers/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work: what UK drivers can expect in 2026</span></a></li>
+<li><a href="{{ '/the-big-picture-how-uk-electric-cars/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how UK electric cars in 2026 fit together</span></a></li>
+<li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span></a></li>
 <li><a href="{{ '/new-ev-prices-2026/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">New EV prices 2026</span><span class="article-branch-link-heading">New electric car prices and deals in the UK in 2026</span></a></li>
-<li><a href="{{ '/new-vs-used-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">New vs used</span><span class="article-branch-link-heading">New vs used electric car: which is cheaper and which suits you?</span></a></li>
-<li><a href="{{ '/electric-car-glossary-key-terms-units/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Electric car glossary: key terms, units and standards</span></a></li>
+<li><a href="{{ '/new-vs-used-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">New vs used</span><span class="article-branch-link-heading">New vs used electric car: which is cheaper and suits you?</span></a></li>
 </ul>
 </section>
 </div>
@@ -616,7 +616,7 @@ Electric cars are no longer a niche choice. Registration data reported for 2026 
 
 At the same time, the policy and cost landscape has become more complicated. The 2026 Electric Car Grant offers up to £3,750 or £1,500 depending on band, for cars with a list price of £37,000 or less, and runs to 31 March 2030<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.evcompared.co.uk/news/buying-and-owning/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: EV Compared, “Electric Car Buying Guide UK: Costs, Charging and Finance.” https://www.evcompared.co.uk/news/buying-and-owning/ Published 2026. Accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV Compared, “Electric Car Buying Guide UK: Costs, Charging and Finance.” https://www.evcompared.co.uk/news/buying-and-owning/ Published 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span>.<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/plug-in-car-van-grants" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: Zero emission vehicles eligible for a grant. GOV.UK. Published 2012. https://www.gov.uk/plug-in-car-van-grants. Accessed 25 December 2026">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Zero emission vehicles eligible for a grant. GOV.UK. Published 2012. https://www.gov.uk/plug-in-car-van-grants. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 14.</span></span></span> [New electric cars]({{ 'new-ev-prices-2026/' | relative_url }}) pay £10 road tax in their first year and £200 afterwards; cars over £50,000 list price can also attract the £440 expensive-car supplement for five years<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.evcompared.co.uk/news/buying-and-owning/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: EV Compared, “Electric Car Buying Guide UK: Costs, Charging and Finance.” https://www.evcompared.co.uk/news/buying-and-owning/ Published 2026. Accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV Compared, “Electric Car Buying Guide UK: Costs, Charging and Finance.” https://www.evcompared.co.uk/news/buying-and-owning/ Published 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.evcompared.co.uk/news/running-costs-and-tax/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: EV Compared, “How Much Does It Cost to Run an Electric Car? UK 2026.” https://www.evcompared.co.uk/news/running-costs-and-tax/ Published 2026. Accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV Compared, “How Much Does It Cost to Run an Electric Car? UK 2026.” https://www.evcompared.co.uk/news/running-costs-and-tax/ Published 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>.<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Vehicle tax for electric, zero and low emission vehicles. GOV.UK. Published 2024. https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles. Accessed 25 December 2026">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Vehicle tax for electric, zero and low emission vehicles. GOV.UK. Published 2024. https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles. Accessed 25 December 2026</span><span class="citation-popover-snippet">See endnote 15.</span></span></span> A pay-per-mile charge of 3p per mile for electric cars is scheduled to start on 1 April 2028, which would add £300 a year at 10,000 miles<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.evcompared.co.uk/news/running-costs-and-tax/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: EV Compared, “How Much Does It Cost to Run an Electric Car? UK 2026.” https://www.evcompared.co.uk/news/running-costs-and-tax/ Published 2026. Accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV Compared, “How Much Does It Cost to Run an Electric Car? UK 2026.” https://www.evcompared.co.uk/news/running-costs-and-tax/ Published 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>.
 
-[Public charging costs]({{ 'public-charging-costs-on-the-road/' | relative_url }}) are also under review. The government launched a review into public charging costs after warnings that rapid charging had become a barrier for drivers without driveways; ChargeUK reported a 38% rise in public charging costs since 2021<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.autoexpress.co.uk/news/369768/electric-car-charging-costs-review-launched-government" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Auto Express, “Electric car charging costs review launched by government.” https://www.autoexpress.co.uk/news/369768/electric-car-charging-costs-review-launched-government Published 2026. Accessed December 26, 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Auto Express, “Electric car charging costs review launched by government.” https://www.autoexpress.co.uk/news/369768/electric-car-charging-costs-review-launched-government Published 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 6.</span></span></span>. [Home charging costs]({{ 'home-charging-costs-and-the-cheapest/' | relative_url }}) fell 4% between February and the end of November 2026, while ultra-rapid public charging prices rose 3%<span class="citation-chip-wrap"><a class="citation-chip" href="https://fleetworld.co.uk/uks-ev-readiness-index-climbs-on-back-of-cost-savings-and-surging-used-demand/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: Fleet World, “UK’s EV Readiness Index climbs on back of cost savings and surging used demand.” https://fleetworld.co.uk/uks-ev-readiness-index-climbs-on-back-of-cost-savings-and-surging-used-demand/ Published 2026. Accessed December 26, 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Fleet World, “UK’s EV Readiness Index climbs on back of cost savings and surging used demand.” https://fleetworld.co.uk/uks-ev-readiness-index-climbs-on-back-of-cost-savings-and-surging-used-demand/ Published 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 9.</span></span></span>. The direction of travel matters: home charging is pulling further ahead of public rapid charging.
+[Public charging costs]({{ 'public-charging-costs-on-the-road/' | relative_url }}) are also under review. The government launched a review into public charging costs after warnings that rapid charging had become a barrier for drivers without driveways; ChargeUK reported a 38% rise in public charging costs since 2021<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.autoexpress.co.uk/news/369768/electric-car-charging-costs-review-launched-government" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Auto Express, “Electric car charging costs review launched by government.” https://www.autoexpress.co.uk/news/369768/electric-car-charging-costs-review-launched-government Published 2026. Accessed December 26, 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Auto Express, “Electric car charging costs review launched by government.” https://www.autoexpress.co.uk/news/369768/electric-car-charging-costs-review-launched-government Published 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 6.</span></span></span>. [Home charging costs]({{ 'home-charging-costs-and-the-cheapest-ev/' | relative_url }}) fell 4% between February and the end of November 2026, while ultra-rapid public charging prices rose 3%<span class="citation-chip-wrap"><a class="citation-chip" href="https://fleetworld.co.uk/uks-ev-readiness-index-climbs-on-back-of-cost-savings-and-surging-used-demand/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: Fleet World, “UK’s EV Readiness Index climbs on back of cost savings and surging used demand.” https://fleetworld.co.uk/uks-ev-readiness-index-climbs-on-back-of-cost-savings-and-surging-used-demand/ Published 2026. Accessed December 26, 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Fleet World, “UK’s EV Readiness Index climbs on back of cost savings and surging used demand.” https://fleetworld.co.uk/uks-ev-readiness-index-climbs-on-back-of-cost-savings-and-surging-used-demand/ Published 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 9.</span></span></span>. The direction of travel matters: home charging is pulling further ahead of public rapid charging.
 
 
 
@@ -680,7 +680,7 @@ Adding charging, road tax, insurance and servicing gives about £1,236 a year fo
 
 Against petrol, the EV’s advantage depends almost entirely on home charging. The published sources give a petrol benchmark of 45mpg and 15.5p per mile; diesel will vary with mpg and pump price, but the arithmetic is the same<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.evcompared.co.uk/news/running-costs-and-tax/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: EV Compared, “How Much Does It Cost to Run an Electric Car? UK 2026.” https://www.evcompared.co.uk/news/running-costs-and-tax/ Published 2026. Accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV Compared, “How Much Does It Cost to Run an Electric Car? UK 2026.” https://www.evcompared.co.uk/news/running-costs-and-tax/ Published 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>. If you charge at home off-peak, the energy cost is far below petrol. If you rely on rapid public charging, the energy cost can be higher than petrol, before insurance, servicing and depreciation are counted. That is the central trade-off of the 2026 market.
 
-## [Grants, tax and salary sacrifice]({{ 'grants-tax-and-salary-sacrifice-savings/' | relative_url }})
+## [Grants, tax and salary sacrifice]({{ 'grants-tax-and-salary-sacrifice/' | relative_url }})
 
 The main UK incentives in 2026 are the Electric Car Grant, the low benefit-in-kind rate for company cars, and salary sacrifice where an employer offers it. The grant is up to £3,750 or £1,500 for eligible cars with a list price of £37,000 or less, running to 31 March 2030<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.evcompared.co.uk/news/buying-and-owning/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: EV Compared, “Electric Car Buying Guide UK: Costs, Charging and Finance.” https://www.evcompared.co.uk/news/buying-and-owning/ Published 2026. Accessed December 26, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV Compared, “Electric Car Buying Guide UK: Costs, Charging and Finance.” https://www.evcompared.co.uk/news/buying-and-owning/ Published 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 4.</span></span></span>. Company-car tax is 4% of P11D value in 2026/27, rising to 10% by 2030/31; a 40% taxpayer with a £40,000 EV pays about £640 this year<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bestchargers.co.uk/electric-cars/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Best Chargers, “Switching to an Electric Car in the UK: The Complete 2026 Guide.” https://www.bestchargers.co.uk/electric-cars/ Updated 2026. Accessed December 26, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Best Chargers, “Switching to an Electric Car in the UK: The Complete 2026 Guide.” https://www.bestchargers.co.uk/electric-cars/ Updated 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.evcompared.co.uk/news/running-costs-and-tax/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: EV Compared, “How Much Does It Cost to Run an Electric Car? UK 2026.” https://www.evcompared.co.uk/news/running-costs-and-tax/ Published 2026. Accessed December 26, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">EV Compared, “How Much Does It Cost to Run an Electric Car? UK 2026.” https://www.evcompared.co.uk/news/running-costs-and-tax/ Published 2026. Accessed December 26, 2026</span><span class="citation-popover-snippet">See endnote 7.</span></span></span>. Salary sacrifice can reduce income tax and National Insurance because the car is paid for from gross pay, but the scheme’s administration fee, early-termination rules and pension implications need checking.
 
@@ -789,11 +789,11 @@ Use the guide in this order:
 
 1. Check your charging access first: home driveway, on-street charger, workplace charging or rapid-only.
 2. Estimate annual mileage and your realistic home-charging tariff, not the best advertised rate.
-3. Read [How electric cars work and what a UK driver can expect in 2026]({{ 'how-electric-cars-work-and-what-a-uk/' | relative_url }}) for range, battery size and charging speeds.
+3. Read [How electric cars work and what a UK driver can expect in 2026]({{ 'how-electric-cars-work-what-uk-drivers/' | relative_url }}) for range, battery size and charging speeds.
 4. Compare [New electric car prices and deals in the UK in 2026]({{ 'new-ev-prices-2026/' | relative_url }}) with [Used electric car prices, battery health and how to buy safely in 2026]({{ 'used-ev-prices-and-battery-health/' | relative_url }}).
 5. Use [New vs used electric car: which is cheaper and which suits you?]({{ 'new-vs-used-electric-car/' | relative_url }}) and [Total running costs of an electric car in the UK in 2026]({{ 'total-running-costs-of-an-electric-car/' | relative_url }}) to test the total cost.
-6. Check [Home charging costs and the cheapest tariffs]({{ 'home-charging-costs-and-the-cheapest/' | relative_url }}) and [Public charging costs on the road in 2026]({{ 'public-charging-costs-on-the-road/' | relative_url }}) before choosing a car.
-7. Review [Grants, tax and salary-sacrifice savings]({{ 'grants-tax-and-salary-sacrifice-savings/' | relative_url }}) and [Which electric car and charging setup suits your driving?]({{ 'which-driver-are-you/' | relative_url }}).
+6. Check [Home charging costs and the cheapest tariffs]({{ 'home-charging-costs-and-the-cheapest-ev/' | relative_url }}) and [Public charging costs on the road in 2026]({{ 'public-charging-costs-on-the-road/' | relative_url }}) before choosing a car.
+7. Review [Grants, tax and salary-sacrifice savings]({{ 'grants-tax-and-salary-sacrifice/' | relative_url }}) and [Which electric car and charging setup suits your driving?]({{ 'which-driver-are-you/' | relative_url }}).
 8. Keep the [Electric car glossary]({{ 'electric-car-glossary-key-terms-units/' | relative_url }}) and [FAQ and myths]({{ 'faq-and-myths/' | relative_url }}) open while comparing models.
 
 For the wider context, see [The big picture: how UK electric cars in 2026 fit together]({{ 'the-big-picture-how-uk-electric-cars/' | relative_url }}). For verification, the [Sources, official data and how to verify claims]({{ 'sources-and-verification/' | relative_url }}) page explains how to check figures against registration data, charging-network indexes, grant rules, tax tables and manufacturer battery warranties.

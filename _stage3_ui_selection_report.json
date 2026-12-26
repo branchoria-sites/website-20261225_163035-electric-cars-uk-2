@@ -23,8 +23,8 @@
       "0": 1,
       "1": 13
     },
-    "p90_card_title_length": 48,
-    "p90_page_title_length": 71,
+    "p90_card_title_length": 49,
+    "p90_page_title_length": 57,
     "root_density_tier": "balanced",
     "top_branch_density_counts": {
       "sparse": 0,
@@ -33,11 +33,11 @@
       "very-dense": 0
     },
     "long_card_title_branch_count": 0,
-    "p90_title_length": 48,
+    "p90_title_length": 49,
     "long_title_branch_count": 0,
     "single_root_tree": true,
     "topic_labels": [
-      "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs"
+      "UK electric cars in 2026: new vs used, charging and costs"
     ]
   },
   "selected": {

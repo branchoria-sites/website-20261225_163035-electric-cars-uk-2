@@ -5,7 +5,7 @@
  "pages": [
   {
    "url": "/uk-electric-cars-in-2026-new-vs-used/",
-   "title": "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs",
+   "title": "UK electric cars in 2026: new vs used, charging and costs",
    "description": "In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an off-peak tariff.",
    "word_count": 2710,
    "section_count": 13,
@@ -48,7 +48,7 @@
     },
     {
      "level": 2,
-     "text": "[Grants, tax and salary sacrifice]({{ 'grants-tax-and-salary-sacrifice-savings/' | relative_url }})"
+     "text": "[Grants, tax and salary sacrifice]({{ 'grants-tax-and-salary-sacrifice/' | relative_url }})"
     },
     {
      "level": 2,
@@ -164,8 +164,8 @@
    }
   },
   {
-   "url": "/grants-tax-and-salary-sacrifice-savings/",
-   "title": "Grants, tax and salary sacrifice savings for electric cars in the UK in 2026",
+   "url": "/grants-tax-and-salary-sacrifice/",
+   "title": "Grants, tax and salary sacrifice for electric cars in 2026",
    "description": "An explainer page for UK drivers that answers which grants, tax breaks and salary-sacrifice savings are available for electric cars in 2026, including...",
    "word_count": 2006,
    "section_count": 9,
@@ -216,8 +216,8 @@
    }
   },
   {
-   "url": "/home-charging-costs-and-the-cheapest/",
-   "title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026",
+   "url": "/home-charging-costs-and-the-cheapest-ev/",
+   "title": "Home charging costs and the cheapest EV tariffs in 2026",
    "description": "An explainer page for UK electric car owners that answers how much home charging costs in 2026, which off-peak EV tariffs are cheapest, what a home charger...",
    "word_count": 2153,
    "section_count": 9,
@@ -262,15 +262,15 @@
    "citation_count": 57,
    "unique_sources": 15,
    "modality_counts": {
-    "statement": 79,
+    "statement": 81,
     "inference": 10,
     "reported_fact": 4,
     "speculation": 3
    }
   },
   {
-   "url": "/how-electric-cars-work-and-what-a-uk/",
-   "title": "How electric cars work and what a UK driver can expect in 2026",
+   "url": "/how-electric-cars-work-what-uk-drivers/",
+   "title": "How electric cars work: what UK drivers can expect in 2026",
    "description": "An explainer page for UK drivers that explains how a battery electric car works, what range, battery sizes and charging speeds a typical driver can expect...",
    "word_count": 1483,
    "section_count": 8,
@@ -363,7 +363,7 @@
   },
   {
    "url": "/new-vs-used-electric-car/",
-   "title": "New vs used electric car: which is cheaper and which suits you?",
+   "title": "New vs used electric car: which is cheaper and suits you?",
    "description": "A comparison page for UK buyers that compares buying a new electric car, a used electric car, a new EV on PCP and leasing on purchase price, depreciation,...",
    "word_count": 1706,
    "section_count": 10,
@@ -420,9 +420,9 @@
   },
   {
    "url": "/public-charging-costs-on-the-road/",
-   "title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging",
+   "title": "Public charging costs on the road in 2026",
    "description": "An explainer page for UK electric car drivers that answers what public charging costs in 2026 for slow, fast, rapid and ultra-rapid chargers, how membership...",
-   "word_count": 1608,
+   "word_count": 1611,
    "section_count": 8,
    "sections": [
     {
@@ -461,7 +461,7 @@
    "citation_count": 33,
    "unique_sources": 11,
    "modality_counts": {
-    "statement": 44,
+    "statement": 45,
     "inference": 15,
     "reported_fact": 7
    }
@@ -518,7 +518,7 @@
   },
   {
    "url": "/the-big-picture-how-uk-electric-cars/",
-   "title": "The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together",
+   "title": "The big picture: how UK electric cars in 2026 fit together",
    "description": "A section overview page for UK drivers and households considering buying or running an electric car in 2026 \u2014 private buyers, commuters, families and drivers...",
    "word_count": 1822,
    "section_count": 7,
@@ -562,7 +562,7 @@
   },
   {
    "url": "/total-running-costs-of-an-electric-car/",
-   "title": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol",
+   "title": "Total running costs of an electric car in the UK in 2026",
    "description": "An explainer page for UK drivers that answers what an electric car costs to run per year and per mile in 2026, including charging, insurance, servicing,...",
    "word_count": 2016,
    "section_count": 7,
@@ -606,9 +606,9 @@
   },
   {
    "url": "/used-ev-prices-and-battery-health/",
-   "title": "Used electric car prices, battery health and how to buy safely in 2026",
+   "title": "Used electric car prices and battery health in 2026",
    "description": "An explainer page for UK buyers that answers what used electric cars cost in 2026 by age and budget, how to check battery state of health (SoH), what...",
-   "word_count": 1953,
+   "word_count": 1952,
    "section_count": 9,
    "sections": [
     {
@@ -651,7 +651,7 @@
    "citation_count": 34,
    "unique_sources": 12,
    "modality_counts": {
-    "statement": 55,
+    "statement": 57,
     "inference": 8,
     "reported_fact": 9,
     "speculation": 1
@@ -659,7 +659,7 @@
   },
   {
    "url": "/which-driver-are-you/",
-   "title": "Which electric car and charging setup suits your driving? Recommendations by driver type",
+   "title": "Which electric car and charging setup suits your driving?",
    "description": "A decision guide for UK drivers that gives a clear recommendation by driver type (low-mileage driver, high-mileage commuter, driver with no off-street...",
    "word_count": 1458,
    "section_count": 11,
@@ -3794,7 +3794,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "A private buyer of a new electric car can get up to \u00a33,750 off the purchase price because the dealer applies the Electric Car Grant at the point of sale .",
    "modality": "statement",
    "markers": [
@@ -3810,7 +3810,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "A renter or flat dweller with private parking can claim up to \u00a3500 towards a home charger, but homeowners with a driveway cannot, and the scheme ends on 31 March 2027 .",
    "modality": "statement",
    "markers": [
@@ -3826,7 +3826,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "So every \u00a31 sacrificed costs about 72p in take-home pay at the basic rate, 58p at 40% and 53p at 45% .",
    "modality": "inference",
    "markers": [
@@ -3842,7 +3842,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "It is worth up to \u00a33,750 on eligible new battery electric cars, with a lower band of \u00a31,500, and it applies only to cars priced at or below \u00a337,000 list price . It is not a rebate you claim: the dealer or leasing company deducts it and there is nothing to apply for .",
    "modality": "statement",
    "markers": [
@@ -3872,7 +3872,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "The scheme covers orders placed from July 2025 onwards, and the list of qualifying models changes as makers submit their cars and as prices move .",
    "modality": "statement",
    "markers": [
@@ -3888,7 +3888,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Pure electric cars carry a 4% Benefit-in-Kind rate in 2026/27, which is the rate used by the majority of the 2026 sources reviewed here .",
    "modality": "statement",
    "markers": [
@@ -3918,7 +3918,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "The car grant is new-only , and the chargepoint grant is restricted by tenure and does not depend on the car being new.",
    "modality": "statement",
    "markers": [
@@ -3941,7 +3941,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Cox Automotive's guidance notes that incentives change regularly, which is why eligibility must be checked rather than assumed .",
    "modality": "statement",
    "markers": [
@@ -3957,7 +3957,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "That is a direct consequence of models being added and list prices moving \u2014 so check the current official list for the exact trim, not a figure from an article written months earlier .",
    "modality": "statement",
    "markers": [
@@ -3973,7 +3973,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Guidance checked against GOV.UK in November 2026 describes it as up to \u00a3500 towards a home charger, available if you rent or live in a flat, applied for through an approved installer, and in its final year ending 31 March 2027 . A homeowner with a driveway cannot use it, which is why the \u00a33,750 car grant and the \u00a3500 charger grant are usually not available to the same person.",
    "modality": "statement",
    "markers": [
@@ -3996,7 +3996,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "The Workplace Charging Scheme offers \u00a3500 per socket for up to 40 sockets to businesses, charities and the public sector . That is separate from anything an employee can claim personally, and it is worth asking about if you are negotiating a return to the office or a workplace charging policy.",
    "modality": "inference",
    "markers": [
@@ -4026,7 +4026,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Cars registered on or after 1 April 2025 pay \u00a310 in their first year under 2026/27 rates, followed by a \u00a3200 standard annual rate . Older registrations have their own treatment, so buyers of used EVs should check the individual vehicle's registration date rather than assuming the new-car rule applies .",
    "modality": "statement",
    "markers": [
@@ -4049,7 +4049,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "The practical budgeting consequence is simple: a low first-year bill is not a low bill for the whole period of ownership, and the \u00a3200 a year should sit alongside insurance and maintenance in any annual cost estimate .",
    "modality": "statement",
    "markers": [
@@ -4065,7 +4065,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Three 2026 guides put pure electric cars at 4% of P11D value in 2026/27 , and one of them sets out a published schedule: 4% in 2026/27, 5% in 2027/28, 7% in 2028/29, 9% in 2029/30 and 10% in 2030/31 . Against that, one scheme provider still states that zero-emission vehicles attract a Benefit-in-Kind rate of 2% confirmed through to 2028 , and another incentive round-up refers to a 3% rate .",
    "modality": "reported_fact",
    "markers": [
@@ -4123,7 +4123,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "The low BIK rate and the salary-sacrifice route together allow an employer to save up to 15% on National Insurance contributions for each salary sacrifice arrangement, which is part of why these schemes have spread .",
    "modality": "statement",
    "markers": [
@@ -4139,7 +4139,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "The commonly quoted arithmetic is that every \u00a31 sacrificed costs about 72p in take-home pay for a basic-rate taxpayer, 58p at 40% and 53p at 45% .",
    "modality": "inference",
    "markers": [
@@ -4155,7 +4155,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "The most concrete 2026 evidence comes from a set of nine worked examples priced on 9 December 2026, covering the three income tax bands and calculating BIK from each car's own P11D value .",
    "modality": "statement",
    "markers": [
@@ -4171,7 +4171,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "In those examples the net saving against the gross amount sacrificed ranged from 21.6% for a basic-rate taxpayer to 41.3% for an additional-rate taxpayer .",
    "modality": "statement",
    "markers": [
@@ -4187,7 +4187,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "The same car, a Jaecoo 5, cost a basic-rate taxpayer \u00a3349.99 a month and an additional-rate taxpayer \u00a3288.86 a month from a single gross price of \u00a3457.45 .",
    "modality": "statement",
    "markers": [
@@ -4203,7 +4203,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Fuel savings came next at 28% and environmental benefits at 20% .",
    "modality": "statement",
    "markers": [
@@ -4219,7 +4219,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Among drivers who did not yet have an EV, 69% named price, tax benefits or affordability on a salary sacrifice scheme as their reason for choosing one next, with 62% citing cheaper running costs and only 38% citing environmental reasons .",
    "modality": "statement",
    "markers": [
@@ -4235,7 +4235,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Among professional fleet operators in the Fleet200 report, the share offering salary sacrifice rose from 50% to 59% compared with 2025, with a further 6% planning to offer it .",
    "modality": "statement",
    "markers": [
@@ -4251,7 +4251,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Opting in or out also requires a contractual change, and employees cannot switch between car and cash at will while expecting the same tax treatment .",
    "modality": "reported_fact",
    "markers": [
@@ -4267,7 +4267,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "A low monthly quote on its own does not show the effect on take-home pay, minimum-wage compliance or the cost of running the car .",
    "modality": "statement",
    "markers": [
@@ -4283,7 +4283,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "The two risks to check are whether the sacrifice takes pay below the National Minimum Wage \u2014 flagged explicitly by one scheme provider \u2014 and the effect on pension contributions and mortgage affordability, because both are usually based on the reduced salary.",
    "modality": "statement",
    "markers": [
@@ -4299,7 +4299,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Businesses, charities and the public sector can claim \u00a3500 per socket for workplace charging, up to 40 sockets .",
    "modality": "statement",
    "markers": [
@@ -4315,7 +4315,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Drivers entering Clean Air Zones can save between \u00a38 and \u00a350 a day through EV exemptions, depending on the zone .",
    "modality": "statement",
    "markers": [
@@ -4331,7 +4331,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "Scottish residents can access an interest-free loan of up to \u00a328,000 at 0% APR that covers both new and used electric vehicles .",
    "modality": "statement",
    "markers": [
@@ -4347,7 +4347,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "A private buyer of a new car under \u00a337,000 list price gets up to \u00a33,750 and a \u00a310 first-year VED bill, and that is genuine money off the purchase .",
    "modality": "statement",
    "markers": [
@@ -4370,7 +4370,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "A company-car driver pays 4% Benefit-in-Kind on P11D value, with employer National Insurance savings helping fund the scheme .",
    "modality": "statement",
    "markers": [
@@ -4386,7 +4386,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "An employee in salary sacrifice saves 21.6% to 41.3% against the gross amount sacrificed, with the higher the tax band the better the deal .",
    "modality": "statement",
    "markers": [
@@ -4402,7 +4402,7 @@
    ]
   },
   {
-   "page": "/grants-tax-and-salary-sacrifice-savings/",
+   "page": "/grants-tax-and-salary-sacrifice/",
    "text": "A renter or flat dweller with private parking can add up to \u00a3500 towards a home charger before the scheme closes on 31 March 2027 .",
    "modality": "statement",
    "markers": [
@@ -4418,7 +4418,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "On a smart off-peak tariff, 7,000 miles of driving cost about \u00a3130 a year at 6.5p/kWh , against about \u00a3525 on the standard price cap at 26.32p/kWh and about \u00a31,660 using public rapid chargers at 83p/kWh .",
    "modality": "inference",
    "markers": [
@@ -4455,7 +4455,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Late in 2026, dedicated EV overnight rates clustered around 6.5p\u20136.66p/kWh , while the capped standard rate was 26.32p/kWh from October to December 2026 and rose to 32.69p/kWh from January 2027 .",
    "modality": "statement",
    "markers": [
@@ -4492,7 +4492,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "That costs about \u00a3130 on a 6.5p/kWh smart EV tariff , about \u00a3525 on the 26.32p/kWh standard price cap , and about \u00a31,660 if you rely on public rapid chargers at Zapmap\u2019s 83p/kWh average .",
    "modality": "inference",
    "markers": [
@@ -4529,7 +4529,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Octopus EV estimates that a full charge at home can cost about \u00a34.44 in a typical EV, compared with \u00a333.20 for the same miles in an equivalent petrol car .",
    "modality": "inference",
    "markers": [
@@ -4545,9 +4545,9 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
-   "text": "By late 2026, headline EV rates on the main suppliers\u2019 dedicated tariffs were around 6.5p\u20136.66p/kWh , against a capped standard rate of 26.32p/kWh \u2014 a gap of about 20p/kWh, or roughly \u00a3400 a year for a driver using 2,000 kWh.",
-   "modality": "inference",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
+   "text": "By late 2026, headline EV rates on the main suppliers\u2019 dedicated tariffs were around 6.5p\u20136.66p/kWh , against a capped standard rate of 26.32p/kWh .",
+   "modality": "statement",
    "markers": [
     11,
     12,
@@ -4582,7 +4582,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Ofgem\u2019s price cap limits unit rates and standing charges on eligible default tariffs; it does not set one price for every household or cap the total bill .",
    "modality": "reported_fact",
    "markers": [
@@ -4598,7 +4598,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "A fixed tariff may respond differently from a standard variable tariff, and a time-of-use tariff applies different rates at different times of day . That is why two households with the same EV can pay very different amounts per mile.",
    "modality": "statement",
    "markers": [
@@ -4621,7 +4621,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Octopus EV says the standard rate can be three to four times more expensive than a smart charging tariff like Intelligent Octopus Go .",
    "modality": "statement",
    "markers": [
@@ -4637,7 +4637,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Smart-scheduled tariffs such as Intelligent Octopus Go and E.ON Next Drive Smart schedule charging automatically into the cheap window , while fixed-window tariffs such as EDF GoElectric only give the low rate between set hours (11pm\u20136am) .",
    "modality": "statement",
    "markers": [
@@ -4667,7 +4667,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "A peer-reviewed study of EV charging costs under variable tariffs found noticeable differences in charging cost depending on the hour at which the car is plugged in, even before household usage and solar generation are accounted for .",
    "modality": "reported_fact",
    "markers": [
@@ -4683,7 +4683,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "In practice, a smart charger or a car that can schedule charging is more valuable than a slightly lower headline rate on a tariff that requires manual timing.",
    "modality": "reported_fact",
    "markers": [
@@ -4699,7 +4699,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Ofgem\u2019s cap sets a maximum unit rate that varies by region and payment method: the average Direct Debit electricity rate was 26.32p/kWh from 1 October to 31 December 2026 and 32.69p/kWh from 1 January to 31 March 2027 .",
    "modality": "statement",
    "markers": [
@@ -4715,7 +4715,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "EDF\u2019s GoElectric, for example, charges 6.66p/kWh off-peak (11pm\u20136am) but sets its day rate above the cap ; Octopus and E.ON quote their day rates with the tariff .",
    "modality": "statement",
    "markers": [
@@ -4745,7 +4745,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Intelligent Octopus Go and E.ON Next Drive Smart both headline at 6.5p/kWh , while EDF GoElectric charges 6.66p/kWh in its seven-hour off-peak window .",
    "modality": "statement",
    "markers": [
@@ -4775,7 +4775,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "A smart tariff that schedules charging automatically can beat a fixed window for a driver who often plugs in during the day, because the car charges in the cheap window whenever it is plugged in .",
    "modality": "statement",
    "markers": [
@@ -4798,7 +4798,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Using the 7,000-mile figures above and a \u00a31,000 midpoint for installation, a smart EV tariff costs about \u00a31,650 over five years including the charger, or about \u00a31,150 for an eligible renter or flat owner who receives the maximum \u00a3500 grant .",
    "modality": "inference",
    "markers": [
@@ -4821,7 +4821,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "The same mileage on the standard price cap costs about \u00a33,625 over five years, and relying on public rapid charging costs about \u00a38,300 with no home charger .",
    "modality": "inference",
    "markers": [
@@ -4844,7 +4844,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "A home EV charger typically costs around \u00a3800\u2013\u00a31,200 fully installed, according to the Energy Saving Trust .",
    "modality": "statement",
    "markers": [
@@ -4860,7 +4860,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Homeowners with a driveway get no grant under the current schemes, while renters and flat owners with private off-street parking can claim 75% of the cost, up to \u00a3500, until 31 March 2027 .",
    "modality": "statement",
    "markers": [
@@ -4883,7 +4883,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "At Zapmap\u2019s 83p/kWh average rapid price, 7,000 miles on public rapid charging costs about \u00a31,660 a year, more than ten times the \u00a3130 smart home-charging figure .",
    "modality": "inference",
    "markers": [
@@ -4899,7 +4899,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "The Guardian reported warnings from industry experts that without improved infrastructure there could be a two-tier system of cheaper driveway charging and more expensive public charging .",
    "modality": "speculation",
    "markers": [
@@ -4915,7 +4915,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "A whole-house EV tariff with a 6.5p night rate and a day rate above the cap can beat the standard cap for a typical home and car, but a car-only add-on can win for low-mileage households or heavy daytime users .",
    "modality": "statement",
    "markers": [
@@ -4945,7 +4945,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Smart scheduled tariffs such as Intelligent Octopus Go and E.ON Next Drive Smart charge the car automatically in the cheap window, while fixed windows only give the low rate between set hours .",
    "modality": "statement",
    "markers": [
@@ -4975,7 +4975,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Allow around \u00a3800\u2013\u00a31,200 for a standard installation, more for a carport post or trenching, and check whether you qualify for the 75%/\u00a3500 grant for renters and flat owners with private off-street parking .",
    "modality": "statement",
    "markers": [
@@ -5005,7 +5005,7 @@
    ]
   },
   {
-   "page": "/home-charging-costs-and-the-cheapest/",
+   "page": "/home-charging-costs-and-the-cheapest-ev/",
    "text": "Rates change frequently: the capped standard rate rose from 26.32p/kWh in October\u2013December 2026 to 32.69p/kWh from January 2027 , while the main EV tariffs headline around 6.5p\u20136.66p/kWh .",
    "modality": "statement",
    "markers": [
@@ -5042,7 +5042,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "The average UK commute is well under 30 miles a day, and even in winter a car with 250 miles of WLTP range can comfortably cover a week of commuting at that mileage .",
    "modality": "statement",
    "markers": [
@@ -5058,7 +5058,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "That is why a 60kWh battery\u2014the typical example used in 2026 charging-cost comparisons\u2014is enough for many households .",
    "modality": "statement",
    "markers": [
@@ -5074,7 +5074,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Battery electric cars took 31.8% of UK new-car registrations in October 2026, with 49,155 registrations that month and more than 522,000 during 2026 to that point . Globally, electric car sales exceeded 20 million in 2025 but still represented only about 5% of the car stock, so the UK market is ahead of the global average . More choice has widened the gap between city cars, family cars and premium long-range models.",
    "modality": "inference",
    "markers": [
@@ -5111,7 +5111,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "It has no petrol or diesel engine and no fuel tank, and it must be plugged in to recharge .",
    "modality": "statement",
    "markers": [
@@ -5127,7 +5127,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Unlike a hybrid, it has no combustion engine to fall back on; a plug-in hybrid has both a battery and an engine, while a full electric car relies on the battery alone .",
    "modality": "statement",
    "markers": [
@@ -5143,7 +5143,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "There is no exhaust system and no tailpipe .",
    "modality": "statement",
    "markers": [
@@ -5159,7 +5159,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "When the driver lifts off or brakes, regenerative braking uses the motor as a generator to recover energy that would otherwise become heat, sending it back to the battery .",
    "modality": "statement",
    "markers": [
@@ -5175,7 +5175,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Home wallboxes cost \u00a3800-\u00a31,200 fitted in 2026 .",
    "modality": "statement",
    "markers": [
@@ -5191,7 +5191,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "There are fewer moving parts than in a combustion car, no oil changes and no cambelt, and regenerative braking reduces brake wear .",
    "modality": "statement",
    "markers": [
@@ -5214,7 +5214,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Electric cars are also quieter, more responsive and convert energy more efficiently than petrol or diesel cars, with no tailpipe emissions .",
    "modality": "statement",
    "markers": [
@@ -5230,7 +5230,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Their lifecycle carbon footprint is generally lower even when the electricity comes partly from fossil fuels, although manufacturing emissions are higher than for comparable combustion cars . The battery is the expensive and evolving part: industry reviews trace how electric-vehicle adoption is reshaping battery chemistries and production , which is why battery warranties and charging speeds vary by model.",
    "modality": "statement",
    "markers": [
@@ -5260,7 +5260,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "A 60kWh battery is a useful 2026 reference point: charging a typical 60kWh car at the 26.32p/kWh price-cap rate cost about \u00a315.79, rising to about \u00a319.61 under the 32.69p/kWh cap due for January-March 2027 . Larger-battery models cost more to fill, and a full charge from a standard tariff can cost almost \u00a39 more for the largest packs under that increase .",
    "modality": "inference",
    "markers": [
@@ -5283,7 +5283,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Specialist EV tariffs were still offering off-peak rates as low as 6.5p/kWh in late 2026, but eligibility and peak rates vary .",
    "modality": "statement",
    "markers": [
@@ -5299,7 +5299,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "The Tesla Model 3 Long Range RWD is listed at 285 miles of real-world range with 220kW rapid charging; the Kia EV6 is quoted at 328 miles WLTP and an 18-minute rapid charge, with vehicle-to-load capability .",
    "modality": "statement",
    "markers": [
@@ -5315,7 +5315,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Cars with 800-volt architecture can reach about 233kW, while Tesla Superchargers are quoted at about 250kW .",
    "modality": "inference",
    "markers": [
@@ -5331,7 +5331,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "At the premium end, the BMW iX3 is quoted at 500 miles of range, an 800-volt system and 400kW charging\u2014more power than almost any UK rapid charger can currently deliver .",
    "modality": "statement",
    "markers": [
@@ -5347,7 +5347,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "A car may be capable of 400kW, but the charger you find may be much slower; the car\u2019s maximum charging rate is a ceiling, not a promise . Likewise, a 328-mile WLTP rating and a 285-mile real-world estimate are not directly comparable .",
    "modality": "speculation",
    "markers": [
@@ -5377,7 +5377,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "For a household with one car, a sensible minimum is a car quoted around 250 miles WLTP or more and with rapid charging that is practical on the routes you use; a city-focused buyer may need less .",
    "modality": "statement",
    "markers": [
@@ -5393,7 +5393,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "The 32.69p/kWh rate due for January-March 2027 works out at about 8.2p per mile .",
    "modality": "inference",
    "markers": [
@@ -5409,7 +5409,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "The supplied UK sources do not give a single quantified winter penalty, but they do confirm that a 250-mile WLTP car can cover a week of sub-30-mile winter commutes .",
    "modality": "statement",
    "markers": [
@@ -5425,7 +5425,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Treat that as the planning case, and treat any 500-mile headline as a best-case figure until you have checked the test cycle and independent real-world data .",
    "modality": "statement",
    "markers": [
@@ -5441,7 +5441,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "The pros are strongest where a car can be charged at home, where daily mileage is modest and where the driver can use off-peak electricity .",
    "modality": "statement",
    "markers": [
@@ -5464,7 +5464,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "The cons are strongest for drivers without off-street parking, high-mileage drivers who rely on rapid public charging, and buyers who compare only the purchase price .",
    "modality": "statement",
    "markers": [
@@ -5480,7 +5480,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Company-car drivers have a different calculation: benefit-in-kind was at 4% in 2026/27 , and research on company cars notes that tax-supported company-car provision can be a significant private benefit, so the tax treatment can outweigh a small difference in range .",
    "modality": "statement",
    "markers": [
@@ -5503,7 +5503,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "City-focused models such as the Renault 5 and the forthcoming Twingo appeal on price, style and ease of use .",
    "modality": "statement",
    "markers": [
@@ -5519,7 +5519,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Family cars such as the Model 3 and EV6 offer longer range and faster charging .",
    "modality": "statement",
    "markers": [
@@ -5535,7 +5535,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Premium SUVs such as the BMW iX3 push range and charging power further upmarket .",
    "modality": "statement",
    "markers": [
@@ -5551,7 +5551,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "A household with one car and regular holiday trips should prioritise a quoted range around 250 miles or more, a practical rapid-charging rate and a realistic charging plan; a second car used mainly for short local trips can be smaller and cheaper .",
    "modality": "statement",
    "markers": [
@@ -5567,7 +5567,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "A driver without off-street parking should check local on-street, workplace and destination charging before choosing a car .",
    "modality": "statement",
    "markers": [
@@ -5583,7 +5583,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Company-car drivers should compare benefit-in-kind and salary sacrifice, while rural drivers should factor in the planned 3p-per-mile charge from 2028, which is expected to cost south-west drivers about \u00a3110 a year on average and London drivers much less .",
    "modality": "inference",
    "markers": [
@@ -5599,7 +5599,7 @@
    ]
   },
   {
-   "page": "/how-electric-cars-work-and-what-a-uk/",
+   "page": "/how-electric-cars-work-what-uk-drivers/",
    "text": "Families should check boot space, child-seat access and real-world range with a full load, not just the WLTP figure .",
    "modality": "statement",
    "markers": [
@@ -6464,7 +6464,7 @@
   },
   {
    "page": "/public-charging-costs-on-the-road/",
-   "text": "The Public Charge Point Regulations 2023, in force since 24 November 2023, require contactless payment on new public charge points of 8 kW and above and on all existing 50 kW and above chargers, a 99% reliability average across each operator's rapid network, and a free 24/7 helpline advertised at every charge point .",
+   "text": "They also require a 99% reliability average across each operator's rapid network, and a free 24/7 helpline advertised at every charge point .",
    "modality": "statement",
    "markers": [
     10,
@@ -8910,11 +8910,10 @@
   },
   {
    "page": "/used-ev-prices-and-battery-health/",
-   "text": "Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2% , and early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around \u00a313,000 .",
+   "text": "Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2% .",
    "modality": "statement",
    "markers": [
-    2,
-    5
+    2
    ],
    "refs": [
     {
@@ -8922,7 +8921,17 @@
      "href": "https://octopusev.com/ev-hub/used-electric-cars-worth-it",
      "domain": "octopusev.com",
      "label": "Octopus EV. . Published 2026"
-    },
+    }
+   ]
+  },
+  {
+   "page": "/used-ev-prices-and-battery-health/",
+   "text": "Early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around \u00a313,000 .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
     {
      "marker": 5,
      "href": "https://www.autoexpress.co.uk/hyundai/ioniq-5/370714/used-car-year-2026-hyundai-ioniq-5",
