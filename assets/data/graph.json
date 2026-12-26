@@ -4,7 +4,7 @@
    "id": "/uk-electric-cars-in-2026-new-vs-used/",
    "label": "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs",
    "kind": "page",
-   "words": 2708
+   "words": 2710
   },
   {
    "id": "/faq-and-myths/",
@@ -22,7 +22,7 @@
    "id": "/grants-tax-and-salary-sacrifice-savings/",
    "label": "Grants, tax and salary sacrifice savings for electric cars in the UK in 2026",
    "kind": "page",
-   "words": 2007
+   "words": 2006
   },
   {
    "id": "/home-charging-costs-and-the-cheapest/",
@@ -34,13 +34,13 @@
    "id": "/how-electric-cars-work-and-what-a-uk/",
    "label": "How electric cars work and what a UK driver can expect in 2026",
    "kind": "page",
-   "words": 1484
+   "words": 1483
   },
   {
    "id": "/new-ev-prices-2026/",
    "label": "New electric car prices and deals in the UK in 2026",
    "kind": "page",
-   "words": 1496
+   "words": 1495
   },
   {
    "id": "/new-vs-used-electric-car/",
@@ -52,25 +52,25 @@
    "id": "/public-charging-costs-on-the-road/",
    "label": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging",
    "kind": "page",
-   "words": 1605
+   "words": 1608
   },
   {
    "id": "/sources-and-verification/",
    "label": "Sources, official data and how to verify claims",
    "kind": "page",
-   "words": 2564
+   "words": 2569
   },
   {
    "id": "/the-big-picture-how-uk-electric-cars/",
    "label": "The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together",
    "kind": "page",
-   "words": 1820
+   "words": 1822
   },
   {
    "id": "/total-running-costs-of-an-electric-car/",
    "label": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol",
    "kind": "page",
-   "words": 2013
+   "words": 2016
   },
   {
    "id": "/used-ev-prices-and-battery-health/",
@@ -82,7 +82,7 @@
    "id": "/which-driver-are-you/",
    "label": "Which electric car and charging setup suits your driving? Recommendations by driver type",
    "kind": "page",
-   "words": 1459
+   "words": 1458
   }
  ],
  "edges": [
@@ -1338,17 +1338,17 @@
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "/new-ev-prices-2026/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/home-charging-costs-and-the-cheapest/",
    "target": "/public-charging-costs-on-the-road/",
    "kind": "links_to"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
    "target": "/sources-and-verification/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "/total-running-costs-of-an-electric-car/",
    "kind": "links_to"
   },
   {
@@ -1898,7 +1898,17 @@
   },
   {
    "source": "/new-ev-prices-2026/",
+   "target": "/electric-car-glossary-key-terms-units/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/new-ev-prices-2026/",
    "target": "/how-electric-cars-work-and-what-a-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/new-ev-prices-2026/",
+   "target": "/new-vs-used-electric-car/",
    "kind": "links_to"
   },
   {
@@ -1914,11 +1924,6 @@
   {
    "source": "/new-ev-prices-2026/",
    "target": "/uk-electric-cars-in-2026-new-vs-used/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/new-ev-prices-2026/",
-   "target": "/used-ev-prices-and-battery-health/",
    "kind": "links_to"
   },
   {
@@ -2208,17 +2213,12 @@
   },
   {
    "source": "/public-charging-costs-on-the-road/",
-   "target": "/electric-car-glossary-key-terms-units/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/public-charging-costs-on-the-road/",
    "target": "/home-charging-costs-and-the-cheapest/",
    "kind": "links_to"
   },
   {
    "source": "/public-charging-costs-on-the-road/",
-   "target": "/new-vs-used-electric-car/",
+   "target": "/how-electric-cars-work-and-what-a-uk/",
    "kind": "links_to"
   },
   {
@@ -2879,11 +2879,6 @@
   {
    "source": "/the-big-picture-how-uk-electric-cars/",
    "target": "/new-vs-used-electric-car/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/the-big-picture-how-uk-electric-cars/",
-   "target": "/public-charging-costs-on-the-road/",
    "kind": "links_to"
   },
   {

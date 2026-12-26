@@ -12,9 +12,9 @@
     "primary_topic_ids": [],
     "primary_subject_ids": []
   },
-  "release_id": "release-cd5fbd564d33abae3659",
+  "release_id": "release-a180b1068457f72e3b3f",
   "previous_release_id": "release-cd5fbd564d33abae3659",
-  "generated_at": "2026-12-26T01:18:12Z",
+  "generated_at": "2026-12-26T01:43:18Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -23,7 +23,7 @@
       "identity_source": "article_manifest",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_163035-electric-cars-uk-2/uk-electric-cars-in-2026-new-vs-used/",
       "title": "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs",
-      "summary": "In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an off-peak tariff.",
+      "summary": "In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an off-peak tariff. That combination can cut energy costs to about 1.4p per mile in an efficient car, against about 15.5p per mile for a 45mpg petrol car.",
       "hierarchy": {
         "level": 1,
         "parent_id": null
@@ -37,7 +37,7 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:f078c7dc678c96e365840e05ee70a7762cb56add4d5efa07ac0f4a3e61cb4cf0",
+      "content_fingerprint": "sha256:8d2c2ec41ed29085d35358df00bdbf20c0c7e066e2ba091670f5eef2c2b2d168",
       "reconciliation_fingerprint": "sha256:1d18aa5a27b13af4b13274792e31c4e8c8d8a992d25106f47695c646763ce105",
       "updated_at": "2026-12-25T16:11:39Z",
       "aliases": [
@@ -203,7 +203,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:5527260309fd4b9c2cb6e25b36d9bbf74d16d68c7bf2c364297d2587c42e58ef",
       "reconciliation_fingerprint": "sha256:d0257936b22bc7316d75b171f158a7b6b70f5f8f5856cb2858d3eb9672e7adf1",
-      "updated_at": "2026-12-26T01:16:43Z",
+      "updated_at": "2026-12-26T01:41:54Z",
       "aliases": [
         "https://branchoria-sites.github.io/website-20261225_163035-electric-cars-uk-2/uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/"
       ]

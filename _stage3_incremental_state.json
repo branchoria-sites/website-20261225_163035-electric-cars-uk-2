@@ -1,10 +1,10 @@
 {
   "version": 10,
-  "generated_at_utc": "2026-12-26T01:16:43.608893Z",
+  "generated_at_utc": "2026-12-26T01:41:54.626265Z",
   "incremental_enabled": true,
   "files": {
     "UK_electric_cars_in_2026_new_vs_us_a554da": {
-      "fingerprint": "f45def1f9f2c88ef028138009fba33bdf2396260a76c31389a1d79149deaebdd",
+      "fingerprint": "a233cb8fca33aaf59e0323df2be1f63dc65e104ee2109008c71afa38a3f47693",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da",
@@ -20,7 +20,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 116,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da.md": "79f5248ed209d8253bdede962da907a1eb4264454c7196fb168eca354a2d0cc3",
+          "UK_electric_cars_in_2026_new_vs_us_a554da.md": "e76b56e4f0bd51d65ef36995d8614877432fd013dd9eebf2001373d20e0c845a",
           "UK_electric_cars_in_2026_new_vs_us_a554da.manifest.json": "9f6761a071bd0762609f31294fc51a4f7318e7928643f288b81cbb46868cef99",
           "UK_electric_cars_in_2026_new_vs_us_a554da_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_metadata.json": "a4d397ceeda86bc1380e706f82ce2a91bfa5b3e67a0a19cc07c1db95878ccb4e",
@@ -139,25 +139,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da.md",
-      "artifact_sha256": "c8891532001d2ddbd6a25b29648877e1208ee140bfcce05fff8d291e502af230",
+      "artifact_sha256": "5dcae7d4700f4f154b7f067fdb85e2779d5725b7a3a7e55fa77668f7f8a847ab",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da",
         "title": "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs",
         "permalink": "/uk-electric-cars-in-2026-new-vs-used/",
-        "word_count": 6406,
+        "word_count": 6347,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "ffa8ad01f90e57e134183cae734a6a0ee206bb23b58c579ba69826ec50817bfe",
-        "char_count": 89329,
-        "readability_grade": 19.966112581676168,
-        "line_count": 241,
+        "word_count_input_sha256": "565208985dceb58dce2252d69c5f36836175b17cc6c95bcefb3448000b9a10fe",
+        "char_count": 87880,
+        "readability_grade": 19.386031509246212,
+        "line_count": 240,
         "heading_count": 13,
         "h2_count": 13,
         "h3_count": 0,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 25,
-        "url_count": 239,
-        "youtube_embed_count": 3,
+        "url_count": 234,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -167,11 +167,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 104,
+        "conclusion_sentence_count": 110,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.034,
-        "conclusion_lexical_yield": 118,
+        "conclusion_intro_jaccard": 0.031,
+        "conclusion_lexical_yield": 130,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -182,15 +182,15 @@
         "source_conflict_status": "no_conflict_signals",
         "source_conflict_signal_count": 0,
         "source_conflict_unattributed_count": 0,
-        "source_conflict_sentences_below_floor": 9,
+        "source_conflict_sentences_below_floor": 8,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 6,
-        "markup_spans_removed": 901,
-        "markup_chars_removed": 43163,
+        "markup_spans_removed": 870,
+        "markup_chars_removed": 42064,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 60113,
-        "reference_block_sentences_removed": 66,
+        "surface_chars_removed": 58644,
+        "reference_block_sentences_removed": 67,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
         "doi_destination_whitespace_split_hit_count": 0,
@@ -203,24 +203,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 6406,
+        "commercial_word_count": 6347,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 6406
+          "raw_word_count": 6347
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -279,37 +278,6 @@
             "exact_focus_token_count": 6,
             "focus_overlap": 2,
             "article_overlap": 19,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 1,
-            "exact_focus_token_count": 6,
-            "focus_overlap": 1,
-            "article_overlap": 12,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -384,7 +352,7 @@
           "endnote_entry_count": 17,
           "uncited_endnote_count": 0,
           "uncited_endnote_ids": [],
-          "body_word_count": 4136,
+          "body_word_count": 4138,
           "citations_per_100_body_words": 1.692,
           "max_consecutive_cited_sentences": 3,
           "reference_block_boundary": "## Endnotes\n"
@@ -397,24 +365,24 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 231,
+          "sentences_total": 239,
           "sentences_cited": 50,
-          "uncited_sentence_count": 181,
+          "uncited_sentence_count": 189,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on",
-            "New versus used is therefore less about the sticker price than about charging access, depreciation, warranty and tax tre"
+            "That combination can cut energy costs to about 1.4p per mile in an efficient car, against about 15.5p per mile for a 45m"
           ]
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 7227,
-          "type_token_ratio": 0.1258,
-          "prose_sentences": 215,
-          "distinct_prose_sentences": 206,
+          "tokens": 7173,
+          "type_token_ratio": 0.1262,
+          "prose_sentences": 223,
+          "distinct_prose_sentences": 211,
           "worst_repeated_sentence": "7    ev compared   how much does it cost to run an electric car",
           "worst_repeat_count": 10,
-          "repeated_span_token_share": 0.018,
+          "repeated_span_token_share": 0.0181,
           "judged": true,
           "filler_suspect": false
         },
@@ -423,7 +391,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d": {
-      "fingerprint": "3eaf4ac959734054fd4e840dce52fb33e799e7ca23f437148206ab3619ec1a72",
+      "fingerprint": "71c3f28459345674a01dd143627cd748dbeffb1ae669b821708a7716695f3a93",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
@@ -439,7 +407,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d.md": "ada41e9d78c1efa54238bed54a7057d6f584cb5668afb36b9c19c8eda3eb8701",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d.md": "13d5eab999434050164217571540af5194d80530d2ecf75bebee874f86193978",
           "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d.manifest.json": "ae808a22c1e648d5d069e30346f8ae79df1bdf628be898f5c2b8a03e77aca3c0",
           "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d_metadata.json": "0ac448b96baf14c9df181555547352a83b8fc71583615f397b0d9fdad9b2d736",
@@ -454,39 +422,39 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d.md",
-      "artifact_sha256": "6337cf85a234ddc6ecc60af94cf6a49a807774713fe40ef6adf166d055d48273",
+      "artifact_sha256": "287ccf4f93f7d78be5364808c4fb7d4d91366eb05c9073172aedfdc384f9c7de",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d",
         "title": "Sources, official data and how to verify claims",
         "permalink": "/sources-and-verification/",
-        "word_count": 6911,
+        "word_count": 6878,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "ec2b7cf3cfcb71481110f754b948ba61e0883b71bad15983a8a8d922da0fb4c3",
-        "char_count": 104623,
-        "readability_grade": 15.523321466772572,
-        "line_count": 311,
+        "word_count_input_sha256": "5617ba1e55c5617e200e31ce18b34c037158d9ab9b5e2b819fbee6a64a8f226b",
+        "char_count": 103769,
+        "readability_grade": 15.138684426878665,
+        "line_count": 320,
         "heading_count": 8,
         "h2_count": 8,
         "h3_count": 0,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 50,
-        "url_count": 312,
-        "youtube_embed_count": 3,
+        "url_count": 307,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
-        "content_callout_panel_count": 0,
-        "takeaway_panel_count": 0,
+        "content_callout_panel_count": 1,
+        "takeaway_panel_count": 1,
         "infographic_count": 3,
         "overview_image_count": 1,
         "amazon_book_card_count": 0,
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 99,
+        "conclusion_sentence_count": 118,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.027,
-        "conclusion_lexical_yield": 73,
+        "conclusion_intro_jaccard": 0.02,
+        "conclusion_lexical_yield": 51,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -497,15 +465,15 @@
         "source_conflict_status": "no_conflict_signals",
         "source_conflict_signal_count": 0,
         "source_conflict_unattributed_count": 0,
-        "source_conflict_sentences_below_floor": 2,
+        "source_conflict_sentences_below_floor": 1,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 1107,
-        "markup_chars_removed": 50205,
+        "markup_spans_removed": 1078,
+        "markup_chars_removed": 49377,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 1,
-        "surface_chars_removed": 68751,
-        "reference_block_sentences_removed": 224,
+        "surface_chars_removed": 67731,
+        "reference_block_sentences_removed": 233,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
         "doi_destination_whitespace_split_hit_count": 0,
@@ -518,24 +486,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 6911,
+        "commercial_word_count": 6878,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 6911
+          "raw_word_count": 6878
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -594,37 +561,6 @@
             "exact_focus_token_count": 7,
             "focus_overlap": 2,
             "article_overlap": 13,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 1,
-            "exact_focus_token_count": 7,
-            "focus_overlap": 1,
-            "article_overlap": 11,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -689,8 +625,8 @@
           "endnote_entry_count": 46,
           "uncited_endnote_count": 0,
           "uncited_endnote_ids": [],
-          "body_word_count": 3634,
-          "citations_per_100_body_words": 2.312,
+          "body_word_count": 3640,
+          "citations_per_100_body_words": 2.308,
           "max_consecutive_cited_sentences": 4,
           "reference_block_boundary": "## Endnotes\n"
         },
@@ -702,9 +638,9 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 286,
-          "sentences_cited": 48,
-          "uncited_sentence_count": 238,
+          "sentences_total": 296,
+          "sentences_cited": 49,
+          "uncited_sentence_count": 247,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "Most of the numbers in this guide come down to four questions you can check yourself: what the rules say, what energy co",
@@ -713,13 +649,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 7827,
-          "type_token_ratio": 0.1348,
-          "prose_sentences": 225,
-          "distinct_prose_sentences": 197,
-          "worst_repeated_sentence": "the dvsa s mot history service shows every test  the recorded mileage at each test  advisories and failures  which is how you spot a car whose mileage runs back",
+          "tokens": 7819,
+          "type_token_ratio": 0.1345,
+          "prose_sentences": 240,
+          "distinct_prose_sentences": 211,
+          "worst_repeated_sentence": "there is no official dataset of dealer discounts on  new electric cars   new ev prices 2026    relative url   manufacturer deposit contributions  finance rates ",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.008,
+          "repeated_span_token_share": 0.0072,
           "judged": true,
           "filler_suspect": false
         },
@@ -728,7 +664,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089": {
-      "fingerprint": "129fde5925520c0010106a6f299bf118052b43f5ff6611432a19f3e5dc44397a",
+      "fingerprint": "eef042643ed609319c843f999692e50747d932855a25fa4d58de7dbe4c77d5d5",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
@@ -744,7 +680,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089.md": "215b3282cd9e1954d2633c586c8574ec2d016fc2bb323b2f249f442bcbe12839",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089.md": "8d6fed763d35f50b47472f52249a1231d8aa40096f1d78cfb8ab860b0d205ac2",
           "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089.manifest.json": "d71f87f2c57a3ea6049280f108af2f372c59f7b724573f13387c348a321e0065",
           "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089_metadata.json": "0fdf9477b5bac22bbd86ccfe3b113ffa869b559164afb8e5412d2ab7d02128ac",
@@ -759,25 +695,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089.md",
-      "artifact_sha256": "6c4a599baab3c4fd060c739daedeb45bcbf898e8a6500d6231459858cc99e78c",
+      "artifact_sha256": "101ee4adb27c49eb3c8fbd3542efcb92acaebd95ea5be913bc67de128d242bf9",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089",
         "title": "Which electric car and charging setup suits your driving? Recommendations by driver type",
         "permalink": "/which-driver-are-you/",
-        "word_count": 4282,
+        "word_count": 4215,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "05bce250e4bf9d47079cf228d689b27e735a139fd314adc5ed5296d6689a8fef",
-        "char_count": 61262,
-        "readability_grade": 21.682092128717517,
-        "line_count": 259,
+        "word_count_input_sha256": "6c88ab6685077e983a6683e20f7995a44ca45ac53783a0f4008cd414210d0fca",
+        "char_count": 59657,
+        "readability_grade": 21.16704241249573,
+        "line_count": 258,
         "heading_count": 11,
         "h2_count": 6,
         "h3_count": 5,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 21,
-        "url_count": 90,
-        "youtube_embed_count": 3,
+        "url_count": 85,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -805,11 +741,11 @@
         "source_conflict_sentences_below_floor": 1,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 711,
-        "markup_chars_removed": 27209,
+        "markup_spans_removed": 680,
+        "markup_chars_removed": 26046,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 35893,
+        "surface_chars_removed": 34296,
         "reference_block_sentences_removed": 94,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -823,24 +759,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 4282,
+        "commercial_word_count": 4215,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 4282
+          "raw_word_count": 4215
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -899,37 +834,6 @@
             "exact_focus_token_count": 9,
             "focus_overlap": 2,
             "article_overlap": 12,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 2,
-            "exact_focus_token_count": 9,
-            "focus_overlap": 2,
-            "article_overlap": 10,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -996,8 +900,8 @@
           "uncited_endnote_ids": [
             "endnote-14"
           ],
-          "body_word_count": 2969,
-          "citations_per_100_body_words": 1.684,
+          "body_word_count": 2968,
+          "citations_per_100_body_words": 1.685,
           "max_consecutive_cited_sentences": 5,
           "reference_block_boundary": "## Endnotes\n"
         },
@@ -1009,9 +913,9 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 252,
+          "sentences_total": 253,
           "sentences_cited": 37,
-          "uncited_sentence_count": 215,
+          "uncited_sentence_count": 216,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "For most UK drivers in 2026, the right electric car follows from the right charging setup, not the other way round.",
@@ -1020,13 +924,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4687,
-          "type_token_ratio": 0.15,
-          "prose_sentences": 170,
-          "distinct_prose_sentences": 168,
-          "worst_repeated_sentence": "makes the same point  home charging is usually much cheaper and more convenient than public charging  but ideally needs off road parking  and it warns against s",
+          "tokens": 4620,
+          "type_token_ratio": 0.1511,
+          "prose_sentences": 168,
+          "distinct_prose_sentences": 166,
+          "worst_repeated_sentence": "verdict   choose the charging setup first  then the car  off street parking makes a home wallbox and a used or smaller battery ev the default  no off street par",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.0105,
+          "repeated_span_token_share": 0.0093,
           "judged": true,
           "filler_suspect": false
         },
@@ -1035,7 +939,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257": {
-      "fingerprint": "011aee7617e70c7850e9b394aa85a02ab073af4a0470549d94f436fd74fd20ed",
+      "fingerprint": "60ecb4046b38570ab03b69ffdff4c25bfce69dfd126864c6a9804bd984b2ee6f",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
@@ -1051,7 +955,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257.md": "e1c478e194c3f96fad85dd5084d8448e6cd5058b1d28c1c8fd346426a6d5cba6",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257.md": "3a79b5d271d6e09761e6de7a312b65806af095fd63bebd20ee6b09a668186489",
           "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257.manifest.json": "637f63f796088c6df1f67ee6e49cbe953d1e54c476a341ba79fabdce755201c3",
           "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257_metadata.json": "e0f96c4cd48c738ff23658d84f8ff7fd3ffaa1333941b5dfcbd7f2b814d1d7e9",
@@ -1066,25 +970,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257.md",
-      "artifact_sha256": "e7cbd6960ff1745e36032c160c484e267440b378b52dff740e41a4afedaafe22",
+      "artifact_sha256": "6a18b44310a2c77fd1f97413a5ddf9a8ee9d5628d70b03b5ccf82955175d2756",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257",
         "title": "Electric car glossary: key terms, units and standards",
         "permalink": "/electric-car-glossary-key-terms-units/",
-        "word_count": 2781,
+        "word_count": 2715,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "408e0cd628828454ea63536669ba5aef9f8389356be20b34d86815dd9ca6b37f",
-        "char_count": 46967,
-        "readability_grade": 25.155199567054428,
-        "line_count": 103,
+        "word_count_input_sha256": "aed0418a0b6fc2f0c184c2f14c3d60b18da752e9a0cf7319344e3ac6985da1cc",
+        "char_count": 45366,
+        "readability_grade": 24.348981197629275,
+        "line_count": 102,
         "heading_count": 8,
         "h2_count": 5,
         "h3_count": 3,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 11,
-        "url_count": 80,
-        "youtube_embed_count": 3,
+        "url_count": 75,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -1109,14 +1013,14 @@
         "source_conflict_status": "no_conflict_signals",
         "source_conflict_signal_count": 0,
         "source_conflict_unattributed_count": 0,
-        "source_conflict_sentences_below_floor": 3,
+        "source_conflict_sentences_below_floor": 4,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 681,
-        "markup_chars_removed": 25683,
+        "markup_spans_removed": 650,
+        "markup_chars_removed": 24520,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 33684,
+        "surface_chars_removed": 32087,
         "reference_block_sentences_removed": 57,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -1130,24 +1034,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 2781,
+        "commercial_word_count": 2715,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 2781
+          "raw_word_count": 2715
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -1206,37 +1109,6 @@
             "exact_focus_token_count": 7,
             "focus_overlap": 2,
             "article_overlap": 8,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 1,
-            "exact_focus_token_count": 7,
-            "focus_overlap": 1,
-            "article_overlap": 7,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -1306,9 +1178,9 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 88,
+          "sentences_total": 89,
           "sentences_cited": 41,
-          "uncited_sentence_count": 47,
+          "uncited_sentence_count": 48,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "For the wider context, see [Electric cars in the UK in 2026: common questions and myths]({{ 'faq-and-myths/' | relative_",
@@ -1317,11 +1189,11 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 3124,
-          "type_token_ratio": 0.2141,
-          "prose_sentences": 105,
-          "distinct_prose_sentences": 105,
-          "worst_repeated_sentence": "battery degradation is gradual  geotab s study of more than 22 700 evs put average degradation at 2 3  a year  rising to 3 0  for cars heavily reliant on dc cha",
+          "tokens": 3058,
+          "type_token_ratio": 0.2178,
+          "prose_sentences": 102,
+          "distinct_prose_sentences": 102,
+          "worst_repeated_sentence": "the uk also has a supply side standard in the zev mandate  which requires 33  of new cars sold in 2026 to be zero emission  rising to 80  by 2030  the governmen",
           "worst_repeat_count": 1,
           "repeated_span_token_share": 0.016,
           "judged": true,
@@ -1332,7 +1204,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0": {
-      "fingerprint": "6682f28758d18b0726c823da9dab0352f4b05a94685e747a6a54ac40abb5862f",
+      "fingerprint": "380475410aff03958361e11fa857bfe6343dd86501003eacc35457db7be5ea5e",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
@@ -1348,7 +1220,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0.md": "62186ba14e7e9a0122ca3dcd5b830657cca8ecdd5f20985e08ecf59e8b576307",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0.md": "8d7b9d54878a674ebae78bcb4121dc85b021df1dead7bc91203ce927d80e615f",
           "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0.manifest.json": "9f1d14c74373fd2c06aee7629a4bf3b565010150ae9cf3374d73a12d63bf734e",
           "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0_metadata.json": "919b174d9a84834d02267308e87fef798de6af392782ab0e3e40240ed43b551b",
@@ -1363,25 +1235,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0.md",
-      "artifact_sha256": "056d5672f6bba6368b418f1885a00f6137293829d2530e97a68dbde52c0eacd8",
+      "artifact_sha256": "9b939fea61185b789f8948a9e623181b0a7e03ff6e6ce1a6d22b7412dcb49f3f",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0",
         "title": "Electric cars in the UK in 2026: common questions and myths",
         "permalink": "/faq-and-myths/",
-        "word_count": 3549,
+        "word_count": 3434,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "d6eea5911500e8192e4055fcfe4f014fb15586722f4e47e7d4a87c61ae881f9d",
-        "char_count": 51595,
-        "readability_grade": 18.61775233461947,
-        "line_count": 146,
+        "word_count_input_sha256": "be9e2f60b5395f308cc586c66c7d40c7800dcd344379f7b9a7c745a3be8d66b6",
+        "char_count": 48482,
+        "readability_grade": 17.724976068630657,
+        "line_count": 144,
         "heading_count": 7,
         "h2_count": 7,
         "h3_count": 0,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 11,
-        "url_count": 75,
-        "youtube_embed_count": 3,
+        "url_count": 65,
+        "youtube_embed_count": 1,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -1391,11 +1263,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 80,
+        "conclusion_sentence_count": 78,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.034,
-        "conclusion_lexical_yield": 58,
+        "conclusion_intro_jaccard": 0.036,
+        "conclusion_lexical_yield": 55,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -1406,14 +1278,14 @@
         "source_conflict_status": "conflict_unattributed",
         "source_conflict_signal_count": 4,
         "source_conflict_unattributed_count": 1,
-        "source_conflict_sentences_below_floor": 4,
+        "source_conflict_sentences_below_floor": 6,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 629,
-        "markup_chars_removed": 24252,
+        "markup_spans_removed": 567,
+        "markup_chars_removed": 21948,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 1,
-        "surface_chars_removed": 32471,
+        "surface_chars_removed": 29366,
         "reference_block_sentences_removed": 60,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -1427,57 +1299,24 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 3549,
+        "commercial_word_count": 3434,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 3549
+          "raw_word_count": 3434
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 1,
         "selected_youtube_video_ids": [
-          "LR4l8t7j3Jk",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
-          {
-            "vid_id": "LR4l8t7j3Jk",
-            "title": "BEST Hybrid Cars 2026 (and the ones to AVOID!) | What Car?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 1,
-            "exact_focus_token_count": 8,
-            "focus_overlap": 1,
-            "article_overlap": 14,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
           {
             "vid_id": "EfvJh-vl36c",
             "title": "Oil prices up, but so is electric car demand! | Used EV Market Update",
@@ -1505,37 +1344,6 @@
             "exact_focus_token_count": 8,
             "focus_overlap": 2,
             "article_overlap": 12,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 1,
-            "exact_focus_token_count": 8,
-            "focus_overlap": 1,
-            "article_overlap": 10,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -1613,24 +1421,24 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 148,
+          "sentences_total": 149,
           "sentences_cited": 37,
-          "uncited_sentence_count": 111,
+          "uncited_sentence_count": 112,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "Most of the electric-car myths still circulating in the UK in 2026 are out of date rather than invented.",
-            "```decision-summary"
+            "Batteries do not usually die within a few years."
           ]
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4008,
-          "type_token_ratio": 0.1836,
-          "prose_sentences": 132,
-          "distinct_prose_sentences": 130,
-          "worst_repeated_sentence": "batteries do not usually die within a few years  a geotab study of more than 22 700 evs found average degradation of 2 3  a year  leaving roughly 82  of capacit",
+          "tokens": 3890,
+          "type_token_ratio": 0.1877,
+          "prose_sentences": 127,
+          "distinct_prose_sentences": 126,
+          "worst_repeated_sentence": "rapid charging is also quicker than many drivers assume  a kia ev6 84kwh can charge from 10  to 80  in about 18 minutes on a 350 kw charger  which ev compared w",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.0122,
+          "repeated_span_token_share": 0.0118,
           "judged": true,
           "filler_suspect": false
         },
@@ -1639,7 +1447,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76": {
-      "fingerprint": "2dcc9a3b36cfb36768a37d2199ab4d93f48cc42568906b4151e2c1be01549f68",
+      "fingerprint": "d3ce4ae8e549024feb8e7c72d1e673ffdf0842bae1a573e79e338199bd3c4d07",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
@@ -1655,7 +1463,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76.md": "fc130cce409f63d569024cbb20e0cf721b1bdc7bf0091e537fe77f6fcb4820e7",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76.md": "e9582733fe78e92339f651a64db0da0cf126418ef2c0e9708380b74f3ba6a93e",
           "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76.manifest.json": "c1a7c397375aab96b49ae39c5f6947b7c5d774d8542354dae3a032370064213a",
           "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76_metadata.json": "846b56d8a2050478419834df46f5d884b5bc7dd8be811b5239d20ded248324bb",
@@ -1670,25 +1478,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76.md",
-      "artifact_sha256": "e24d90fb362ed8764f6fc8db9c1a3630942671376f276f5d5d88854d4dd7a9ae",
+      "artifact_sha256": "5a451d680aae0363f604a4c666c3a4923e988a2200c519f71638220513182ec5",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76",
         "title": "How electric cars work and what a UK driver can expect in 2026",
         "permalink": "/how-electric-cars-work-and-what-a-uk/",
-        "word_count": 4108,
+        "word_count": 4048,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "91d0e5228cf179318fb75184da1da54f9a897756a050d660fda0605bcc5c4f47",
-        "char_count": 60480,
-        "readability_grade": 22.613225594424566,
-        "line_count": 121,
+        "word_count_input_sha256": "76d96c951991394cfdb42292a98b0b00d937ff3fcbaa8864d7f7b1e26ffbeda3",
+        "char_count": 59067,
+        "readability_grade": 21.68268389500972,
+        "line_count": 120,
         "heading_count": 8,
         "h2_count": 8,
         "h3_count": 0,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 17,
-        "url_count": 161,
-        "youtube_embed_count": 3,
+        "url_count": 156,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -1698,7 +1506,7 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 65,
+        "conclusion_sentence_count": 70,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
         "conclusion_intro_jaccard": 0.031,
@@ -1716,12 +1524,12 @@
         "source_conflict_sentences_below_floor": 2,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 2,
-        "markup_spans_removed": 643,
-        "markup_chars_removed": 29470,
+        "markup_spans_removed": 612,
+        "markup_chars_removed": 28387,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 41897,
-        "reference_block_sentences_removed": 65,
+        "surface_chars_removed": 40460,
+        "reference_block_sentences_removed": 67,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
         "doi_destination_whitespace_split_hit_count": 0,
@@ -1734,24 +1542,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 4108,
+        "commercial_word_count": 4048,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 4108
+          "raw_word_count": 4048
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -1810,37 +1617,6 @@
             "exact_focus_token_count": 9,
             "focus_overlap": 2,
             "article_overlap": 17,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 1,
-            "exact_focus_token_count": 9,
-            "focus_overlap": 1,
-            "article_overlap": 14,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -1903,8 +1679,8 @@
           "endnote_entry_count": 17,
           "uncited_endnote_count": 0,
           "uncited_endnote_ids": [],
-          "body_word_count": 2322,
-          "citations_per_100_body_words": 1.852,
+          "body_word_count": 2321,
+          "citations_per_100_body_words": 1.853,
           "max_consecutive_cited_sentences": 4,
           "reference_block_boundary": "## Endnotes\n"
         },
@@ -1916,9 +1692,9 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 102,
+          "sentences_total": 106,
           "sentences_cited": 31,
-          "uncited_sentence_count": 71,
+          "uncited_sentence_count": 75,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "Compare with: [New EV prices 2026]({{ 'new-ev-prices-2026/' | relative_url }}), [Home charging and tariffs]({{ 'home-cha",
@@ -1927,13 +1703,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4678,
-          "type_token_ratio": 0.1655,
-          "prose_sentences": 126,
-          "distinct_prose_sentences": 125,
-          "worst_repeated_sentence": "at 4 0 mi kwh  a 6 5p kwh off peak tariff works out at about 1 6p per mile  the 26 32p kwh price cap rate works out at about 6 6p per mile  and the 32 69p kwh r",
+          "tokens": 4625,
+          "type_token_ratio": 0.1669,
+          "prose_sentences": 132,
+          "distinct_prose_sentences": 128,
+          "worst_repeated_sentence": "company car drivers should compare benefit in kind and salary sacrifice  while rural drivers should factor in the planned 3p per mile charge from 2028  which is",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.015,
+          "repeated_span_token_share": 0.0136,
           "judged": true,
           "filler_suspect": false
         },
@@ -1942,7 +1718,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c": {
-      "fingerprint": "5234302ed6a479006182e8dc49bf2404c9dc0bf1ba9e233b5957b7292034fa7d",
+      "fingerprint": "6d4788af456af9759ac821a601216d869e079a37ce31244be4146d0f8dcbe94e",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
@@ -1958,7 +1734,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c.md": "a2533729a42c9a1dc35debf0519aab6aa47f02bd0995e73cdea89c8dab035946",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c.md": "a3a7f40f61f870e1f8a239fe248d2c3f676c17eb566d54c78c1cbbdffad923c0",
           "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c.manifest.json": "dfc793337b00b6e2d4b27126b8150f8c293c5d7e1e9e45b4d7f4f6fed8341b16",
           "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c_metadata.json": "31cea1c45e1303eac1272939eebad18c1e3ae658127ce2037731c7080de3d0ba",
@@ -1973,25 +1749,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c.md",
-      "artifact_sha256": "92ead26a8336ddc253b1fae202715804ef80d5217187fcd62dc1d5ee56df9b9e",
+      "artifact_sha256": "5a79853a88c23326ba78c554d920b5c98df18825a881ea96f5e2e8d1f471b7b7",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c",
         "title": "New vs used electric car: which is cheaper and which suits you?",
         "permalink": "/new-vs-used-electric-car/",
-        "word_count": 4014,
+        "word_count": 3950,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "56fd828c546a59955e0558ca9dd506a4b712727a1c31642b1aee56223b603760",
-        "char_count": 46618,
-        "readability_grade": 20.37294884009412,
-        "line_count": 205,
+        "word_count_input_sha256": "21029c81d4ef0735229ba76f3f29fef193c65a364dad4ed728002b87c5df47a9",
+        "char_count": 45065,
+        "readability_grade": 19.394522854058092,
+        "line_count": 204,
         "heading_count": 10,
         "h2_count": 7,
         "h3_count": 3,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 19,
-        "url_count": 61,
-        "youtube_embed_count": 3,
+        "url_count": 56,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -2001,7 +1777,7 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 80,
+        "conclusion_sentence_count": 81,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
         "conclusion_intro_jaccard": 0.022,
@@ -2019,12 +1795,12 @@
         "source_conflict_sentences_below_floor": 6,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 453,
-        "markup_chars_removed": 16696,
+        "markup_spans_removed": 422,
+        "markup_chars_removed": 15549,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 1,
-        "surface_chars_removed": 23549,
-        "reference_block_sentences_removed": 72,
+        "surface_chars_removed": 21984,
+        "reference_block_sentences_removed": 73,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
         "doi_destination_whitespace_split_hit_count": 0,
@@ -2037,24 +1813,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 4014,
+        "commercial_word_count": 3950,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 4014
+          "raw_word_count": 3950
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -2111,37 +1886,6 @@
             "exact_focus_token_count": 8,
             "focus_overlap": 3,
             "article_overlap": 14,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 1,
-            "exact_focus_token_count": 8,
-            "focus_overlap": 1,
-            "article_overlap": 10,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -2219,9 +1963,9 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 199,
+          "sentences_total": 201,
           "sentences_cited": 17,
-          "uncited_sentence_count": 182,
+          "uncited_sentence_count": 184,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "The new-versus-used question in 2026 is no longer simply about sticker price.",
@@ -2230,13 +1974,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4343,
-          "type_token_ratio": 0.1775,
-          "prose_sentences": 166,
-          "distinct_prose_sentences": 165,
-          "worst_repeated_sentence": "the part that is often missed is that running cost savings are real but not huge in the uk  an international council on clean transportation study of an electri",
+          "tokens": 4281,
+          "type_token_ratio": 0.1794,
+          "prose_sentences": 165,
+          "distinct_prose_sentences": 164,
+          "worst_repeated_sentence": "on the 2026 evidence  used cash is the default value option for private buyers who can charge at home and check the battery  new is the stronger option when the",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.018,
+          "repeated_span_token_share": 0.0107,
           "judged": true,
           "filler_suspect": false
         },
@@ -2245,7 +1989,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac": {
-      "fingerprint": "ed478a93c0dbc7a9c75a6e5ef1f8b184b222e2b7c6a276997e28f7331a9ef088",
+      "fingerprint": "e48840167c7572fc8993b61d2cfc050b6bed1cd35512ce9e1f40d1119c44a03d",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
@@ -2261,7 +2005,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac.md": "cd9212e21fb5d216f268dd7b54406fa93d41167932a69bffe65d3da84532192a",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac.md": "646eb685f232e6f04f91df19112c22e9e2b2f2d51354e0e1181c7e01172cafe8",
           "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac.manifest.json": "b32354eee4b58439cbc9f9e42bd44009d7b1bc17b3e8abf10ed75e6780bcac85",
           "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac_metadata.json": "a251f0f0e4cba05e3cfd46af118e5e365781b841551282e378907f40c4ce6a2a",
@@ -2276,25 +2020,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac.md",
-      "artifact_sha256": "c884e44a92ab055a824e451a9e8f1ae2c5a9ea26662641c7a6ef83e17e182c08",
+      "artifact_sha256": "b9ddb21bcec22fc0bf7ffd745a8b42bd600934d114f6fc5082bbae8a49b1e664",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac",
         "title": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol",
         "permalink": "/total-running-costs-of-an-electric-car/",
-        "word_count": 4654,
+        "word_count": 4591,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "1aabf02a1798f3fd1cf439c14e763d1d216660e035a565251c88273092583afe",
-        "char_count": 63815,
-        "readability_grade": 18.755553673247665,
-        "line_count": 310,
+        "word_count_input_sha256": "ddba0d81487abf61665f16f84c4d4bea83afecb2f9dc8cf88b5da055497840cc",
+        "char_count": 62230,
+        "readability_grade": 18.180144588086183,
+        "line_count": 311,
         "heading_count": 7,
         "h2_count": 7,
         "h3_count": 0,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 12,
-        "url_count": 84,
-        "youtube_embed_count": 3,
+        "url_count": 79,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -2304,7 +2048,7 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 95,
+        "conclusion_sentence_count": 98,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
         "conclusion_intro_jaccard": 0.038,
@@ -2319,14 +2063,14 @@
         "source_conflict_status": "no_conflict_signals",
         "source_conflict_signal_count": 0,
         "source_conflict_unattributed_count": 0,
-        "source_conflict_sentences_below_floor": 2,
+        "source_conflict_sentences_below_floor": 1,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 711,
-        "markup_chars_removed": 26318,
+        "markup_spans_removed": 680,
+        "markup_chars_removed": 25155,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 1,
-        "surface_chars_removed": 35369,
+        "surface_chars_removed": 33772,
         "reference_block_sentences_removed": 68,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -2340,24 +2084,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 4654,
+        "commercial_word_count": 4591,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 4654
+          "raw_word_count": 4591
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -2419,37 +2162,6 @@
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 1,
-            "exact_focus_token_count": 10,
-            "focus_overlap": 1,
-            "article_overlap": 11,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
           }
         ],
         "youtube_fallback_count": 0,
@@ -2507,22 +2219,22 @@
           "endnote_entry_count": 12,
           "uncited_endnote_count": 0,
           "uncited_endnote_ids": [],
-          "body_word_count": 3681,
-          "citations_per_100_body_words": 1.385,
-          "max_consecutive_cited_sentences": 4,
+          "body_word_count": 3684,
+          "citations_per_100_body_words": 1.384,
+          "max_consecutive_cited_sentences": 3,
           "reference_block_boundary": "## Endnotes\n"
         },
         "citation_balance_flags": [
           {
             "type": "citation_run",
-            "detail": "4 consecutive body sentences each carry an inline citation",
-            "run_length": 4
+            "detail": "3 consecutive body sentences each carry an inline citation",
+            "run_length": 3
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 313,
+          "sentences_total": 317,
           "sentences_cited": 33,
-          "uncited_sentence_count": 280,
+          "uncited_sentence_count": 284,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "For the wider context, see [Electric cars in the UK in 2026: common questions and myths]({{ 'faq-and-myths/' | relative_",
@@ -2531,13 +2243,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 5373,
-          "type_token_ratio": 0.1444,
-          "prose_sentences": 208,
-          "distinct_prose_sentences": 201,
-          "worst_repeated_sentence": "for a driver with a driveway  an overnight tariff and 10 000 15 000 miles a year  the electric car wins on the running cost evidence  about 1 8p a mile for ener",
+          "tokens": 5310,
+          "type_token_ratio": 0.1452,
+          "prose_sentences": 209,
+          "distinct_prose_sentences": 202,
+          "worst_repeated_sentence": "energy costs are measured precisely  servicing has a usable estimate  insurance is consistently described as higher for evs but comes with no uk wide average pr",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.011,
+          "repeated_span_token_share": 0.0092,
           "judged": true,
           "filler_suspect": false
         },
@@ -2546,7 +2258,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401": {
-      "fingerprint": "affba58591dae336f018c9a92880a6bc5ae6ce2fd8bf89d045dd107cec103d5b",
+      "fingerprint": "6a1cd0d8c106d9dfa6f5ac8c84c8b5166531437188fc94a1ed1149b616d0250e",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
@@ -2562,7 +2274,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401.md": "efa140642b97759643979217077649cd4163f44ff19b7d2406204a5f8feae21c",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401.md": "cbef2853873337d0d6177d26100f49666f13cb3629535bcba69ea09efd20bacc",
           "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401.manifest.json": "9c83da0e5862d422c446d76f1f1cffbc555b4762625a4fdb1db4921bbb54090d",
           "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401_metadata.json": "0484334f9e462bbc4a2923f61ee64f0720c22fc073551979edf8d013b62bbd64",
@@ -2577,25 +2289,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401.md",
-      "artifact_sha256": "e1db56e9353eb043368ff7bd5896a3d9a25dc2531e0044758621cc8aa2361c52",
+      "artifact_sha256": "aedab0d8f4d6381f2f81945e6a080647697dd0d3fc3d0b45bb5724dcbc2f709d",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
         "title": "New electric car prices and deals in the UK in 2026",
         "permalink": "/new-ev-prices-2026/",
-        "word_count": 3607,
+        "word_count": 3525,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "5a8690b024ffa7cb1ae93f1c52691e87a16b6504a31e7d6f0ff9f2f536bbfb1f",
-        "char_count": 44734,
-        "readability_grade": 19.13259117930399,
-        "line_count": 166,
+        "word_count_input_sha256": "07773924245f25fbccd80459b7aace4814cfebb62df325eabeac8e2a39aab293",
+        "char_count": 43014,
+        "readability_grade": 18.201631445477606,
+        "line_count": 165,
         "heading_count": 7,
         "h2_count": 7,
         "h3_count": 0,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 12,
-        "url_count": 61,
-        "youtube_embed_count": 3,
+        "url_count": 56,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -2605,30 +2317,30 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 74,
+        "conclusion_sentence_count": 73,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.043,
-        "conclusion_lexical_yield": 46,
+        "conclusion_intro_jaccard": 0.045,
+        "conclusion_lexical_yield": 44,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
-        "conclusion_novel_token_ratio": 0.412,
+        "conclusion_novel_token_ratio": 0.267,
         "conclusion_ungrounded": false,
         "conclusion_unsupported_certainty": false,
         "evidence_table_candidate_regions": 0,
         "source_conflict_status": "conflict_unattributed",
         "source_conflict_signal_count": 1,
         "source_conflict_unattributed_count": 1,
-        "source_conflict_sentences_below_floor": 5,
+        "source_conflict_sentences_below_floor": 4,
         "source_conflict_conflict_signals_below_floor": 1,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 463,
-        "markup_chars_removed": 17032,
+        "markup_spans_removed": 430,
+        "markup_chars_removed": 15838,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 24130,
-        "reference_block_sentences_removed": 68,
+        "surface_chars_removed": 22469,
+        "reference_block_sentences_removed": 69,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
         "doi_destination_whitespace_split_hit_count": 0,
@@ -2641,24 +2353,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 3607,
+        "commercial_word_count": 3525,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 3607
+          "raw_word_count": 3525
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -2715,37 +2426,6 @@
             "exact_focus_token_count": 9,
             "focus_overlap": 4,
             "article_overlap": 16,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 1,
-            "exact_focus_token_count": 9,
-            "focus_overlap": 1,
-            "article_overlap": 11,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -2808,8 +2488,8 @@
           "endnote_entry_count": 12,
           "uncited_endnote_count": 0,
           "uncited_endnote_ids": [],
-          "body_word_count": 2749,
-          "citations_per_100_body_words": 1.091,
+          "body_word_count": 2737,
+          "citations_per_100_body_words": 1.096,
           "max_consecutive_cited_sentences": 3,
           "reference_block_boundary": "## Endnotes\n"
         },
@@ -2821,9 +2501,9 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 157,
+          "sentences_total": 158,
           "sentences_cited": 21,
-          "uncited_sentence_count": 136,
+          "uncited_sentence_count": 137,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "New electric car prices in the UK in 2026 are no longer a single premium story.",
@@ -2832,13 +2512,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4096,
-          "type_token_ratio": 0.1804,
-          "prose_sentences": 140,
-          "distinct_prose_sentences": 139,
-          "worst_repeated_sentence": "criterion   confirm the exact version is on the current grant list   why   grant is version specific  not automatic for every electric car  the official list ha",
+          "tokens": 4015,
+          "type_token_ratio": 0.1823,
+          "prose_sentences": 139,
+          "distinct_prose_sentences": 138,
+          "worst_repeated_sentence": "criterion   confirm the exact version is on the current grant list   why   grant is version specific  the official list had 21 band 1 and 48 band 2 entries on 5",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.0156,
+          "repeated_span_token_share": 0.0132,
           "judged": true,
           "filler_suspect": false
         },
@@ -2847,7 +2527,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef": {
-      "fingerprint": "838c738ce3aa82cfc98c983dbf3a2ea19cbfc1f454f1fd2ab0be070af30e953f",
+      "fingerprint": "60d5e428f66bc8ec5b73376aa2b71efc6332cf85ffe3065d8da09c36ffaabcba",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
@@ -2863,7 +2543,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef.md": "c72ebaf54f5298a2b55098bc2a6bea8c10ebf7a95e1860f91c750d852b5a3dc5",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef.md": "af85c4808cce066f1d55ac2649b34f7d2b1f94874409a4eab03411a1cf94ece8",
           "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef.manifest.json": "91c7832b91b1a2fc9c58b11b7ed7f8af7a822e87a58badaa947e5355dd814ecd",
           "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef_metadata.json": "44775afba4f4d5dc1c593b738021b0f42442492ac70be4f5c403ed333f662b87",
@@ -2878,25 +2558,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef.md",
-      "artifact_sha256": "68c2e2f22c9596258d2a1715d7e4aa039c447367319ec6ca9fb798d96678e62f",
+      "artifact_sha256": "fb782283722022fdd6d913ffa8700225e0d875e34b75307ce253e79b8ba4be23",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
         "title": "Grants, tax and salary sacrifice savings for electric cars in the UK in 2026",
         "permalink": "/grants-tax-and-salary-sacrifice-savings/",
-        "word_count": 5119,
+        "word_count": 5015,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "9c8ff8d0c5f595f3399b73baac6b7055919a3ea0627205517d0c1cf2458fbd57",
-        "char_count": 67824,
-        "readability_grade": 18.712743594291613,
-        "line_count": 207,
+        "word_count_input_sha256": "3317e32e8ba17ce73eb1e468a8cc07c413f611c2449b871b7029d499b74cbeb8",
+        "char_count": 66100,
+        "readability_grade": 17.679694341375335,
+        "line_count": 206,
         "heading_count": 9,
         "h2_count": 9,
         "h3_count": 0,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 17,
-        "url_count": 102,
-        "youtube_embed_count": 3,
+        "url_count": 97,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -2906,7 +2586,7 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 91,
+        "conclusion_sentence_count": 95,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
         "conclusion_intro_jaccard": 0.054,
@@ -2924,12 +2604,12 @@
         "source_conflict_sentences_below_floor": 6,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 733,
-        "markup_chars_removed": 29171,
+        "markup_spans_removed": 702,
+        "markup_chars_removed": 28068,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 39320,
-        "reference_block_sentences_removed": 98,
+        "surface_chars_removed": 37843,
+        "reference_block_sentences_removed": 100,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
         "doi_destination_whitespace_split_hit_count": 0,
@@ -2942,24 +2622,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 5119,
+        "commercial_word_count": 5015,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 5119
+          "raw_word_count": 5015
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -3018,37 +2697,6 @@
             "exact_focus_token_count": 12,
             "focus_overlap": 2,
             "article_overlap": 14,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 2,
-            "exact_focus_token_count": 12,
-            "focus_overlap": 2,
-            "article_overlap": 12,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -3115,8 +2763,8 @@
           "uncited_endnote_ids": [
             "endnote-7"
           ],
-          "body_word_count": 3689,
-          "citations_per_100_body_words": 1.41,
+          "body_word_count": 3645,
+          "citations_per_100_body_words": 1.427,
           "max_consecutive_cited_sentences": 4,
           "reference_block_boundary": "## Endnotes\n"
         },
@@ -3128,24 +2776,24 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 188,
+          "sentences_total": 193,
           "sentences_cited": 32,
-          "uncited_sentence_count": 156,
+          "uncited_sentence_count": 161,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "EV incentives in 2026 are not one grant but a stack of separate mechanisms, each aimed at a different buyer.",
-            "Whether any of this changes your decision depends on which mechanism you can actually use."
+            "A company-car driver pays Benefit-in-Kind on the car's list price, while an employee in a salary sacrifice scheme gives "
           ]
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 5740,
-          "type_token_ratio": 0.1495,
-          "prose_sentences": 173,
-          "distinct_prose_sentences": 173,
-          "worst_repeated_sentence": "under salary sacrifice  the employee agrees to give up part of their contractual cash pay in exchange for a non cash benefit  so the employment contract must be",
+          "tokens": 5642,
+          "type_token_ratio": 0.1503,
+          "prose_sentences": 175,
+          "distinct_prose_sentences": 175,
+          "worst_repeated_sentence": "criterion   ask your employer for the p11d value and the bik rate for your tax year   why   bik is charged on p11d value  the rate rises from 4  in 2026 27 to 1",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.011,
+          "repeated_span_token_share": 0.0099,
           "judged": true,
           "filler_suspect": false
         },
@@ -3154,7 +2802,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276": {
-      "fingerprint": "e6b750fa4cd896c5fb469821bbbd12006741e905bb003b4c6e2b059aa7714e79",
+      "fingerprint": "2c2345257892b4c26139b72487769a684b66b1dda9df4614c83e0d0d31cd0423",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
@@ -3170,7 +2818,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md": "4b44332bb81ef9f049f6d54be142cdb6563cf8b0785c85eb42880c78321e8e62",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md": "6650e5d85d9468993cff3b94dedbd2c801ed0d746eaa1059256f56a9454d33fe",
           "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.manifest.json": "766db3f217fe210175f3e0e377104b1333c84ba87c807d3ad836005adc51ace5",
           "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276_metadata.json": "6591f036f2fe6d9979dd0019aa19af0f5de062c825a48fc6b3f1293ffcedc003",
@@ -3185,25 +2833,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
-      "artifact_sha256": "8b8690edb14b4bac6396efc7edc418000227bce7d1d03d3f417664bdf3651008",
+      "artifact_sha256": "f7c9171ad5fcbd3a15f8fe7690e992d5551156c6f050882cc6bd45ca66181c78",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
         "title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026",
         "permalink": "/home-charging-costs-and-the-cheapest/",
-        "word_count": 5620,
+        "word_count": 5533,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "84bacb7dd77ae372f5a12a26bc1d7677ce7998a6c07544117e83666ef67b71cf",
-        "char_count": 76340,
-        "readability_grade": 15.144818599672877,
-        "line_count": 220,
+        "word_count_input_sha256": "663f33f8b3add4e34036926024abd2351f8b82180b57c52fa4e0a9db42a5de62",
+        "char_count": 75094,
+        "readability_grade": 14.18481246914899,
+        "line_count": 219,
         "heading_count": 9,
         "h2_count": 9,
         "h3_count": 0,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 21,
-        "url_count": 193,
-        "youtube_embed_count": 3,
+        "url_count": 188,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -3213,7 +2861,7 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 100,
+        "conclusion_sentence_count": 99,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
         "conclusion_intro_jaccard": 0.069,
@@ -3228,15 +2876,15 @@
         "source_conflict_status": "no_conflict_signals",
         "source_conflict_signal_count": 0,
         "source_conflict_unattributed_count": 0,
-        "source_conflict_sentences_below_floor": 7,
+        "source_conflict_sentences_below_floor": 6,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 779,
-        "markup_chars_removed": 34477,
+        "markup_spans_removed": 748,
+        "markup_chars_removed": 33600,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 47513,
-        "reference_block_sentences_removed": 85,
+        "surface_chars_removed": 46570,
+        "reference_block_sentences_removed": 87,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
         "doi_destination_whitespace_split_hit_count": 0,
@@ -3249,24 +2897,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 5620,
+        "commercial_word_count": 5533,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 5620
+          "raw_word_count": 5533
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -3328,37 +2975,6 @@
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 2,
-            "exact_focus_token_count": 11,
-            "focus_overlap": 2,
-            "article_overlap": 9,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
           }
         ],
         "youtube_fallback_count": 0,
@@ -3412,8 +3028,8 @@
           "endnote_entry_count": 15,
           "uncited_endnote_count": 0,
           "uncited_endnote_ids": [],
-          "body_word_count": 3939,
-          "citations_per_100_body_words": 1.447,
+          "body_word_count": 3879,
+          "citations_per_100_body_words": 1.469,
           "max_consecutive_cited_sentences": 2,
           "reference_block_boundary": "## Endnotes\n"
         },
@@ -3430,13 +3046,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 6224,
-          "type_token_ratio": 0.135,
-          "prose_sentences": 192,
-          "distinct_prose_sentences": 189,
-          "worst_repeated_sentence": "criterion   check grant eligibility before ordering   why   eligible renters and flat owners with private off street parking can claim 75  of the cost up to  50",
+          "tokens": 6158,
+          "type_token_ratio": 0.1351,
+          "prose_sentences": 189,
+          "distinct_prose_sentences": 186,
+          "worst_repeated_sentence": "ofgem s cap sets a maximum unit rate that varies by region and payment method  the average direct debit electricity rate was 26 32p kwh from 1 october to 31 dec",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.0108,
+          "repeated_span_token_share": 0.0084,
           "judged": true,
           "filler_suspect": false
         },
@@ -3445,7 +3061,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be": {
-      "fingerprint": "6e97dbebd6b797aac2f61e9c07d69aac0fc3732450330b46112cfe5fcbed40b3",
+      "fingerprint": "5e8a3bfacb30a7f9cca0f413d35f2fbca8415d2e2d974453fb82c3a21ccc4e5b",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
@@ -3461,7 +3077,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be.md": "0ab1994c162758aff355a4136ca352c24ee8a6103b6638e9c40319be9b1923e5",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be.md": "699239d1752601321fbceda62c8769a9d1fdcffb247e06dd189f0dee22ecf03a",
           "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be.manifest.json": "84d74285ea8ddb1e59a2dd141475788db8a9a1b40dcbc247892fa10609a25ab3",
           "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be_metadata.json": "45960b86ee805484d5eac6c20a18ca05c9d21c043cfb8f67fdb3b12b6fe5c499",
@@ -3476,25 +3092,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be.md",
-      "artifact_sha256": "ca28d4a0a5ee13c19119038a1e50e5f2ef74adf1c3be3da5540c0d117c8d77db",
+      "artifact_sha256": "007d5253f7af2c9d4c1c229892ddf86fed2f914c8992688bd7970c54a9445aa0",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be",
         "title": "The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together",
         "permalink": "/the-big-picture-how-uk-electric-cars/",
-        "word_count": 4017,
+        "word_count": 3950,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "57a6d7ae4a8416fac50300145cd9e8b7fe271c64a3c0719c0f233b3e1945feba",
-        "char_count": 56603,
-        "readability_grade": 16.854409556512632,
-        "line_count": 177,
+        "word_count_input_sha256": "bb159dd33a5506e44e1bb9abe13c6e56586239ce46b3ca59287ba8380f694373",
+        "char_count": 54957,
+        "readability_grade": 16.38173011159107,
+        "line_count": 176,
         "heading_count": 7,
         "h2_count": 7,
         "h3_count": 0,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 17,
-        "url_count": 121,
-        "youtube_embed_count": 3,
+        "url_count": 116,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -3504,7 +3120,7 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 90,
+        "conclusion_sentence_count": 93,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
         "conclusion_intro_jaccard": 0.0,
@@ -3522,11 +3138,11 @@
         "source_conflict_sentences_below_floor": 9,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 581,
-        "markup_chars_removed": 25092,
+        "markup_spans_removed": 550,
+        "markup_chars_removed": 23914,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 35478,
+        "surface_chars_removed": 33828,
         "reference_block_sentences_removed": 95,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -3540,24 +3156,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 4017,
+        "commercial_word_count": 3950,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 4017
+          "raw_word_count": 3950
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -3584,7 +3199,7 @@
             "exact_focus_title_overlap": 3,
             "exact_focus_token_count": 11,
             "focus_overlap": 3,
-            "article_overlap": 14,
+            "article_overlap": 15,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -3615,38 +3230,7 @@
             "exact_focus_title_overlap": 2,
             "exact_focus_token_count": 11,
             "focus_overlap": 2,
-            "article_overlap": 13,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 2,
-            "exact_focus_token_count": 11,
-            "focus_overlap": 2,
-            "article_overlap": 9,
+            "article_overlap": 15,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -3715,16 +3299,16 @@
           "endnote_entry_count": 17,
           "uncited_endnote_count": 0,
           "uncited_endnote_ids": [],
-          "body_word_count": 2481,
-          "citations_per_100_body_words": 1.491,
+          "body_word_count": 2483,
+          "citations_per_100_body_words": 1.49,
           "max_consecutive_cited_sentences": 2,
           "reference_block_boundary": "## Endnotes\n"
         },
         "citation_balance_flags": [],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 172,
+          "sentences_total": 176,
           "sentences_cited": 24,
-          "uncited_sentence_count": 148,
+          "uncited_sentence_count": 152,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "The UK electric-car decision in 2026 is not a straight choice between new and used.",
@@ -3733,13 +3317,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4482,
-          "type_token_ratio": 0.1838,
-          "prose_sentences": 138,
-          "distinct_prose_sentences": 134,
-          "worst_repeated_sentence": "one uk ownership guide updated in december 2026 modelled 10 000 miles and put home charging at about  934 a year against about  1 698 for petrol  rising to abou",
+          "tokens": 4416,
+          "type_token_ratio": 0.1859,
+          "prose_sentences": 139,
+          "distinct_prose_sentences": 135,
+          "worst_repeated_sentence": "new can win on warranty and tax  used can win on price and battery risk  the 4  benefit in kind rate in 2026 27 and salary sacrifice can make a new company car ",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.0152,
+          "repeated_span_token_share": 0.0143,
           "judged": true,
           "filler_suspect": false
         },
@@ -3748,7 +3332,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a": {
-      "fingerprint": "965ba85edb69c91f3e95b9f42ad00ac8a0389465efc32a6792b6c33fd8d2448c",
+      "fingerprint": "1fe3a007622864d0442bc0315294c51868ad6547d01461977d7f1d60a322cce9",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
@@ -3764,7 +3348,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a.md": "b9040ed252da404edc39ed21793c580d39d66a0567ec2fc3d655406ce9b1fb9c",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a.md": "6ffc8cc738a9812de757978ddaba4335185606a62ef0c693fd0ec304a63496c2",
           "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a.manifest.json": "642e9fb82d8217bd6f5e5e4dfb046c1c86a2e8147b8cd95725c08fda9d87f4b3",
           "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a_metadata.json": "515f71f07cffe606e79e11b9fc44327ab6133041e444f9ddeff1a5ef90d1bb16",
@@ -3779,25 +3363,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a.md",
-      "artifact_sha256": "b7fb321f06b215f833181ad3eeda2debc16f6229031dae58cbbe5d1b9436fd34",
+      "artifact_sha256": "1829dfe64385a87562061ecddf8c44420f085d4725e2c2cad4805b1970dd30ca",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a",
         "title": "Used electric car prices, battery health and how to buy safely in 2026",
         "permalink": "/used-ev-prices-and-battery-health/",
-        "word_count": 4770,
+        "word_count": 4643,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "8481a572eb563ef27fffee9abfd2cc20b7d1357b91236b6ca9d2f241ef394635",
-        "char_count": 56672,
-        "readability_grade": 24.16253072127758,
-        "line_count": 226,
+        "word_count_input_sha256": "32cd98bcccc96b9cca736b1cad8c9294b7e062791c4cca8a40dd14bf53cfef11",
+        "char_count": 54892,
+        "readability_grade": 21.635416021386437,
+        "line_count": 225,
         "heading_count": 9,
         "h2_count": 9,
         "h3_count": 0,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 12,
-        "url_count": 65,
-        "youtube_embed_count": 3,
+        "url_count": 60,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 1,
         "takeaway_panel_count": 1,
@@ -3807,7 +3391,7 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 84,
+        "conclusion_sentence_count": 86,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
         "conclusion_intro_jaccard": 0.098,
@@ -3825,12 +3409,12 @@
         "source_conflict_sentences_below_floor": 5,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 547,
-        "markup_chars_removed": 20640,
+        "markup_spans_removed": 516,
+        "markup_chars_removed": 19589,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 28910,
-        "reference_block_sentences_removed": 67,
+        "surface_chars_removed": 27537,
+        "reference_block_sentences_removed": 69,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
         "doi_destination_whitespace_split_hit_count": 0,
@@ -3843,24 +3427,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 4770,
+        "commercial_word_count": 4643,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 4770
+          "raw_word_count": 4643
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -3917,37 +3500,6 @@
             "exact_focus_token_count": 11,
             "focus_overlap": 4,
             "article_overlap": 15,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 2,
-            "exact_focus_token_count": 11,
-            "focus_overlap": 2,
-            "article_overlap": 10,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -4010,8 +3562,8 @@
           "endnote_entry_count": 12,
           "uncited_endnote_count": 0,
           "uncited_endnote_ids": [],
-          "body_word_count": 3778,
-          "citations_per_100_body_words": 0.9,
+          "body_word_count": 3708,
+          "citations_per_100_body_words": 0.917,
           "max_consecutive_cited_sentences": 3,
           "reference_block_boundary": "## Endnotes\n"
         },
@@ -4023,9 +3575,9 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 209,
+          "sentences_total": 212,
           "sentences_cited": 28,
-          "uncited_sentence_count": 181,
+          "uncited_sentence_count": 184,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "In 2026 the used electric car market stopped being a niche.",
@@ -4034,13 +3586,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 5303,
-          "type_token_ratio": 0.1986,
+          "tokens": 5185,
+          "type_token_ratio": 0.1975,
           "prose_sentences": 170,
           "distinct_prose_sentences": 168,
-          "worst_repeated_sentence": "criterion   get the state of health in writing   why   the pack is typically 30 50  of the car s value  and few dealers publish battery health on the advert pic",
+          "worst_repeated_sentence": "criterion   get the state of health in writing   why   the pack is typically 30 50  of the car s value  and few dealers publish battery health on the advert   m",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.0123,
+          "repeated_span_token_share": 0.0106,
           "judged": true,
           "filler_suspect": false
         },
@@ -4049,7 +3601,7 @@
       }
     },
     "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948": {
-      "fingerprint": "72e8fd6758ffdefb37c902a6606e282a67ffb638f3cc036824583f861b7f60d3",
+      "fingerprint": "b679932b6cd4b51e026f9d2212df4845ea857627f3ad70ea75127d3459968089",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
@@ -4065,7 +3617,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948.md": "717751e068c700a8364e2819a820b4e09d915657240ae0b08c328aa98ef1bde7",
+          "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948.md": "9c887a777034e73c81faef08e0c5f6939e861d98734e7064033f4ed6f6ed3def",
           "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948.manifest.json": "9eb059ac63c5ca288e4f529386cd1924ddb0d9202fd6382c17b39d37767e1503",
           "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948_metadata.json": "a7a71aecc7059023e21a40ea38b7726bd500dcc55507ba40655127b9c873eb1a",
@@ -4080,25 +3632,25 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948.md",
-      "artifact_sha256": "4c51d83f3a2df9cb72746dd1e2fb794f704357e46f50b3114bd8ffdb5bd1622d",
+      "artifact_sha256": "9759c0b0a897cdfafe5f1f13dc78f5e62668a72551481ebefb26478436acfff6",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948",
         "title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging",
         "permalink": "/public-charging-costs-on-the-road/",
-        "word_count": 3846,
+        "word_count": 3785,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "46388ba80ff73f8b4fdf03f5847b18633ec1bd24a0503c71a91f7fd7f9b3b1d8",
-        "char_count": 48786,
-        "readability_grade": 20.11105172955772,
-        "line_count": 164,
+        "word_count_input_sha256": "74d310686114c8592b339bd3eb4310d57fbf09faedc8406cd29201072a88da5e",
+        "char_count": 47204,
+        "readability_grade": 19.09484240131898,
+        "line_count": 163,
         "heading_count": 8,
         "h2_count": 8,
         "h3_count": 0,
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 18,
-        "url_count": 65,
-        "youtube_embed_count": 3,
+        "url_count": 60,
+        "youtube_embed_count": 2,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
@@ -4108,11 +3660,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 66,
+        "conclusion_sentence_count": 68,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.052,
-        "conclusion_lexical_yield": 58,
+        "conclusion_intro_jaccard": 0.061,
+        "conclusion_lexical_yield": 49,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -4123,14 +3675,14 @@
         "source_conflict_status": "no_conflict_signals",
         "source_conflict_signal_count": 0,
         "source_conflict_unattributed_count": 0,
-        "source_conflict_sentences_below_floor": 3,
+        "source_conflict_sentences_below_floor": 5,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 531,
-        "markup_chars_removed": 19776,
+        "markup_spans_removed": 500,
+        "markup_chars_removed": 18612,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 27277,
+        "surface_chars_removed": 25685,
         "reference_block_sentences_removed": 61,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -4144,24 +3696,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 3846,
+        "commercial_word_count": 3785,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 3846
+          "raw_word_count": 3785
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 3,
+        "selected_youtube_video_count": 2,
         "selected_youtube_video_ids": [
           "HjeYdFXonUY",
-          "EfvJh-vl36c",
-          "4hSErw1hI6Y"
+          "EfvJh-vl36c"
         ],
         "selected_youtube_videos": [
           {
@@ -4220,37 +3771,6 @@
             "exact_focus_token_count": 9,
             "focus_overlap": 2,
             "article_overlap": 14,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "4hSErw1hI6Y",
-            "title": "Hybrid vs Plug-in hybrid (PHEV) cars: Which is best, what are the pros and cons?",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 1,
-            "exact_focus_token_count": 9,
-            "focus_overlap": 1,
-            "article_overlap": 7,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -4313,8 +3833,8 @@
           "endnote_entry_count": 11,
           "uncited_endnote_count": 0,
           "uncited_endnote_ids": [],
-          "body_word_count": 2936,
-          "citations_per_100_body_words": 1.124,
+          "body_word_count": 2941,
+          "citations_per_100_body_words": 1.122,
           "max_consecutive_cited_sentences": 3,
           "reference_block_boundary": "## Endnotes\n"
         },
@@ -4326,23 +3846,23 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 157,
+          "sentences_total": 163,
           "sentences_cited": 31,
-          "uncited_sentence_count": 126,
+          "uncited_sentence_count": 132,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "Public charging in the UK in 2026 is fast, plentiful and increasingly expensive relative to charging at home.",
-            "The gap between public and home charging is now the single biggest variable in UK electric-car running costs, and it dec"
+            "Zapmap’s November 2026 price index put the weighted average pay-as-you-go price at 83p/kWh on rapid and ultra-rapid char"
           ]
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4299,
-          "type_token_ratio": 0.1589,
-          "prose_sentences": 144,
-          "distinct_prose_sentences": 137,
-          "worst_repeated_sentence": "zapmap s price index  based on usage data covering around 75  of uk public chargers and about three million charging sessions a month  put the weighted average ",
-          "worst_repeat_count": 1,
+          "tokens": 4239,
+          "type_token_ratio": 0.1604,
+          "prose_sentences": 145,
+          "distinct_prose_sentences": 138,
+          "worst_repeated_sentence": "updated 2026  uk ev charging price index 2026  cost per kwh",
+          "worst_repeat_count": 6,
           "repeated_span_token_share": 0.0156,
           "judged": true,
           "filler_suspect": false

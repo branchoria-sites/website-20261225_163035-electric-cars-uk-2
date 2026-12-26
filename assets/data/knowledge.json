@@ -7,7 +7,7 @@
    "url": "/uk-electric-cars-in-2026-new-vs-used/",
    "title": "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs",
    "description": "In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an off-peak tariff.",
-   "word_count": 2708,
+   "word_count": 2710,
    "section_count": 13,
    "sections": [
     {
@@ -67,8 +67,8 @@
    "unique_sources": 17,
    "modality_counts": {
     "reported_fact": 7,
-    "inference": 19,
-    "statement": 77
+    "inference": 20,
+    "statement": 83
    }
   },
   {
@@ -110,7 +110,7 @@
    "citation_count": 43,
    "unique_sources": 11,
    "modality_counts": {
-    "statement": 47,
+    "statement": 48,
     "inference": 12,
     "reported_fact": 10
    }
@@ -167,7 +167,7 @@
    "url": "/grants-tax-and-salary-sacrifice-savings/",
    "title": "Grants, tax and salary sacrifice savings for electric cars in the UK in 2026",
    "description": "An explainer page for UK drivers that answers which grants, tax breaks and salary-sacrifice savings are available for electric cars in 2026, including...",
-   "word_count": 2007,
+   "word_count": 2006,
    "section_count": 9,
    "sections": [
     {
@@ -210,9 +210,9 @@
    "citation_count": 52,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 62,
-    "inference": 7,
-    "reported_fact": 3
+    "statement": 66,
+    "reported_fact": 4,
+    "inference": 7
    }
   },
   {
@@ -272,7 +272,7 @@
    "url": "/how-electric-cars-work-and-what-a-uk/",
    "title": "How electric cars work and what a UK driver can expect in 2026",
    "description": "An explainer page for UK drivers that explains how a battery electric car works, what range, battery sizes and charging speeds a typical driver can expect...",
-   "word_count": 1484,
+   "word_count": 1483,
    "section_count": 8,
    "sections": [
     {
@@ -311,8 +311,8 @@
    "citation_count": 43,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 51,
-    "inference": 5,
+    "statement": 53,
+    "inference": 7,
     "speculation": 1,
     "reported_fact": 1
    }
@@ -321,7 +321,7 @@
    "url": "/new-ev-prices-2026/",
    "title": "New electric car prices and deals in the UK in 2026",
    "description": "An explainer page for UK buyers that answers what new electric cars cost in 2026 by segment, what grants, VAT treatment and discounts apply, and how PCP,...",
-   "word_count": 1496,
+   "word_count": 1495,
    "section_count": 7,
    "sections": [
     {
@@ -356,7 +356,7 @@
    "citation_count": 26,
    "unique_sources": 12,
    "modality_counts": {
-    "statement": 53,
+    "statement": 54,
     "reported_fact": 1,
     "speculation": 3
    }
@@ -413,7 +413,7 @@
    "unique_sources": 13,
    "modality_counts": {
     "inference": 3,
-    "statement": 65,
+    "statement": 67,
     "reported_fact": 3,
     "disputed": 1
    }
@@ -422,7 +422,7 @@
    "url": "/public-charging-costs-on-the-road/",
    "title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging",
    "description": "An explainer page for UK electric car drivers that answers what public charging costs in 2026 for slow, fast, rapid and ultra-rapid chargers, how membership...",
-   "word_count": 1605,
+   "word_count": 1608,
    "section_count": 8,
    "sections": [
     {
@@ -461,16 +461,16 @@
    "citation_count": 33,
    "unique_sources": 11,
    "modality_counts": {
-    "statement": 41,
-    "inference": 14,
-    "reported_fact": 6
+    "statement": 44,
+    "inference": 15,
+    "reported_fact": 7
    }
   },
   {
    "url": "/sources-and-verification/",
    "title": "Sources, official data and how to verify claims",
    "description": "A sources page for UK drivers that lists the official datasets, regulations, reports and independent sources behind this guide, including GOV.UK, DVLA, DVSA,...",
-   "word_count": 2564,
+   "word_count": 2569,
    "section_count": 8,
    "sections": [
     {
@@ -509,7 +509,7 @@
    "citation_count": 84,
    "unique_sources": 45,
    "modality_counts": {
-    "statement": 59,
+    "statement": 68,
     "reported_fact": 12,
     "inference": 9,
     "speculation": 1,
@@ -520,7 +520,7 @@
    "url": "/the-big-picture-how-uk-electric-cars/",
    "title": "The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together",
    "description": "A section overview page for UK drivers and households considering buying or running an electric car in 2026 \u2014 private buyers, commuters, families and drivers...",
-   "word_count": 1820,
+   "word_count": 1822,
    "section_count": 7,
    "sections": [
     {
@@ -555,16 +555,16 @@
    "citation_count": 37,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 70,
+    "statement": 73,
     "reported_fact": 7,
-    "inference": 5
+    "inference": 6
    }
   },
   {
    "url": "/total-running-costs-of-an-electric-car/",
    "title": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol",
    "description": "An explainer page for UK drivers that answers what an electric car costs to run per year and per mile in 2026, including charging, insurance, servicing,...",
-   "word_count": 2013,
+   "word_count": 2016,
    "section_count": 7,
    "sections": [
     {
@@ -599,8 +599,8 @@
    "citation_count": 51,
    "unique_sources": 12,
    "modality_counts": {
-    "statement": 61,
-    "inference": 19,
+    "statement": 64,
+    "inference": 20,
     "reported_fact": 2
    }
   },
@@ -651,9 +651,9 @@
    "citation_count": 34,
    "unique_sources": 12,
    "modality_counts": {
-    "statement": 53,
+    "statement": 55,
     "inference": 8,
-    "reported_fact": 8,
+    "reported_fact": 9,
     "speculation": 1
    }
   },
@@ -661,7 +661,7 @@
    "url": "/which-driver-are-you/",
    "title": "Which electric car and charging setup suits your driving? Recommendations by driver type",
    "description": "A decision guide for UK drivers that gives a clear recommendation by driver type (low-mileage driver, high-mileage commuter, driver with no off-street...",
-   "word_count": 1459,
+   "word_count": 1458,
    "section_count": 11,
    "sections": [
     {
@@ -712,7 +712,7 @@
    "citation_count": 50,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 60,
+    "statement": 61,
     "inference": 4,
     "reported_fact": 2
    }
@@ -769,7 +769,7 @@
   },
   {
    "href": "https://octopus.energy/smart/intelligent-octopus-go/",
-   "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026",
+   "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026",
    "domain": "octopus.energy",
    "cited_by": 11
   },
@@ -835,7 +835,7 @@
   },
   {
    "href": "https://www.edfenergy.com/electric-cars/tariffs",
-   "label": "EV tariffs for your car and home. EDF. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026",
+   "label": "EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026",
    "domain": "edfenergy.com",
    "cited_by": 8
   },
@@ -949,7 +949,7 @@
   },
   {
    "href": "https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026",
-   "label": "isitagoodcar.com",
+   "label": "isitagoodcar.com. Published 2026",
    "domain": "isitagoodcar.com",
    "cited_by": 6
   },
@@ -985,7 +985,7 @@
   },
   {
    "href": "https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk",
-   "label": "Free Plate Check, \u201cThe Real Cost of Owning an Electric Car in the UK (2026).\u201d https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk Accessed December 26, 2026",
+   "label": "Free Plate Check, \u201cThe Real Cost of Owning an Electric Car in the UK (2026).\u201d Published 2026. https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk Accessed December 26, 2026",
    "domain": "freeplatecheck.co.uk",
    "cited_by": 4
   },
@@ -1063,7 +1063,7 @@
   },
   {
    "href": "https://www.kia.com/uk/",
-   "label": "Kia UK. \"Model specifications, warranty and service information.\" https://www.kia.com/uk/. Accessed 18 December 2026",
+   "label": "Kia UK. \"Model specifications, warranty and service information.\" Updated 2026. https://www.kia.com/uk/. Accessed 18 December 2026",
    "domain": "kia.com",
    "cited_by": 4
   },
@@ -1135,7 +1135,7 @@
   },
   {
    "href": "https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/",
-   "label": "MotorMoolah, \u201cElectric Cars UK: Costs, Range & Best EVs 2026.\u201d https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/ Accessed 20 December 2026",
+   "label": "MotorMoolah, \u201cElectric Cars UK: Costs, Range & Best EVs 2026.\u201d Published 2026. https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/ Accessed 20 December 2026",
    "domain": "motormoolah.com",
    "cited_by": 3
   },
@@ -1189,13 +1189,13 @@
   },
   {
    "href": "https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX",
-   "label": "Which?. \"Electric cars.\" https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX. Accessed 18 December 2026",
+   "label": "Which?. \"Electric cars.\" Updated 2026. https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX. Accessed 18 December 2026",
    "domain": "which.co.uk",
    "cited_by": 3
   },
   {
    "href": "https://www.cap-hpi.co.uk/",
-   "label": "CAP HPI. \"Used car values and valuations.\" https://www.cap-hpi.co.uk/. Accessed 18 December 2026",
+   "label": "CAP HPI. \"Used car values and valuations.\" Updated 2026. https://www.cap-hpi.co.uk/. Accessed 18 December 2026",
    "domain": "cap-hpi.co.uk",
    "cited_by": 3
   },
@@ -1309,7 +1309,7 @@
   },
   {
    "href": "https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye",
-   "label": "Salary sacrifice for employers. GOV.UK. https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye. Accessed 25 December 2026",
+   "label": "Salary sacrifice for employers. GOV.UK. Published 2014. Updated 2026. https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye. Accessed 25 December 2026",
    "domain": "gov.uk",
    "cited_by": 2
   },
@@ -1345,7 +1345,7 @@
   },
   {
    "href": "https://www.flistar.com/what-is-an-electric-car-and-how-does-it-work-in-2026",
-   "label": "Flistar, \u201cWhat is an electric car and how does it work in 2026?\u201d https://www.flistar.com/what-is-an-electric-car-and-how-does-it-work-in-2026 Accessed 20 December 2026",
+   "label": "Flistar, \u201cWhat is an electric car and how does it work in 2026?\u201d Published 2026. https://www.flistar.com/what-is-an-electric-car-and-how-does-it-work-in-2026 Accessed 20 December 2026",
    "domain": "flistar.com",
    "cited_by": 2
   },
@@ -1453,7 +1453,7 @@
   },
   {
    "href": "https://commonslibrary.parliament.uk/",
-   "label": "House of Commons Library. \"Research and briefings.\" https://commonslibrary.parliament.uk/. Accessed 18 December 2026",
+   "label": "House of Commons Library. \"Research and briefings.\" Updated 2026. https://commonslibrary.parliament.uk/. Accessed 18 December 2026",
    "domain": "commonslibrary.parliament.uk",
    "cited_by": 2
   },
@@ -1567,13 +1567,13 @@
   },
   {
    "href": "https://www.mg.co.uk/new-cars/mg4-ev",
-   "label": "Discover MG4 EV. MG Motor United Kingdom. https://www.mg.co.uk/new-cars/mg4-ev. Accessed 25 December 2026",
+   "label": "Discover MG4 EV. MG Motor United Kingdom. Updated 2026. https://www.mg.co.uk/new-cars/mg4-ev. Accessed 25 December 2026",
    "domain": "mg.co.uk",
    "cited_by": 1
   },
   {
    "href": "https://www.evhelper.co.uk/knowledge-base/will-electric-cars-get-cheaper-2026",
-   "label": "EV Helper",
+   "label": "EV Helper. Published 2026",
    "domain": "evhelper.co.uk",
    "cited_by": 1
   },
@@ -1585,7 +1585,7 @@
   },
   {
    "href": "https://www.fleetnews.co.uk/",
-   "label": "Fleet News. \"Fleet and company car news.\" https://www.fleetnews.co.uk/. Accessed 18 December 2026",
+   "label": "Fleet News. \"Fleet and company car news.\" Updated 2026. https://www.fleetnews.co.uk/. Accessed 18 December 2026",
    "domain": "fleetnews.co.uk",
    "cited_by": 1
   },
@@ -1597,7 +1597,7 @@
   },
   {
    "href": "https://www.iea.org/reports/global-ev-outlook-2025",
-   "label": "International Energy Agency. \"Global EV Outlook.\" https://www.iea.org/reports/global-ev-outlook-2025. Accessed 18 December 2026",
+   "label": "International Energy Agency. \"Global EV Outlook.\" Published 2025. https://www.iea.org/reports/global-ev-outlook-2025. Accessed 18 December 2026",
    "domain": "iea.org",
    "cited_by": 1
   },
@@ -1609,13 +1609,13 @@
   },
   {
    "href": "https://www.chargeuk.org/",
-   "label": "ChargeUK. \"The voice of the UK charging industry.\" https://www.chargeuk.org/. Accessed 18 December 2026",
+   "label": "ChargeUK. \"The voice of the UK charging industry.\" Updated 2026. https://www.chargeuk.org/. Accessed 18 December 2026",
    "domain": "chargeuk.org",
    "cited_by": 1
   },
   {
    "href": "https://www.theaa.com/cars/advice/going-electric/charging-ev-at-home-costs-time",
-   "label": "The AA. \"Electric cars.\" https://www.theaa.com/cars/advice/going-electric/charging-ev-at-home-costs-time. Accessed 18 December 2026",
+   "label": "The AA. \"Electric cars.\" Updated 2026. https://www.theaa.com/cars/advice/going-electric/charging-ev-at-home-costs-time. Accessed 18 December 2026",
    "domain": "theaa.com",
    "cited_by": 1
   },
@@ -1627,7 +1627,7 @@
   },
   {
    "href": "https://www.bbc.co.uk/news/reality_check",
-   "label": "BBC News. \"BBC Reality Check.\" https://www.bbc.co.uk/news/reality_check. Accessed 18 December 2026",
+   "label": "BBC News. \"BBC Reality Check.\" Updated 2026. https://www.bbc.co.uk/news/reality_check. Accessed 18 December 2026",
    "domain": "bbc.co.uk",
    "cited_by": 1
   },
@@ -1681,7 +1681,7 @@
   },
   {
    "href": "https://www.carsa.co.uk/blog/used-ev-battery-degradation-health-check-uk-2026",
-   "label": "Carsa",
+   "label": "Carsa. Published 2026",
    "domain": "carsa.co.uk",
    "cited_by": 1
   },
@@ -1729,7 +1729,7 @@
   },
   {
    "page": "/uk-electric-cars-in-2026-new-vs-used/",
-   "text": "A separate worked example using a Kia EV3 with an 81.4 kWh battery put annual cash running costs at about \u00a31,236 for 10,000 miles on a 6.5p/kWh off-peak tariff: about \u00a3140 for charging, \u00a3200 road tax, \u00a3545 insurance and \u00a3351 servicing, excluding depreciation .",
+   "text": "That is about \u00a3140 for charging, \u00a3200 road tax, \u00a3545 insurance and \u00a3351 servicing, excluding depreciation .",
    "modality": "inference",
    "markers": [
     7
@@ -1778,7 +1778,7 @@
      "marker": 11,
      "href": "https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk",
      "domain": "freeplatecheck.co.uk",
-     "label": "Free Plate Check, \u201cThe Real Cost of Owning an Electric Car in the UK (2026).\u201d https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk Accessed December 26, 2026"
+     "label": "Free Plate Check, \u201cThe Real Cost of Owning an Electric Car in the UK (2026).\u201d Published 2026. https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk Accessed December 26, 2026"
     }
    ]
   },
@@ -1956,7 +1956,7 @@
   },
   {
    "page": "/uk-electric-cars-in-2026-new-vs-used/",
-   "text": "A Tesla Model 3 Long Range RWD is quoted at 285 miles of real-world range and 220 kW rapid charging, while a Kia EV6 is quoted at 328 miles WLTP and an 18-minute rapid charge; 800V cars can reach about 233 kW, and Tesla Superchargers about 250 kW .",
+   "text": "800V cars can reach about 233 kW, and Tesla Superchargers about 250 kW .",
    "modality": "inference",
    "markers": [
     1
@@ -1995,7 +1995,7 @@
   },
   {
    "page": "/uk-electric-cars-in-2026-new-vs-used/",
-   "text": "The units are worth keeping straight. kWh is battery capacity or energy used; kW is charging power; mi/kWh is efficiency; AC is slower home or destination charging, while DC is rapid charging; Type 2 and CCS are connector standards; V2G means vehicle-to-grid, where a car can export power; and BIK is the benefit-in-kind tax on a company car .",
+   "text": "V2G means vehicle-to-grid, where a car can export power; and BIK is the benefit-in-kind tax on a company car .",
    "modality": "statement",
    "markers": [
     1,
@@ -2028,7 +2028,7 @@
      "marker": 11,
      "href": "https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk",
      "domain": "freeplatecheck.co.uk",
-     "label": "Free Plate Check, \u201cThe Real Cost of Owning an Electric Car in the UK (2026).\u201d https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk Accessed December 26, 2026"
+     "label": "Free Plate Check, \u201cThe Real Cost of Owning an Electric Car in the UK (2026).\u201d Published 2026. https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk Accessed December 26, 2026"
     }
    ]
   },
@@ -2106,7 +2106,7 @@
      "marker": 11,
      "href": "https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk",
      "domain": "freeplatecheck.co.uk",
-     "label": "Free Plate Check, \u201cThe Real Cost of Owning an Electric Car in the UK (2026).\u201d https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk Accessed December 26, 2026"
+     "label": "Free Plate Check, \u201cThe Real Cost of Owning an Electric Car in the UK (2026).\u201d Published 2026. https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk Accessed December 26, 2026"
     }
    ]
   },
@@ -2388,7 +2388,7 @@
      "marker": 11,
      "href": "https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk",
      "domain": "freeplatecheck.co.uk",
-     "label": "Free Plate Check, \u201cThe Real Cost of Owning an Electric Car in the UK (2026).\u201d https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk Accessed December 26, 2026"
+     "label": "Free Plate Check, \u201cThe Real Cost of Owning an Electric Car in the UK (2026).\u201d Published 2026. https://www.freeplatecheck.co.uk/blog/real-cost-owning-electric-car-uk Accessed December 26, 2026"
     }
    ]
   },
@@ -2520,7 +2520,7 @@
   },
   {
    "page": "/faq-and-myths/",
-   "text": "Batteries do not usually die within a few years: a Geotab study of more than 22,700 EVs found average degradation of 2.3% a year, leaving roughly 82% of capacity after eight years, and most makers guarantee 70% for eight years or 100,000 miles .",
+   "text": "A Geotab study of more than 22,700 EVs found average degradation of 2.3% a year, leaving roughly 82% of capacity after eight years, and most makers guarantee 70% for eight years or 100,000 miles .",
    "modality": "inference",
    "markers": [
     1
@@ -3360,7 +3360,7 @@
   },
   {
    "page": "/electric-car-glossary-key-terms-units/",
-   "text": "Battery degradation is gradual: Geotab's study of more than 22,700 EVs put average degradation at 2.3% a year, rising to 3.0% for cars heavily reliant on DC charging above 100 kW and falling to about 1.5% for cars charged mainly on AC .",
+   "text": "Geotab's study of more than 22,700 EVs put average degradation at 2.3% a year, rising to 3.0% for cars heavily reliant on DC charging above 100 kW and falling to about 1.5% for cars charged mainly on AC .",
    "modality": "inference",
    "markers": [
     1
@@ -3827,7 +3827,7 @@
   },
   {
    "page": "/grants-tax-and-salary-sacrifice-savings/",
-   "text": "A company-car driver pays Benefit-in-Kind on the car's list price, while an employee in a salary sacrifice scheme gives up gross pay before tax and National Insurance \u2014 so every \u00a31 sacrificed costs about 72p in take-home pay at the basic rate, 58p at 40% and 53p at 45% .",
+   "text": "So every \u00a31 sacrificed costs about 72p in take-home pay at the basic rate, 58p at 40% and 53p at 45% .",
    "modality": "inference",
    "markers": [
     5
@@ -3958,7 +3958,7 @@
   },
   {
    "page": "/grants-tax-and-salary-sacrifice-savings/",
-   "text": "Manufacturer and dealer round-ups disagree on how many versions are in each Band 1 and Band 2 at any given moment, which is a direct consequence of models being added and list prices moving \u2014 so check the current official list for the exact trim, not a figure from an article written months earlier .",
+   "text": "That is a direct consequence of models being added and list prices moving \u2014 so check the current official list for the exact trim, not a figure from an article written months earlier .",
    "modality": "statement",
    "markers": [
     7
@@ -4134,7 +4134,7 @@
      "marker": 8,
      "href": "https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye",
      "domain": "gov.uk",
-     "label": "Salary sacrifice for employers. GOV.UK. https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye. Accessed 25 December 2026"
+     "label": "Salary sacrifice for employers. GOV.UK. Published 2014. Updated 2026. https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye. Accessed 25 December 2026"
     }
    ]
   },
@@ -4204,7 +4204,7 @@
   },
   {
    "page": "/grants-tax-and-salary-sacrifice-savings/",
-   "text": "In a survey of more than 6,000 drivers, 38% of employees with an electric car said tax and National Insurance savings were their main motivation for going electric, up from 31% the previous year; fuel savings came next at 28% and environmental benefits at 20% .",
+   "text": "Fuel savings came next at 28% and environmental benefits at 20% .",
    "modality": "statement",
    "markers": [
     10
@@ -4252,7 +4252,7 @@
   },
   {
    "page": "/grants-tax-and-salary-sacrifice-savings/",
-   "text": "Under salary sacrifice, the employee agrees to give up part of their contractual cash pay in exchange for a non-cash benefit, so the employment contract must be amended with the employee's agreement; opting in or out also requires a contractual change, and employees cannot switch between car and cash at will while expecting the same tax treatment .",
+   "text": "Opting in or out also requires a contractual change, and employees cannot switch between car and cash at will while expecting the same tax treatment .",
    "modality": "reported_fact",
    "markers": [
     2
@@ -4381,7 +4381,7 @@
      "marker": 8,
      "href": "https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye",
      "domain": "gov.uk",
-     "label": "Salary sacrifice for employers. GOV.UK. https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye. Accessed 25 December 2026"
+     "label": "Salary sacrifice for employers. GOV.UK. Published 2014. Updated 2026. https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye. Accessed 25 December 2026"
     }
    ]
   },
@@ -4432,7 +4432,7 @@
      "marker": 11,
      "href": "https://octopus.energy/smart/intelligent-octopus-go/",
      "domain": "octopus.energy",
-     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+     "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -4469,7 +4469,7 @@
      "marker": 11,
      "href": "https://octopus.energy/smart/intelligent-octopus-go/",
      "domain": "octopus.energy",
-     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+     "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -4481,7 +4481,7 @@
      "marker": 13,
      "href": "https://www.edfenergy.com/electric-cars/tariffs",
      "domain": "edfenergy.com",
-     "label": "EV tariffs for your car and home. EDF. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
+     "label": "EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
     },
     {
      "marker": 15,
@@ -4506,7 +4506,7 @@
      "marker": 11,
      "href": "https://octopus.energy/smart/intelligent-octopus-go/",
      "domain": "octopus.energy",
-     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+     "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -4559,7 +4559,7 @@
      "marker": 11,
      "href": "https://octopus.energy/smart/intelligent-octopus-go/",
      "domain": "octopus.energy",
-     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+     "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -4571,7 +4571,7 @@
      "marker": 13,
      "href": "https://www.edfenergy.com/electric-cars/tariffs",
      "domain": "edfenergy.com",
-     "label": "EV tariffs for your car and home. EDF. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
+     "label": "EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
     },
     {
      "marker": 15,
@@ -4650,7 +4650,7 @@
      "marker": 11,
      "href": "https://octopus.energy/smart/intelligent-octopus-go/",
      "domain": "octopus.energy",
-     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+     "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -4662,7 +4662,7 @@
      "marker": 13,
      "href": "https://www.edfenergy.com/electric-cars/tariffs",
      "domain": "edfenergy.com",
-     "label": "EV tariffs for your car and home. EDF. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
+     "label": "EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
     }
    ]
   },
@@ -4728,7 +4728,7 @@
      "marker": 11,
      "href": "https://octopus.energy/smart/intelligent-octopus-go/",
      "domain": "octopus.energy",
-     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+     "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -4740,7 +4740,7 @@
      "marker": 13,
      "href": "https://www.edfenergy.com/electric-cars/tariffs",
      "domain": "edfenergy.com",
-     "label": "EV tariffs for your car and home. EDF. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
+     "label": "EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
     }
    ]
   },
@@ -4758,7 +4758,7 @@
      "marker": 11,
      "href": "https://octopus.energy/smart/intelligent-octopus-go/",
      "domain": "octopus.energy",
-     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+     "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -4770,7 +4770,7 @@
      "marker": 13,
      "href": "https://www.edfenergy.com/electric-cars/tariffs",
      "domain": "edfenergy.com",
-     "label": "EV tariffs for your car and home. EDF. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
+     "label": "EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
     }
    ]
   },
@@ -4787,7 +4787,7 @@
      "marker": 11,
      "href": "https://octopus.energy/smart/intelligent-octopus-go/",
      "domain": "octopus.energy",
-     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+     "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -4928,7 +4928,7 @@
      "marker": 11,
      "href": "https://octopus.energy/smart/intelligent-octopus-go/",
      "domain": "octopus.energy",
-     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+     "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -4940,7 +4940,7 @@
      "marker": 13,
      "href": "https://www.edfenergy.com/electric-cars/tariffs",
      "domain": "edfenergy.com",
-     "label": "EV tariffs for your car and home. EDF. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
+     "label": "EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
     }
    ]
   },
@@ -4958,7 +4958,7 @@
      "marker": 11,
      "href": "https://octopus.energy/smart/intelligent-octopus-go/",
      "domain": "octopus.energy",
-     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+     "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -4970,7 +4970,7 @@
      "marker": 13,
      "href": "https://www.edfenergy.com/electric-cars/tariffs",
      "domain": "edfenergy.com",
-     "label": "EV tariffs for your car and home. EDF. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
+     "label": "EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
     }
    ]
   },
@@ -5019,7 +5019,7 @@
      "marker": 11,
      "href": "https://octopus.energy/smart/intelligent-octopus-go/",
      "domain": "octopus.energy",
-     "label": "Intelligent Octopus Go. Octopus Energy. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
+     "label": "Intelligent Octopus Go. Octopus Energy. Updated 2026. https://octopus.energy/smart/intelligent-octopus-go/. Accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -5031,7 +5031,7 @@
      "marker": 13,
      "href": "https://www.edfenergy.com/electric-cars/tariffs",
      "domain": "edfenergy.com",
-     "label": "EV tariffs for your car and home. EDF. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
+     "label": "EV tariffs for your car and home. EDF. Updated 2026. https://www.edfenergy.com/electric-cars/tariffs. Accessed 25 December 2026"
     },
     {
      "marker": 15,
@@ -5122,7 +5122,7 @@
      "marker": 7,
      "href": "https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/",
      "domain": "motormoolah.com",
-     "label": "MotorMoolah, \u201cElectric Cars UK: Costs, Range & Best EVs 2026.\u201d https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/ Accessed 20 December 2026"
+     "label": "MotorMoolah, \u201cElectric Cars UK: Costs, Range & Best EVs 2026.\u201d Published 2026. https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/ Accessed 20 December 2026"
     }
    ]
   },
@@ -5138,7 +5138,7 @@
      "marker": 7,
      "href": "https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/",
      "domain": "motormoolah.com",
-     "label": "MotorMoolah, \u201cElectric Cars UK: Costs, Range & Best EVs 2026.\u201d https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/ Accessed 20 December 2026"
+     "label": "MotorMoolah, \u201cElectric Cars UK: Costs, Range & Best EVs 2026.\u201d Published 2026. https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/ Accessed 20 December 2026"
     }
    ]
   },
@@ -5154,7 +5154,7 @@
      "marker": 5,
      "href": "https://www.flistar.com/what-is-an-electric-car-and-how-does-it-work-in-2026",
      "domain": "flistar.com",
-     "label": "Flistar, \u201cWhat is an electric car and how does it work in 2026?\u201d https://www.flistar.com/what-is-an-electric-car-and-how-does-it-work-in-2026 Accessed 20 December 2026"
+     "label": "Flistar, \u201cWhat is an electric car and how does it work in 2026?\u201d Published 2026. https://www.flistar.com/what-is-an-electric-car-and-how-does-it-work-in-2026 Accessed 20 December 2026"
     }
    ]
   },
@@ -5170,7 +5170,7 @@
      "marker": 7,
      "href": "https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/",
      "domain": "motormoolah.com",
-     "label": "MotorMoolah, \u201cElectric Cars UK: Costs, Range & Best EVs 2026.\u201d https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/ Accessed 20 December 2026"
+     "label": "MotorMoolah, \u201cElectric Cars UK: Costs, Range & Best EVs 2026.\u201d Published 2026. https://www.motormoolah.com/the-hub/electric-cars-the-complete-uk-guide-for-2026/ Accessed 20 December 2026"
     }
    ]
   },
@@ -5209,7 +5209,7 @@
      "marker": 5,
      "href": "https://www.flistar.com/what-is-an-electric-car-and-how-does-it-work-in-2026",
      "domain": "flistar.com",
-     "label": "Flistar, \u201cWhat is an electric car and how does it work in 2026?\u201d https://www.flistar.com/what-is-an-electric-car-and-how-does-it-work-in-2026 Accessed 20 December 2026"
+     "label": "Flistar, \u201cWhat is an electric car and how does it work in 2026?\u201d Published 2026. https://www.flistar.com/what-is-an-electric-car-and-how-does-it-work-in-2026 Accessed 20 December 2026"
     }
    ]
   },
@@ -5394,7 +5394,7 @@
   },
   {
    "page": "/how-electric-cars-work-and-what-a-uk/",
-   "text": "At 4.0 mi/kWh, a 6.5p/kWh off-peak tariff works out at about 1.6p per mile; the 26.32p/kWh price-cap rate works out at about 6.6p per mile; and the 32.69p/kWh rate due for January-March 2027 works out at about 8.2p per mile .",
+   "text": "The 32.69p/kWh rate due for January-March 2027 works out at about 8.2p per mile .",
    "modality": "inference",
    "markers": [
     6
@@ -5568,7 +5568,7 @@
   },
   {
    "page": "/how-electric-cars-work-and-what-a-uk/",
-   "text": "A low-mileage driver with a driveway can use a smaller battery and charge overnight; a high-mileage commuter needs longer range and faster charging to avoid dependence on expensive rapid chargers; a driver without off-street parking should check local on-street, workplace and destination charging before choosing a car .",
+   "text": "A driver without off-street parking should check local on-street, workplace and destination charging before choosing a car .",
    "modality": "statement",
    "markers": [
     3
@@ -5655,7 +5655,7 @@
   },
   {
    "page": "/new-ev-prices-2026/",
-   "text": "At the bottom, the Dacia Spring was listed at \u00a311,990 without grant, the Fiat 500e at \u00a317,245 after a \u00a33,750 grant, and the Hyundai Ioniq 3 at \u00a318,495 after grant, or \u00a321,995 for the 61kWh version with up to 308 miles WLTP .",
+   "text": "The 61kWh version was \u00a321,995 with up to 308 miles WLTP .",
    "modality": "statement",
    "markers": [
     2
@@ -5913,7 +5913,7 @@
      "marker": 11,
      "href": "https://www.mg.co.uk/new-cars/mg4-ev",
      "domain": "mg.co.uk",
-     "label": "Discover MG4 EV. MG Motor United Kingdom. https://www.mg.co.uk/new-cars/mg4-ev. Accessed 25 December 2026"
+     "label": "Discover MG4 EV. MG Motor United Kingdom. Updated 2026. https://www.mg.co.uk/new-cars/mg4-ev. Accessed 25 December 2026"
     }
    ]
   },
@@ -6036,8 +6036,8 @@
   },
   {
    "page": "/new-vs-used-electric-car/",
-   "text": "The part that is often missed is that running-cost savings are real but not huge in the UK: an International Council on Clean Transportation study of an electric Volkswagen Golf against a diesel Golf found the electric car was cheaper over four years at 8,000 miles a year in all five European countries studied, but the UK saving was only 5%, against 11\u201315% in France, Germany and the Netherlands and 27% in Norway .",
-   "modality": "reported_fact",
+   "text": "But the UK saving was only 5%, against 11\u201315% in France, Germany and the Netherlands and 27% in Norway .",
+   "modality": "statement",
    "markers": [
     5
    ],
@@ -6227,7 +6227,7 @@
      "marker": 8,
      "href": "https://www.evhelper.co.uk/knowledge-base/will-electric-cars-get-cheaper-2026",
      "domain": "evhelper.co.uk",
-     "label": "EV Helper"
+     "label": "EV Helper. Published 2026"
     }
    ]
   },
@@ -6265,7 +6265,7 @@
   },
   {
    "page": "/public-charging-costs-on-the-road/",
-   "text": "Zapmap\u2019s November 2026 price index put the weighted average pay-as-you-go price at 83p/kWh on rapid and ultra-rapid chargers and 54p/kWh on slower standard and standard-plus chargers, based on usage data covering around 75% of UK public chargers and about three million sessions a month .",
+   "text": "It is based on usage data covering around 75% of UK public chargers and about three million sessions a month .",
    "modality": "inference",
    "markers": [
     1
@@ -6393,7 +6393,7 @@
   },
   {
    "page": "/public-charging-costs-on-the-road/",
-   "text": "Zapmap\u2019s Price Index, based on usage data covering around 75% of UK public chargers and about three million charging sessions a month, put the weighted average pay-as-you-go price at 83p/kWh for rapid and ultra-rapid chargers in November 2026 \u2014 which it equates to about 25p a mile for an average-efficiency EV, against 16p a mile on slower standard chargers .",
+   "text": "It equates that to about 25p a mile for an average-efficiency EV, against 16p a mile on slower standard chargers .",
    "modality": "inference",
    "markers": [
     1
@@ -6464,7 +6464,7 @@
   },
   {
    "page": "/public-charging-costs-on-the-road/",
-   "text": "Consumer protection also improved: the Public Charge Point Regulations 2023, in force since 24 November 2023, require contactless payment on new public charge points of 8 kW and above and on all existing 50 kW and above chargers, a 99% reliability average across each operator's rapid network, and a free 24/7 helpline advertised at every charge point .",
+   "text": "The Public Charge Point Regulations 2023, in force since 24 November 2023, require contactless payment on new public charge points of 8 kW and above and on all existing 50 kW and above chargers, a 99% reliability average across each operator's rapid network, and a free 24/7 helpline advertised at every charge point .",
    "modality": "statement",
    "markers": [
     10,
@@ -6519,8 +6519,8 @@
   },
   {
    "page": "/public-charging-costs-on-the-road/",
-   "text": "The AA\u2019s EV Recharge report, published in January 2026, found that off-peak ultra-rapid charging fell 10% (5p/kWh) to an average 45p/kWh, putting it on par with or cheaper than all other charging speeds at off-peak times; peak ultra-rapid fell 1p/kWh, while off-peak rapid rose 3p/kWh to 58p/kWh .",
-   "modality": "reported_fact",
+   "text": "Peak ultra-rapid fell 1p/kWh, while off-peak rapid rose 3p/kWh to 58p/kWh .",
+   "modality": "statement",
    "markers": [
     6
    ],
@@ -6551,7 +6551,7 @@
   },
   {
    "page": "/public-charging-costs-on-the-road/",
-   "text": "The government published its review into public charging costs alongside the Autumn Budget 2026, proposing \u201cporting\u201d where drivers could charge local public infrastructure to their home tariff, and targeted financial support for operators, with the potential to cut local public charging costs by up to 20p/kWh \u2014 or about \u00a312 for a full charge of a typical EV .",
+   "text": "It proposed \u201cporting\u201d, where drivers could charge local public infrastructure to their home tariff, and targeted financial support for operators, with the potential to cut local public charging costs by up to 20p/kWh \u2014 or about \u00a312 for a full charge of a typical EV .",
    "modality": "inference",
    "markers": [
     7
@@ -6615,8 +6615,8 @@
   },
   {
    "page": "/public-charging-costs-on-the-road/",
-   "text": "However, The Guardian reported that charger companies installed 5,100 public charge points in the first half of 2026, pushing the total to 121,171 \u2014 only 10% growth, well below the rates above 40% seen in 2024 and short of the pace needed for the government\u2019s 300,000-charger target by 2030 .",
-   "modality": "reported_fact",
+   "text": "That is only 10% growth, well below the rates above 40% seen in 2024 and short of the pace needed for the government\u2019s 300,000-charger target by 2030 .",
+   "modality": "statement",
    "markers": [
     8
    ],
@@ -6879,22 +6879,6 @@
   },
   {
    "page": "/sources-and-verification/",
-   "text": "The grant figures used in this guide \u2014 up to \u00a33,750 or \u00a31,500 depending on band, for cars with a list price at or below \u00a337,000 \u2014 should be checked on the current scheme page and against the approved vehicle list, not against an advert .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": [
-    {
-     "marker": 1,
-     "href": "https://www.gov.uk/plug-in-car-van-grants",
-     "domain": "gov.uk",
-     "label": "Office for Zero Emission Vehicles, GOV.UK. \"Plug-in car and van grants.\" https://www.gov.uk/plug-in-car-van-grants. Updated 2026. Accessed 18 December 2026"
-    }
-   ]
-  },
-  {
-   "page": "/sources-and-verification/",
    "text": "Employers have a separate route: the Workplace Charging Scheme offers up to \u00a3500 per socket for up to 40 sockets, a rate that rose from \u00a3350 on 1 April 2026 .",
    "modality": "statement",
    "markers": [
@@ -6918,20 +6902,13 @@
   },
   {
    "page": "/sources-and-verification/",
-   "text": "Zero-emission cars have their own vehicle tax treatment, and cars above the expensive-car list-price threshold pay an additional supplement for a set number of years; the rates and thresholds are published by DVLA and change each April . For company cars, HMRC publishes benefit-in-kind percentages by tax year, and the practical check is whether a quoted figure is the percentage or the cash tax: 4% of a \u00a340,000 P11D value is \u00a31,600 of taxable benefit, which becomes \u00a3640 of tax for a 40% taxpayer, not \u00a31,600 .",
+   "text": "Zero-emission cars have their own vehicle tax treatment, and cars above the expensive-car list-price threshold pay an additional supplement for a set number of years; the rates and thresholds are published by DVLA and change each April . For company cars, HMRC publishes benefit-in-kind percentages by tax year, and the practical check is whether a quoted figure is the percentage or the cash tax.",
    "modality": "reported_fact",
    "markers": [
-    2,
     3,
     40
    ],
    "refs": [
-    {
-     "marker": 2,
-     "href": "https://www.gov.uk/tax-company-benefits/tax-on-company-cars",
-     "domain": "gov.uk",
-     "label": "HM Revenue & Customs, GOV.UK. \"Company car tax.\" https://www.gov.uk/tax-company-benefits/tax-on-company-cars. Updated 2026. Accessed 18 December 2026"
-    },
     {
      "marker": 3,
      "href": "https://www.gov.uk/vehicle-tax",
@@ -6943,6 +6920,22 @@
      "href": "https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles",
      "domain": "gov.uk",
      "label": "Vehicle tax for electric, zero and low emission vehicles. GOV.UK. Published 2024. https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles. Accessed 25 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sources-and-verification/",
+   "text": "Four per cent of a \u00a340,000 P11D value is \u00a31,600 of taxable benefit, which becomes \u00a3640 of tax for a 40% taxpayer, not \u00a31,600 .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.gov.uk/tax-company-benefits/tax-on-company-cars",
+     "domain": "gov.uk",
+     "label": "HM Revenue & Customs, GOV.UK. \"Company car tax.\" https://www.gov.uk/tax-company-benefits/tax-on-company-cars. Updated 2026. Accessed 18 December 2026"
     }
    ]
   },
@@ -6965,7 +6958,7 @@
      "marker": 24,
      "href": "https://www.fleetnews.co.uk/",
      "domain": "fleetnews.co.uk",
-     "label": "Fleet News. \"Fleet and company car news.\" https://www.fleetnews.co.uk/. Accessed 18 December 2026"
+     "label": "Fleet News. \"Fleet and company car news.\" Updated 2026. https://www.fleetnews.co.uk/. Accessed 18 December 2026"
     }
    ]
   },
@@ -7065,7 +7058,7 @@
   },
   {
    "page": "/sources-and-verification/",
-   "text": "Counts differ because a \"chargepoint\", a \"device\" and a \"connector\" are not the same thing \u2014 one rapid charger with two cables can be one device and two connectors \u2014 so a headline such as \"the UK has X chargers\" is only meaningful if the definition is stated .",
+   "text": "So a headline such as \"the UK has X chargers\" is only meaningful if the definition is stated .",
    "modality": "reported_fact",
    "markers": [
     6
@@ -7081,7 +7074,7 @@
   },
   {
    "page": "/sources-and-verification/",
-   "text": "SMMT's monthly registration data covers new car sales and market share; the share of new cars that are electric is not the share of cars on the road, a distinction that also explains why the IEA's global sales figures look so different from its figures for the total vehicle fleet .",
+   "text": "The share of new cars that are electric is not the share of cars on the road, a distinction that also explains why the IEA's global sales figures look so different from its figures for the total vehicle fleet .",
    "modality": "statement",
    "markers": [
     12,
@@ -7105,7 +7098,7 @@
      "marker": 32,
      "href": "https://www.iea.org/reports/global-ev-outlook-2025",
      "domain": "iea.org",
-     "label": "International Energy Agency. \"Global EV Outlook.\" https://www.iea.org/reports/global-ev-outlook-2025. Accessed 18 December 2026"
+     "label": "International Energy Agency. \"Global EV Outlook.\" Published 2025. https://www.iea.org/reports/global-ev-outlook-2025. Accessed 18 December 2026"
     }
    ]
   },
@@ -7174,7 +7167,7 @@
      "marker": 31,
      "href": "https://www.chargeuk.org/",
      "domain": "chargeuk.org",
-     "label": "ChargeUK. \"The voice of the UK charging industry.\" https://www.chargeuk.org/. Accessed 18 December 2026"
+     "label": "ChargeUK. \"The voice of the UK charging industry.\" Updated 2026. https://www.chargeuk.org/. Accessed 18 December 2026"
     }
    ]
   },
@@ -7196,8 +7189,8 @@
   },
   {
    "page": "/sources-and-verification/",
-   "text": "The DVSA's MOT history service shows every test, the recorded mileage at each test, advisories and failures, which is how you spot a car whose mileage runs backwards, a car with repeated suspension or tyre advisories, or a used electric car with a patchy test record .",
-   "modality": "reported_fact",
+   "text": "That is how you spot a car whose mileage runs backwards, a car with repeated suspension or tyre advisories, or a used electric car with a patchy test record .",
+   "modality": "statement",
    "markers": [
     5
    ],
@@ -7228,7 +7221,7 @@
   },
   {
    "page": "/sources-and-verification/",
-   "text": "Zapmap's charging price index reports average pence per kWh by charging speed band; it is the right source for the direction and scale of public charging costs, but averages exclude membership fees, per-minute charges and idle fees, so your own cost per kWh can be higher than the headline .",
+   "text": "It is the right source for the direction and scale of public charging costs, but averages exclude membership fees, per-minute charges and idle fees, so your own cost per kWh can be higher than the headline .",
    "modality": "statement",
    "markers": [
     10
@@ -7254,7 +7247,7 @@
      "marker": 21,
      "href": "https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX",
      "domain": "which.co.uk",
-     "label": "Which?. \"Electric cars.\" https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX. Accessed 18 December 2026"
+     "label": "Which?. \"Electric cars.\" Updated 2026. https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX. Accessed 18 December 2026"
     }
    ]
   },
@@ -7270,13 +7263,13 @@
      "marker": 20,
      "href": "https://www.cap-hpi.co.uk/",
      "domain": "cap-hpi.co.uk",
-     "label": "CAP HPI. \"Used car values and valuations.\" https://www.cap-hpi.co.uk/. Accessed 18 December 2026"
+     "label": "CAP HPI. \"Used car values and valuations.\" Updated 2026. https://www.cap-hpi.co.uk/. Accessed 18 December 2026"
     }
    ]
   },
   {
    "page": "/sources-and-verification/",
-   "text": "Geotab's battery study draws on telematics data from a large fleet and reports an average annual degradation rate; it is the best-known benchmark for typical loss of capacity, but it describes a fleet average, not your car, and climate, charging habits and state of charge all move individual results .",
+   "text": "It is the best-known benchmark for typical loss of capacity, but it describes a fleet average, not your car, and climate, charging habits and state of charge all move individual results .",
    "modality": "statement",
    "markers": [
     19
@@ -7303,7 +7296,7 @@
      "marker": 22,
      "href": "https://www.theaa.com/cars/advice/going-electric/charging-ev-at-home-costs-time",
      "domain": "theaa.com",
-     "label": "The AA. \"Electric cars.\" https://www.theaa.com/cars/advice/going-electric/charging-ev-at-home-costs-time. Accessed 18 December 2026"
+     "label": "The AA. \"Electric cars.\" Updated 2026. https://www.theaa.com/cars/advice/going-electric/charging-ev-at-home-costs-time. Accessed 18 December 2026"
     },
     {
      "marker": 23,
@@ -7348,7 +7341,7 @@
      "marker": 26,
      "href": "https://www.bbc.co.uk/news/reality_check",
      "domain": "bbc.co.uk",
-     "label": "BBC News. \"BBC Reality Check.\" https://www.bbc.co.uk/news/reality_check. Accessed 18 December 2026"
+     "label": "BBC News. \"BBC Reality Check.\" Updated 2026. https://www.bbc.co.uk/news/reality_check. Accessed 18 December 2026"
     }
    ]
   },
@@ -7371,7 +7364,7 @@
      "marker": 29,
      "href": "https://commonslibrary.parliament.uk/",
      "domain": "commonslibrary.parliament.uk",
-     "label": "House of Commons Library. \"Research and briefings.\" https://commonslibrary.parliament.uk/. Accessed 18 December 2026"
+     "label": "House of Commons Library. \"Research and briefings.\" Updated 2026. https://commonslibrary.parliament.uk/. Accessed 18 December 2026"
     }
    ]
   },
@@ -7403,7 +7396,7 @@
      "marker": 30,
      "href": "https://www.kia.com/uk/",
      "domain": "kia.com",
-     "label": "Kia UK. \"Model specifications, warranty and service information.\" https://www.kia.com/uk/. Accessed 18 December 2026"
+     "label": "Kia UK. \"Model specifications, warranty and service information.\" Updated 2026. https://www.kia.com/uk/. Accessed 18 December 2026"
     }
    ]
   },
@@ -7420,13 +7413,13 @@
      "marker": 21,
      "href": "https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX",
      "domain": "which.co.uk",
-     "label": "Which?. \"Electric cars.\" https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX. Accessed 18 December 2026"
+     "label": "Which?. \"Electric cars.\" Updated 2026. https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX. Accessed 18 December 2026"
     },
     {
      "marker": 30,
      "href": "https://www.kia.com/uk/",
      "domain": "kia.com",
-     "label": "Kia UK. \"Model specifications, warranty and service information.\" https://www.kia.com/uk/. Accessed 18 December 2026"
+     "label": "Kia UK. \"Model specifications, warranty and service information.\" Updated 2026. https://www.kia.com/uk/. Accessed 18 December 2026"
     }
    ]
   },
@@ -7497,7 +7490,7 @@
      "marker": 30,
      "href": "https://www.kia.com/uk/",
      "domain": "kia.com",
-     "label": "Kia UK. \"Model specifications, warranty and service information.\" https://www.kia.com/uk/. Accessed 18 December 2026"
+     "label": "Kia UK. \"Model specifications, warranty and service information.\" Updated 2026. https://www.kia.com/uk/. Accessed 18 December 2026"
     }
    ]
   },
@@ -7628,7 +7621,7 @@
      "marker": 20,
      "href": "https://www.cap-hpi.co.uk/",
      "domain": "cap-hpi.co.uk",
-     "label": "CAP HPI. \"Used car values and valuations.\" https://www.cap-hpi.co.uk/. Accessed 18 December 2026"
+     "label": "CAP HPI. \"Used car values and valuations.\" Updated 2026. https://www.cap-hpi.co.uk/. Accessed 18 December 2026"
     }
    ]
   },
@@ -7671,7 +7664,7 @@
   },
   {
    "page": "/sources-and-verification/",
-   "text": "Confirm the variant is on the approved list, confirm whether the list price used for the cap includes delivery and options, confirm the scheme applies to the order date, and confirm the dealer will apply the grant at point of sale or whether you must claim it .",
+   "text": "Also confirm whether the dealer will apply the grant at point of sale or whether you must claim it .",
    "modality": "statement",
    "markers": [
     1
@@ -7704,7 +7697,7 @@
      "marker": 21,
      "href": "https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX",
      "domain": "which.co.uk",
-     "label": "Which?. \"Electric cars.\" https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX. Accessed 18 December 2026"
+     "label": "Which?. \"Electric cars.\" Updated 2026. https://www.which.co.uk/reviews/new-and-used-cars/article/best-cars/best-electric-cars-aShcm1q3xkwX. Accessed 18 December 2026"
     }
    ]
   },
@@ -7727,7 +7720,7 @@
      "marker": 30,
      "href": "https://www.kia.com/uk/",
      "domain": "kia.com",
-     "label": "Kia UK. \"Model specifications, warranty and service information.\" https://www.kia.com/uk/. Accessed 18 December 2026"
+     "label": "Kia UK. \"Model specifications, warranty and service information.\" Updated 2026. https://www.kia.com/uk/. Accessed 18 December 2026"
     }
    ]
   },
@@ -7759,13 +7752,13 @@
      "marker": 20,
      "href": "https://www.cap-hpi.co.uk/",
      "domain": "cap-hpi.co.uk",
-     "label": "CAP HPI. \"Used car values and valuations.\" https://www.cap-hpi.co.uk/. Accessed 18 December 2026"
+     "label": "CAP HPI. \"Used car values and valuations.\" Updated 2026. https://www.cap-hpi.co.uk/. Accessed 18 December 2026"
     }
    ]
   },
   {
    "page": "/sources-and-verification/",
-   "text": "Infrastructure gaps are a genuine unknown rather than a hidden number: the National Audit Office and the House of Commons Library are the honest sources for what rollout has and has not delivered, and they are written for readers who want to know what is not yet known .",
+   "text": "The National Audit Office and the House of Commons Library are the honest sources for what rollout has and has not delivered, and they are written for readers who want to know what is not yet known .",
    "modality": "statement",
    "markers": [
     28,
@@ -7782,13 +7775,13 @@
      "marker": 29,
      "href": "https://commonslibrary.parliament.uk/",
      "domain": "commonslibrary.parliament.uk",
-     "label": "House of Commons Library. \"Research and briefings.\" https://commonslibrary.parliament.uk/. Accessed 18 December 2026"
+     "label": "House of Commons Library. \"Research and briefings.\" Updated 2026. https://commonslibrary.parliament.uk/. Accessed 18 December 2026"
     }
    ]
   },
   {
    "page": "/the-big-picture-how-uk-electric-cars/",
-   "text": "The headline is that a used or nearly new electric car charged at home on an off-peak tariff remains the lowest-cost route for many private buyers with a driveway, but the advantage narrows or reverses when rapid public charging dominates, or when company-car tax and warranty value change the arithmetic .",
+   "text": "But the advantage narrows or reverses when rapid public charging dominates, or when company-car tax and warranty value change the arithmetic .",
    "modality": "statement",
    "markers": [
     7,
@@ -7811,8 +7804,8 @@
   },
   {
    "page": "/the-big-picture-how-uk-electric-cars/",
-   "text": "The decisive variable is not \u201cnew or used?\u201d but \u201cwhere will the electricity come from?\u201d The AA\u2019s EV Readiness Index reported that home charging was 65% cheaper per mile than petrol, equivalent to around \u00a31,200 saved over 10,000 miles against an equivalent petrol model .",
-   "modality": "reported_fact",
+   "text": "That is equivalent to around \u00a31,200 saved over 10,000 miles against an equivalent petrol model .",
+   "modality": "statement",
    "markers": [
     7
    ],
@@ -7827,7 +7820,7 @@
   },
   {
    "page": "/the-big-picture-how-uk-electric-cars/",
-   "text": "One UK ownership guide updated in December 2026 modelled 10,000 miles and put home charging at about \u00a3934 a year against about \u00a31,698 for petrol, rising to about \u00a32,371 on rapid-only charging; it estimated that the electric car becomes more expensive than that petrol comparison once roughly 53% of charging is at rapid chargers .",
+   "text": "It estimated that the electric car becomes more expensive than that petrol comparison once roughly 53% of charging is at rapid chargers .",
    "modality": "inference",
    "markers": [
     11
@@ -7914,7 +7907,7 @@
   },
   {
    "page": "/the-big-picture-how-uk-electric-cars/",
-   "text": "At the same time, used demand has strengthened: AA Cars reported EV listing views up 54% year on year to more than 10.5 million across October and November 2026, and higher second-hand EV prices were one factor that slightly reduced the AA\u2019s overall readiness score in the final quarter .",
+   "text": "AA Cars reported EV listing views up 54% year on year to more than 10.5 million across October and November 2026, and higher second-hand EV prices were one factor that slightly reduced the AA\u2019s overall readiness score in the final quarter .",
    "modality": "reported_fact",
    "markers": [
     7
@@ -8295,7 +8288,7 @@
   },
   {
    "page": "/total-running-costs-of-an-electric-car/",
-   "text": "Using the median official consumption of 644 electric car versions on sale \u2014 27.0 kWh per 100 miles, including charging losses \u2014 evstats puts home charging on an overnight EV tariff at 1.8p a mile, on the standard price cap at 7.1p, and on public rapid chargers at 22.4p .",
+   "text": "On the standard price cap it is 7.1p, and on public rapid chargers 22.4p .",
    "modality": "statement",
    "markers": [
     6
@@ -8543,7 +8536,7 @@
   },
   {
    "page": "/total-running-costs-of-an-electric-car/",
-   "text": "From April 2026 the expensive-car supplement applies to EVs listed at over \u00a350,000, rather than \u00a340,000 for petrol and diesel; it adds \u00a3440 a year in years two to six, taking the annual bill to \u00a3640, and the EV threshold was backdated to cars registered on or after 1 April 2025 .",
+   "text": "It adds \u00a3440 a year in years two to six, taking the annual bill to \u00a3640, and the EV threshold was backdated to cars registered on or after 1 April 2025 .",
    "modality": "statement",
    "markers": [
     5
@@ -8669,7 +8662,7 @@
   },
   {
    "page": "/total-running-costs-of-an-electric-car/",
-   "text": "At 5,000 miles, the EV on an overnight tariff spends about \u00a390 a year on energy against \u00a3873 for petrol, but VED and servicing add roughly \u00a3365 to the EV and \u00a3452 to the petrol car, so the annual gap before insurance and depreciation is still around \u00a3470 in the EV's favour .",
+   "text": "But VED and servicing add roughly \u00a3365 to the EV and \u00a3452 to the petrol car, so the annual gap before insurance and depreciation is still around \u00a3470 in the EV's favour .",
    "modality": "inference",
    "markers": [
     6,
@@ -8839,7 +8832,7 @@
   },
   {
    "page": "/total-running-costs-of-an-electric-car/",
-   "text": "For a driver with a driveway, an overnight tariff and 10,000-15,000 miles a year, the electric car wins on the running-cost evidence: about 1.8p a mile for energy against 17.5p for a 40mpg petrol car, lower servicing, and a five-year energy-plus-VED-and-servicing total well below petrol .",
+   "text": "It costs about 1.8p a mile for energy against 17.5p for a 40mpg petrol car, with lower servicing and a five-year energy-plus-VED-and-servicing total well below petrol .",
    "modality": "inference",
    "markers": [
     6,
@@ -8957,7 +8950,7 @@
      "marker": 3,
      "href": "https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026",
      "domain": "isitagoodcar.com",
-     "label": "isitagoodcar.com"
+     "label": "isitagoodcar.com. Published 2026"
     }
    ]
   },
@@ -9034,7 +9027,7 @@
   },
   {
    "page": "/used-ev-prices-and-battery-health/",
-   "text": "AutoTrader recorded 981.9 million visits over 2025 and saw demand for used EVs on its platform rise 28% compared with 2024; used electric cars accounted for more than one in seven enquiries for used cars under five years old, and sold faster than any other fuel type .",
+   "text": "Used electric cars accounted for more than one in seven enquiries for used cars under five years old, and sold faster than any other fuel type .",
    "modality": "reported_fact",
    "markers": [
     4
@@ -9163,7 +9156,7 @@
      "marker": 8,
      "href": "https://www.carsa.co.uk/blog/used-ev-battery-degradation-health-check-uk-2026",
      "domain": "carsa.co.uk",
-     "label": "Carsa"
+     "label": "Carsa. Published 2026"
     }
    ]
   },
@@ -9179,7 +9172,7 @@
      "marker": 3,
      "href": "https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026",
      "domain": "isitagoodcar.com",
-     "label": "isitagoodcar.com"
+     "label": "isitagoodcar.com. Published 2026"
     }
    ]
   },
@@ -9195,7 +9188,7 @@
      "marker": 3,
      "href": "https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026",
      "domain": "isitagoodcar.com",
-     "label": "isitagoodcar.com"
+     "label": "isitagoodcar.com. Published 2026"
     }
    ]
   },
@@ -9211,7 +9204,7 @@
      "marker": 3,
      "href": "https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026",
      "domain": "isitagoodcar.com",
-     "label": "isitagoodcar.com"
+     "label": "isitagoodcar.com. Published 2026"
     }
    ]
   },
@@ -9227,7 +9220,7 @@
      "marker": 3,
      "href": "https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026",
      "domain": "isitagoodcar.com",
-     "label": "isitagoodcar.com"
+     "label": "isitagoodcar.com. Published 2026"
     }
    ]
   },
@@ -9293,7 +9286,7 @@
      "marker": 3,
      "href": "https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026",
      "domain": "isitagoodcar.com",
-     "label": "isitagoodcar.com"
+     "label": "isitagoodcar.com. Published 2026"
     },
     {
      "marker": 5,
@@ -9343,8 +9336,8 @@
   },
   {
    "page": "/used-ev-prices-and-battery-health/",
-   "text": "The House of Commons Transport Committee's report, Supercharging the EV transition, published on 10 December 2026 and chaired by Ruth Cadbury MP, took evidence from 112 written submissions and three oral sessions, and recommended that the government consider extending the Electric Car Grant to used vehicles and introducing standardised battery health certification at dealerships .",
-   "modality": "reported_fact",
+   "text": "It recommended that the government consider extending the Electric Car Grant to used vehicles and introducing standardised battery health certification at dealerships .",
+   "modality": "statement",
    "markers": [
     10
    ],
@@ -9485,7 +9478,7 @@
   },
   {
    "page": "/which-driver-are-you/",
-   "text": "Which? makes the same point: home charging is usually much cheaper and more convenient than public charging, but ideally needs off-road parking, and it warns against simply running a cable across the street because cable covers may still create a trip hazard and some councils may object .",
+   "text": "It warns against simply running a cable across the street because cable covers may still create a trip hazard and some councils may object .",
    "modality": "statement",
    "markers": [
     1

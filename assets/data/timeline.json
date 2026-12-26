@@ -103,7 +103,7 @@
  {
   "year": 2023,
   "date": "2023",
-  "text": "Consumer protection also improved: the Public Charge Point Regulations 2023, in force since 24 November 2023, require contactless payment on new public charge points of 8 kW and above and on all existing 50 kW and above chargers, a 99% reliability average across each operator's rapid network, and a free 24/7 helpline advertised at every charge point .",
+  "text": "The Public Charge Point Regulations 2023, in force since 24 November 2023, require contactless payment on new public charge points of 8 kW and above and on all existing 50 kW and above chargers, a 99% reliability average across each operator's rapid network, and a free 24/7 helpline advertised at every charge point .",
   "markers": [
    10,
    11
@@ -120,6 +120,16 @@
   ],
   "page": "/used-ev-prices-and-battery-health/",
   "page_title": "Used electric car prices, battery health and how to buy safely in 2026"
+ },
+ {
+  "year": 2024,
+  "date": "2024",
+  "text": "That is only 10% growth, well below the rates above 40% seen in 2024 and short of the pace needed for the government\u2019s 300,000-charger target by 2030 .",
+  "markers": [
+   8
+  ],
+  "page": "/public-charging-costs-on-the-road/",
+  "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
  },
  {
   "year": 2025,
@@ -270,10 +280,18 @@
  {
   "year": 2025,
   "date": "2025",
-  "text": "AutoTrader recorded 981.9 million visits over 2025 and saw demand for used EVs on its platform rise 28% compared with 2024; used electric cars accounted for more than one in seven enquiries for used cars under five years old, and sold faster than any other fuel type .",
+  "text": "It adds \u00a3440 a year in years two to six, taking the annual bill to \u00a3640, and the EV threshold was backdated to cars registered on or after 1 April 2025 .",
   "markers": [
-   4
+   5
   ],
+  "page": "/total-running-costs-of-an-electric-car/",
+  "page_title": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol"
+ },
+ {
+  "year": 2025,
+  "date": "2025",
+  "text": "AutoTrader recorded 981.9 million visits over 2025 and saw demand for used EVs on its platform rise 28% compared with 2024.",
+  "markers": [],
   "page": "/used-ev-prices-and-battery-health/",
   "page_title": "Used electric car prices, battery health and how to buy safely in 2026"
  },
@@ -742,7 +760,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Treat the 4% figure and the 2026/27 schedule as the working numbers, but confirm the rate for the actual tax year of your contract with your employer or scheme provider before you sign anything longer than one year, because a 4%-to-10% climb changes the calculation on a four-year lease.",
+  "text": "Treat the 4% figure and the 2026/27 schedule as the working numbers.",
   "markers": [],
   "page": "/grants-tax-and-salary-sacrifice-savings/",
   "page_title": "Grants, tax and salary sacrifice savings for electric cars in the UK in 2026"
@@ -1173,10 +1191,8 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Zapmap\u2019s November 2026 price index put the weighted average pay-as-you-go price at 83p/kWh on rapid and ultra-rapid chargers and 54p/kWh on slower standard and standard-plus chargers, based on usage data covering around 75% of UK public chargers and about three million sessions a month .",
-  "markers": [
-   1
-  ],
+  "text": "Zapmap\u2019s November 2026 price index put the weighted average pay-as-you-go price at 83p/kWh on rapid and ultra-rapid chargers and 54p/kWh on slower standard and standard-plus chargers.",
+  "markers": [],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
  },
@@ -1213,10 +1229,8 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Zapmap\u2019s Price Index, based on usage data covering around 75% of UK public chargers and about three million charging sessions a month, put the weighted average pay-as-you-go price at 83p/kWh for rapid and ultra-rapid chargers in November 2026 \u2014 which it equates to about 25p a mile for an average-efficiency EV, against 16p a mile on slower standard chargers .",
-  "markers": [
-   1
-  ],
+  "text": "Zapmap\u2019s Price Index, based on usage data covering around 75% of UK public chargers and about three million charging sessions a month, put the weighted average pay-as-you-go price at 83p/kWh for rapid and ultra-rapid chargers in November 2026.",
+  "markers": [],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
  },
@@ -1241,20 +1255,16 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "The AA\u2019s EV Recharge report, published in January 2026, found that off-peak ultra-rapid charging fell 10% (5p/kWh) to an average 45p/kWh, putting it on par with or cheaper than all other charging speeds at off-peak times; peak ultra-rapid fell 1p/kWh, while off-peak rapid rose 3p/kWh to 58p/kWh .",
-  "markers": [
-   6
-  ],
+  "text": "The AA\u2019s EV Recharge report, published in January 2026, found that off-peak ultra-rapid charging fell 10% (5p/kWh) to an average 45p/kWh, putting it on par with or cheaper than all other charging speeds at off-peak times.",
+  "markers": [],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
  },
  {
   "year": 2026,
   "date": "2026",
-  "text": "The government published its review into public charging costs alongside the Autumn Budget 2026, proposing \u201cporting\u201d where drivers could charge local public infrastructure to their home tariff, and targeted financial support for operators, with the potential to cut local public charging costs by up to 20p/kWh \u2014 or about \u00a312 for a full charge of a typical EV .",
-  "markers": [
-   7
-  ],
+  "text": "The government published its review into public charging costs alongside the Autumn Budget 2026.",
+  "markers": [],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
  },
@@ -1289,10 +1299,8 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "However, The Guardian reported that charger companies installed 5,100 public charge points in the first half of 2026, pushing the total to 121,171 \u2014 only 10% growth, well below the rates above 40% seen in 2024 and short of the pace needed for the government\u2019s 300,000-charger target by 2030 .",
-  "markers": [
-   8
-  ],
+  "text": "However, The Guardian reported that charger companies installed 5,100 public charge points in the first half of 2026, pushing the total to 121,171.",
+  "markers": [],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
  },
@@ -1392,10 +1400,8 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "One UK ownership guide updated in December 2026 modelled 10,000 miles and put home charging at about \u00a3934 a year against about \u00a31,698 for petrol, rising to about \u00a32,371 on rapid-only charging; it estimated that the electric car becomes more expensive than that petrol comparison once roughly 53% of charging is at rapid chargers .",
-  "markers": [
-   11
-  ],
+  "text": "One UK ownership guide updated in December 2026 modelled 10,000 miles and put home charging at about \u00a3934 a year against about \u00a31,698 for petrol, rising to about \u00a32,371 on rapid-only charging.",
+  "markers": [],
   "page": "/the-big-picture-how-uk-electric-cars/",
   "page_title": "The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together"
  },
@@ -1413,7 +1419,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "At the same time, used demand has strengthened: AA Cars reported EV listing views up 54% year on year to more than 10.5 million across October and November 2026, and higher second-hand EV prices were one factor that slightly reduced the AA\u2019s overall readiness score in the final quarter .",
+  "text": "AA Cars reported EV listing views up 54% year on year to more than 10.5 million across October and November 2026, and higher second-hand EV prices were one factor that slightly reduced the AA\u2019s overall readiness score in the final quarter .",
   "markers": [
    7
   ],
@@ -1567,10 +1573,8 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "From April 2026 the expensive-car supplement applies to EVs listed at over \u00a350,000, rather than \u00a340,000 for petrol and diesel; it adds \u00a3440 a year in years two to six, taking the annual bill to \u00a3640, and the EV threshold was backdated to cars registered on or after 1 April 2025 .",
-  "markers": [
-   5
-  ],
+  "text": "From April 2026 the expensive-car supplement applies to EVs listed at over \u00a350,000, rather than \u00a340,000 for petrol and diesel.",
+  "markers": [],
   "page": "/total-running-costs-of-an-electric-car/",
   "page_title": "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol"
  },
@@ -1760,10 +1764,8 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "The House of Commons Transport Committee's report, Supercharging the EV transition, published on 10 December 2026 and chaired by Ruth Cadbury MP, took evidence from 112 written submissions and three oral sessions, and recommended that the government consider extending the Electric Car Grant to used vehicles and introducing standardised battery health certification at dealerships .",
-  "markers": [
-   10
-  ],
+  "text": "The House of Commons Transport Committee's report, Supercharging the EV transition, published on 10 December 2026 and chaired by Ruth Cadbury MP, took evidence from 112 written submissions and three oral sessions.",
+  "markers": [],
   "page": "/used-ev-prices-and-battery-health/",
   "page_title": "Used electric car prices, battery health and how to buy safely in 2026"
  },
