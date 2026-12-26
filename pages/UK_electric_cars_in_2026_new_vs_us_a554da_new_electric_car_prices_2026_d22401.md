@@ -489,9 +489,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da
-  title: 'UK Electric Cars in 2026: New vs Used, Charging...'
+  title: UK electric cars in 2026 new vs used charging at h
   permalink: /uk-electric-cars-in-2026-new-vs-used/
-  short_title: 'UK Electric Cars in 2026: New vs Used, Charging...'
+  short_title: UK electric cars in 2026 new vs used charging at h
   heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
 toc_items:
 - level: 2
@@ -539,7 +539,9 @@ image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car
 share_hook: 'The short answer: what a new electric car costs in 2026'
 social_card_layout: image
 social_image_alt: Preview card for "New electric car prices and deals in the UK in 2026", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - New electric car prices in the UK in 2026 are no longer a single premium story.
   - The average advertised price of a new battery electric car was £42,620 in April 2026, £785 below the £43,405 average for a new petrol car after discounts, according to AutoTrader data reported by the Guardian.
@@ -562,6 +564,27 @@ decision_summary:
   - 'A £60 list-price gap can matter: the Skoda Elroq SE L 85 was £37,060, just above the £37,000 ceiling, while the Kia EV4 Air was £36,995 and £33,245 after grant [3](#endnote-3).'
   - SMMT reported 99,199 EV registrations in September 2026, a 28.3% market share, and credited more choice, manufacturer discounts and the grant [4](#endnote-4).
   - 'PCP, HP and leasing cannot be compared on monthly payment alone: total amount payable, final payment, mileage cap and insurance decide the real cost.'
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: what a new electric car costs in 2026'
+    href: '#the-short-answer-what-a-new-electric-car-costs-in-2026'
+  - label: New electric car prices by segment
+    href: '#new-electric-car-prices-by-segment'
+  - label: 'Grants, VAT and discounts: where the deal is made'
+    href: '#grants-vat-and-discounts-where-the-deal-is-made'
+  - label: How PCP, hire purchase and leasing change the monthly cost
+    href: '#how-pcp-hire-purchase-and-leasing-change-the-monthly-cost'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -580,15 +603,15 @@ New electric car prices in the UK in 2026 are no longer a single premium story. 
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
 <li><a href="{{ '/new-vs-used-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">New vs used</span><span class="article-branch-link-heading">New vs used electric car: which is cheaper and which suits you?</span></a></li>
 <li><a href="{{ '/electric-car-glossary-key-terms-units/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Electric car glossary: key terms, units and standards</span></a></li>
+<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
 <li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>
 <li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
 </ul>
@@ -731,14 +754,14 @@ New is a weaker deal for a cash buyer stretching to a car just above the grant c
 
 ## Endnotes {#endnotes}
 
-1. <a id="endnote-1"></a> "Average new UK electric car price is now lower than petrol vehicles." The Guardian. Published 2026. [https://www.theguardian.com/environment/2026/apr/17/new-uk-electric-car-price-petrol-ev-autotrader](https://www.theguardian.com/environment/2026/apr/17/new-uk-electric-car-price-petrol-ev-autotrader). Published 2026. Accessed December 25, 2026.
-2. <a id="endnote-2"></a> "Affordable Electric Cars UK 2026: From £17,245 After Grant." EV Compared. Published 2026. [https://www.evcompared.co.uk/news/affordable-evs-under-electric-car-grant/](https://www.evcompared.co.uk/news/affordable-evs-under-electric-car-grant/). Accessed December 25, 2026.
-3. <a id="endnote-3"></a> "Best Electric Cars 2026 UK: 14 Compared From £22,995." EV Compared. Published 2026. [https://www.evcompared.co.uk/news/electric-cars-to-buy/](https://www.evcompared.co.uk/news/electric-cars-to-buy/). Published 2026. Accessed December 25, 2026.
-4. <a id="endnote-4"></a> "UK's best-selling new electric car named as EV sales hit record high." Yahoo News UK. Published 2026. [https://uk.news.yahoo.com/ev-sales-hit-record-high-114057654.html](https://uk.news.yahoo.com/ev-sales-hit-record-high-114057654.html). Published 2026. Accessed December 25, 2026.
-5. <a id="endnote-5"></a> "All Electric Cars UK 2026: Every Model by Body Type, Price and Range." BestChargers. Updated 2026. [https://www.bestchargers.co.uk/electric-cars/all-electric-cars-uk/](https://www.bestchargers.co.uk/electric-cars/all-electric-cars-uk/). Accessed December 25, 2026.
-6. <a id="endnote-6"></a> "Cheapest Electric Cars 2026 \| Best EV Car Deals." Carwow. [https://www.carwow.co.uk/electric-cars/cheap](https://www.carwow.co.uk/electric-cars/cheap). Published 2023. Accessed December 25, 2026.
-7. <a id="endnote-7"></a> "Best Value Electric Cars UK 2026: 15 Picks by Monthly Cost." The Electric Car Scheme. Updated 2026. [https://www.electriccarscheme.com/blog/best-value-electric-cars](https://www.electriccarscheme.com/blog/best-value-electric-cars). Published 2025. Accessed December 25, 2026.
-8. <a id="endnote-8"></a> "The Best New Electric Cars Coming to the UK in 2026." DriveElectric. Published 2026. [https://www.drive-electric.co.uk/news/the-best-new-electric-cars-coming-to-the-uk-in-2026/](https://www.drive-electric.co.uk/news/the-best-new-electric-cars-coming-to-the-uk-in-2026/). Published 2026. Accessed December 25, 2026.
+1. <a id="endnote-1"></a> "Average new UK electric car price is now lower than petrol vehicles." The Guardian. Published 2026. [https://www.theguardian.com/environment/2026/apr/17/new-uk-electric-car-price-petrol-ev-autotrader](https://www.theguardian.com/environment/2026/apr/17/new-uk-electric-car-price-petrol-ev-autotrader). Published 2026. Accessed December 26, 2026.
+2. <a id="endnote-2"></a> "Affordable Electric Cars UK 2026: From £17,245 After Grant." EV Compared. Published 2026. [https://www.evcompared.co.uk/news/affordable-evs-under-electric-car-grant/](https://www.evcompared.co.uk/news/affordable-evs-under-electric-car-grant/). Accessed December 26, 2026.
+3. <a id="endnote-3"></a> "Best Electric Cars 2026 UK: 14 Compared From £22,995." EV Compared. Published 2026. [https://www.evcompared.co.uk/news/electric-cars-to-buy/](https://www.evcompared.co.uk/news/electric-cars-to-buy/). Published 2026. Accessed December 26, 2026.
+4. <a id="endnote-4"></a> "UK's best-selling new electric car named as EV sales hit record high." Yahoo News UK. Published 2026. [https://uk.news.yahoo.com/ev-sales-hit-record-high-114057654.html](https://uk.news.yahoo.com/ev-sales-hit-record-high-114057654.html). Published 2026. Accessed December 26, 2026.
+5. <a id="endnote-5"></a> "All Electric Cars UK 2026: Every Model by Body Type, Price and Range." BestChargers. Updated 2026. [https://www.bestchargers.co.uk/electric-cars/all-electric-cars-uk/](https://www.bestchargers.co.uk/electric-cars/all-electric-cars-uk/). Accessed December 26, 2026.
+6. <a id="endnote-6"></a> "Cheapest Electric Cars 2026 \| Best EV Car Deals." Carwow. [https://www.carwow.co.uk/electric-cars/cheap](https://www.carwow.co.uk/electric-cars/cheap). Published 2023. Accessed December 26, 2026.
+7. <a id="endnote-7"></a> "Best Value Electric Cars UK 2026: 15 Picks by Monthly Cost." The Electric Car Scheme. Updated 2026. [https://www.electriccarscheme.com/blog/best-value-electric-cars](https://www.electriccarscheme.com/blog/best-value-electric-cars). Published 2025. Accessed December 26, 2026.
+8. <a id="endnote-8"></a> "The Best New Electric Cars Coming to the UK in 2026." DriveElectric. Published 2026. [https://www.drive-electric.co.uk/news/the-best-new-electric-cars-coming-to-the-uk-in-2026/](https://www.drive-electric.co.uk/news/the-best-new-electric-cars-coming-to-the-uk-in-2026/). Published 2026. Accessed December 26, 2026.
 9. <a id="endnote-9"></a> Zero emission vehicles eligible for a grant. GOV.UK. Published 2012. [https://www.gov.uk/plug-in-car-van-grants](https://www.gov.uk/plug-in-car-van-grants). Accessed 25 December 2026.
 10. <a id="endnote-10"></a> Electric Vehicle (EV) Data. Society of Motor Manufacturers and Traders. Published 2024. [https://www.smmt.co.uk/vehicle-data/evs-and-afvs-registrations/](https://www.smmt.co.uk/vehicle-data/evs-and-afvs-registrations/). Accessed 25 December 2026.
 11. <a id="endnote-11"></a> Discover MG4 EV. MG Motor United Kingdom. [https://www.mg.co.uk/new-cars/mg4-ev](https://www.mg.co.uk/new-cars/mg4-ev). Accessed 25 December 2026.

@@ -3,7 +3,7 @@ layout: default
 title: "About UK Electric Cars Guide 2026"
 permalink: /about/
 description: "What UK Electric Cars Guide 2026 covers and how its content is produced."
-last_modified_at: "2026-12-25 22:57:41"
+last_modified_at: "2026-12-26 00:18:55"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -32,7 +32,7 @@ overview_data:
   intro: "Published by UK Electric Cars Guide 2026. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site."
   summary: "Published by UK Electric Cars Guide 2026. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site."
   key_facts:
-    - "2026-12-25: Site generated and published. See the project repository for the source history."
+    - "2026-12-26: Site generated and published. See the project repository for the source history."
     - "Published by UK Electric Cars Guide 2026."
     - "Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication."
     - "No individual byline is used; the publisher named here is accountable for the site."
@@ -64,7 +64,7 @@ If you find an error, report it via [the public issue tracker](https://github.co
 
 ## Updates {#updates}
 
-- 2026-12-25: Site generated and published. See the [project repository](https://github.com/branchoria-sites/website-20261225_163035-electric-cars-uk-2) for the source history.
+- 2026-12-26: Site generated and published. See the [project repository](https://github.com/branchoria-sites/website-20261225_163035-electric-cars-uk-2) for the source history.
 
 Pages are reviewed and revised as the site is updated over time; the version published here is the current one. See also the [Privacy Policy](../privacy-policy/) and [Terms](../terms/).
 

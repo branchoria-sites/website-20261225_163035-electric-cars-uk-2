@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 231,
+  "links_scanned": 227,
   "unreadable_destination_total": 76,
   "links": [
     {
@@ -397,22 +397,8 @@
     },
     {
       "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
-      "anchor": "https://energybilltoolkit.co.uk/guides/electric-vehicle-charger-costs-home-vs-garage-vs-driveway/",
-      "target": "https://energybilltoolkit.co.uk/guides/electric-vehicle-charger-costs-home-vs-garage-vs-driveway/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
-      "anchor": "https://evcablehub.co.uk/blogs/journal/ev-tariff-index",
-      "target": "https://evcablehub.co.uk/blogs/journal/ev-tariff-index",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
-      "anchor": "https://evtariff.co.uk/blog/best-ev-tariffs-uk-2026/",
-      "target": "https://evtariff.co.uk/blog/best-ev-tariffs-uk-2026/",
+      "anchor": "https://energysavingtrust.org.uk/advice/smart-charging-electric-vehicles/",
+      "target": "https://energysavingtrust.org.uk/advice/smart-charging-electric-vehicles/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -420,13 +406,6 @@
       "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
       "anchor": "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
       "target": "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
-      "anchor": "https://www.loveelectric.cars/blog/best-ev-tariff-uk",
-      "target": "https://www.loveelectric.cars/blog/best-ev-tariff-uk",
       "generic": false,
       "probable_mismatch": false
     },
@@ -455,20 +434,6 @@
       "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
       "anchor": "https://www.mdpi.com/1996-1073/12/3/499",
       "target": "https://www.mdpi.com/1996-1073/12/3/499",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
-      "anchor": "https://www.ukhomeenergy.co.uk/guides/best-ev-tariff-uk/",
-      "target": "https://www.ukhomeenergy.co.uk/guides/best-ev-tariff-uk/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
-      "anchor": "https://www.ofgem.gov.uk/energy-price-cap",
-      "target": "https://www.ofgem.gov.uk/energy-price-cap",
       "generic": false,
       "probable_mismatch": false
     },
@@ -518,6 +483,20 @@
       "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
       "anchor": "https://www.edfenergy.com/electric-cars/tariffs",
       "target": "https://www.edfenergy.com/electric-cars/tariffs",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
+      "anchor": "https://www.zapmap.com/ev-stats/charging-price-index",
+      "target": "https://www.zapmap.com/ev-stats/charging-price-index",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276.md",
+      "anchor": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
       "generic": false,
       "probable_mismatch": false
     },
@@ -840,13 +819,6 @@
       "page": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948.md",
       "anchor": "https://www.fleetnews.co.uk/news/average-home-and-public-fleet-ev-charging-costs-decline",
       "target": "https://www.fleetnews.co.uk/news/average-home-and-public-fleet-ev-charging-costs-decline",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948.md",
-      "anchor": "https://evcablehub.co.uk/blogs/journal/ev-charging-cost-comparison",
-      "target": "https://evcablehub.co.uk/blogs/journal/ev-charging-cost-comparison",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1251,8 +1223,8 @@
     },
     {
       "page": "UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be.md",
-      "anchor": "https://evcablehub.co.uk/blogs/journal/uk-ev-market-statistics",
-      "target": "https://evcablehub.co.uk/blogs/journal/uk-ev-market-statistics",
+      "anchor": "https://www.gov.uk/government/statistics/vehicle-licensing-statistics-april-to-june-2026/vehicle-licensing-statistics-april-to-june-2026",
+      "target": "https://www.gov.uk/government/statistics/vehicle-licensing-statistics-april-to-june-2026/vehicle-licensing-statistics-april-to-june-2026",
       "generic": false,
       "probable_mismatch": false
     },

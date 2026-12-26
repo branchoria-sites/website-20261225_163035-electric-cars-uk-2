@@ -539,7 +539,9 @@ image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0-overv
 share_hook: Battery life and reliability
 social_card_layout: image
 social_image_alt: 'Preview card for "Electric cars in the UK in 2026: common questions and myths", with the selected article image beside the title.'
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - Most of the electric-car myths still circulating in the UK in 2026 are out of date rather than invented.
   - 'Batteries do not usually die within a few years: a Geotab study of more than 22,700 EVs found average degradation of 2.3% a year, leaving roughly 82% of capacity after eight years, and most makers guarantee 70% for eight years or 100,000 miles.'
@@ -562,6 +564,23 @@ decision_summary:
   - The UK had 124,738 public chargers on 1 October 2026, including 29,772 rapid or faster units [5].
   - EVs are far less likely to catch fire than petrol or diesel cars, though a battery fire can be harder to extinguish [8].
   - 'Public rapid charging remains expensive: about 17.1p a mile in a Renault 5 against about 1.3p at home on a 6.5p/kWh tariff [5].'
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: which EV myths still survive scrutiny'
+    href: '#the-short-answer-which-ev-myths-still-survive-scrutiny'
+  - label: Costs and buying
+    href: '#costs-and-buying'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -579,11 +598,11 @@ Most of the electric-car myths still circulating in the UK in 2026 are out of da
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
 <li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>
@@ -715,14 +734,14 @@ The wider point is that myths persist because they contain a grain of truth from
 
 ## Endnotes {#endnotes}
 
-1. <a id="endnote-1"></a> "Electric Car Myths: 9 Things UK Drivers Get Wrong (2026)." Chorley Group. Published 2026. [https://www.chorleygroup.co.uk/news/electric-cars-9-myths-north-west-drivers-still-believe-in-2026](https://www.chorleygroup.co.uk/news/electric-cars-9-myths-north-west-drivers-still-believe-in-2026). Accessed December 25, 2026.
-2. <a id="endnote-2"></a> "Electric car myths and misinformation continue to slow the EV transition." Auto Express. Published 2026. [https://www.autoexpress.co.uk/news/369137/electric-car-myths-and-misinformation-continue-slow-ev-transition](https://www.autoexpress.co.uk/news/369137/electric-car-myths-and-misinformation-continue-slow-ev-transition). Published 2026. Accessed December 25, 2026.
-3. <a id="endnote-3"></a> "Electric Car Myths Debunked: 10 Claims vs the UK Evidence." EV Compared. Published 2026. [https://www.evcompared.co.uk/news/biggest-myths-about-switching-to-ev/](https://www.evcompared.co.uk/news/biggest-myths-about-switching-to-ev/). Accessed December 25, 2026.
-4. <a id="endnote-4"></a> "Electric car 'myths' are putting drivers off from making the switch – survey." Echo News. Published 2025. [https://www.echo-news.co.uk/news/national/25501038.electric-car-myths-putting-drivers-off-making-switch---survey/](https://www.echo-news.co.uk/news/national/25501038.electric-car-myths-putting-drivers-off-making-switch---survey/). Published 2025. Accessed December 25, 2026.
-5. <a id="endnote-5"></a> "Electric car statistics and data 2026: UK insights and global trends." RAC. Updated 2026. [https://www.rac.co.uk/drive/electric-cars/choosing/electric-car-statistics-and-data/](https://www.rac.co.uk/drive/electric-cars/choosing/electric-car-statistics-and-data/). Accessed December 25, 2026.
-6. <a id="endnote-6"></a> "Electric Car Myths Busted (UK, 2026)." The EV Pros. Published 2026. [https://theevpros.com/guides/electric-car-myths-busted-uk](https://theevpros.com/guides/electric-car-myths-busted-uk). Accessed December 25, 2026.
-7. <a id="endnote-7"></a> "EV myths: 11 that are no longer true in 2026." Octopus EV. Published 2026. [https://octopusev.com/ev-hub/ev-myths](https://octopusev.com/ev-hub/ev-myths). Accessed December 25, 2026.
-8. <a id="endnote-8"></a> "2026 UK EV adoption and perceptions report." Cox Automotive Europe. Published 2026. [https://www.coxautoinc.eu/ev-hub/industry-ev-hub/resources/2026-uk-ev-adoption-and-perceptions-report/](https://www.coxautoinc.eu/ev-hub/industry-ev-hub/resources/2026-uk-ev-adoption-and-perceptions-report/). Accessed December 25, 2026.
+1. <a id="endnote-1"></a> "Electric Car Myths: 9 Things UK Drivers Get Wrong (2026)." Chorley Group. Published 2026. [https://www.chorleygroup.co.uk/news/electric-cars-9-myths-north-west-drivers-still-believe-in-2026](https://www.chorleygroup.co.uk/news/electric-cars-9-myths-north-west-drivers-still-believe-in-2026). Accessed December 26, 2026.
+2. <a id="endnote-2"></a> "Electric car myths and misinformation continue to slow the EV transition." Auto Express. Published 2026. [https://www.autoexpress.co.uk/news/369137/electric-car-myths-and-misinformation-continue-slow-ev-transition](https://www.autoexpress.co.uk/news/369137/electric-car-myths-and-misinformation-continue-slow-ev-transition). Published 2026. Accessed December 26, 2026.
+3. <a id="endnote-3"></a> "Electric Car Myths Debunked: 10 Claims vs the UK Evidence." EV Compared. Published 2026. [https://www.evcompared.co.uk/news/biggest-myths-about-switching-to-ev/](https://www.evcompared.co.uk/news/biggest-myths-about-switching-to-ev/). Accessed December 26, 2026.
+4. <a id="endnote-4"></a> "Electric car 'myths' are putting drivers off from making the switch – survey." Echo News. Published 2025. [https://www.echo-news.co.uk/news/national/25501038.electric-car-myths-putting-drivers-off-making-switch---survey/](https://www.echo-news.co.uk/news/national/25501038.electric-car-myths-putting-drivers-off-making-switch---survey/). Published 2025. Accessed December 26, 2026.
+5. <a id="endnote-5"></a> "Electric car statistics and data 2026: UK insights and global trends." RAC. Updated 2026. [https://www.rac.co.uk/drive/electric-cars/choosing/electric-car-statistics-and-data/](https://www.rac.co.uk/drive/electric-cars/choosing/electric-car-statistics-and-data/). Accessed December 26, 2026.
+6. <a id="endnote-6"></a> "Electric Car Myths Busted (UK, 2026)." The EV Pros. Published 2026. [https://theevpros.com/guides/electric-car-myths-busted-uk](https://theevpros.com/guides/electric-car-myths-busted-uk). Accessed December 26, 2026.
+7. <a id="endnote-7"></a> "EV myths: 11 that are no longer true in 2026." Octopus EV. Published 2026. [https://octopusev.com/ev-hub/ev-myths](https://octopusev.com/ev-hub/ev-myths). Accessed December 26, 2026.
+8. <a id="endnote-8"></a> "2026 UK EV adoption and perceptions report." Cox Automotive Europe. Published 2026. [https://www.coxautoinc.eu/ev-hub/industry-ev-hub/resources/2026-uk-ev-adoption-and-perceptions-report/](https://www.coxautoinc.eu/ev-hub/industry-ev-hub/resources/2026-uk-ev-adoption-and-perceptions-report/). Accessed December 26, 2026.
 9. <a id="endnote-9"></a> Electric vehicle charging infrastructure statistics: 1 October 2026. GOV.UK. Published 2026. [https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026](https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026). Accessed 25 December 2026.
 10. <a id="endnote-10"></a> Electric Vehicle (EV) Data. Society of Motor Manufacturers and Traders. Published 2024. [https://www.smmt.co.uk/vehicle-data/evs-and-afvs-registrations/](https://www.smmt.co.uk/vehicle-data/evs-and-afvs-registrations/). Accessed 25 December 2026.
 11. <a id="endnote-11"></a> Greenhouse gas reporting: conversion factors 2026. GOV.UK. Published 2026. [https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026](https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026). Accessed 25 December 2026.

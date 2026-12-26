@@ -13,8 +13,8 @@ description: 'Guide to sub-topic pages of UK electric cars in 2026 new vs used c
   at h, covering FAQ and myths, Electric car glossary: key terms, units and standards
   and Grants, tax and salary sacrifice and more.'
 breadcrumb_title: 'UK electric cars in 2026 new vs used charging at h: All Topics'
-date: '2026-12-25 22:54:20'
-last_modified_at: '2026-12-25 22:54:20'
+date: '2026-12-26 00:17:00'
+last_modified_at: '2026-12-26 00:17:00'
 media_optional: true
 layout: default
 is_topic_index: true
@@ -27,6 +27,21 @@ parent_title: UK electric cars in 2026 new vs used charging at h
 parent_nav_short_title: UK electric cars in 2026 new vs used charging at h
 parent_permalink: /uk-electric-cars-in-2026-new-vs-used/
 seo_title: 'UK electric cars in 2026 new vs used charging at h: All'
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: ''
+  heading: Decision shortcuts
+  jumps:
+  - label: Explore Topics in UK electric cars in 2026 new vs used charging at h
+    href: '#explore-topics-in-uk-electric-cars-in-2026-new-vs-used-charging-at-h'
 header:
   og_image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da-overview-social-55e34d3a8b.jpg
 social_image_alt: 'Preview card for "UK Electric Cars in 2026: New vs Used, Charging

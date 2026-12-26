@@ -489,9 +489,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da
-  title: 'UK Electric Cars in 2026: New vs Used, Charging...'
+  title: UK electric cars in 2026 new vs used charging at h
   permalink: /uk-electric-cars-in-2026-new-vs-used/
-  short_title: 'UK Electric Cars in 2026: New vs Used, Charging...'
+  short_title: UK electric cars in 2026 new vs used charging at h
   heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
 toc_items:
 - level: 2
@@ -536,7 +536,9 @@ image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257-
 share_hook: A glossary page for UK drivers that defines the key electric car terms, units, standards and certifications in plain English.
 social_card_layout: image
 social_image_alt: 'Preview card for "Electric car glossary: key terms, units and standards", with the selected article image beside the title.'
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - Electric car terminology only looks complicated because a few precise engineering terms are mixed with marketing phrases and changing policy.
   - 'Two units do most of the work: a kilowatt-hour (kWh) measures stored energy, while a kilowatt (kW) measures the rate at which power flows.'
@@ -559,6 +561,19 @@ decision_summary:
   - The UK had 128,430 public charge points at the end of November 2026, including 30,468 rapid or ultra-rapid units [1].
   - Type 2 is the European AC standard and CCS is used for DC fast charging; CHAdeMO is mainly found on older models [8].
   - 'Cold weather cuts range: the average EV kept 78% of ideal range at 0°C and 69% at -7°C in Recurrent''s November 2026 data [1].'
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps: []
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -578,14 +593,14 @@ Electric car terminology only looks complicated because a few precise engineerin
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
 <li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
+<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
 <li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>
 <li><a href="{{ '/used-ev-prices-and-battery-health/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Used EV prices and battery health</span><span class="article-branch-link-heading">Used electric car prices, battery health and how to buy safely in 2026</span></a></li>
 <li><a href="{{ '/grants-tax-and-salary-sacrifice-savings/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants, tax and salary sacrifice</span><span class="article-branch-link-heading">Grants, tax and salary sacrifice savings for electric cars in the UK in 2026</span></a></li>
@@ -675,14 +690,14 @@ Finally, p/kWh is the price of electricity, while p/mile is what that electricit
 
 ## Endnotes {#endnotes}
 
-1. <a id="endnote-1"></a> "50 Electric Car Terms Explained: EV Jargon Buster." EV Compared. [https://www.evcompared.co.uk/news/ev-jargon-buster-50-electric-car-terms/](https://www.evcompared.co.uk/news/ev-jargon-buster-50-electric-car-terms/). Published 2026. Accessed December 25, 2026.
-2. <a id="endnote-2"></a> "Electric Vehicle Glossary: Terms & Definitions." General Motors. [https://www.gm.com/innovation/electric-vehicles/glossary](https://www.gm.com/innovation/electric-vehicles/glossary). Accessed December 25, 2026.
-3. <a id="endnote-3"></a> "EV Glossary: Electric Vehicle Terms Explained." GreenCars. [https://www.greencars.com/greencars-101/making-sense-of-electric-car-terminology](https://www.greencars.com/greencars-101/making-sense-of-electric-car-terminology). Published 2024. Accessed December 25, 2026.
-4. <a id="endnote-4"></a> "TG's big EV glossary: the A to Z of what every electric car term means." Top Gear. [https://www.topgear.com/car-news/electric/tgs-big-ev-glossary-z-what-every-electric-car-term-means](https://www.topgear.com/car-news/electric/tgs-big-ev-glossary-z-what-every-electric-car-term-means). Published 2020. Accessed December 25, 2026.
-5. <a id="endnote-5"></a> "Electric Vehicle Glossary & Jargon Buster." Alphabet UK. [https://www.alphabet.com/en-gb/small-medium-fleet/electric-advice-for-fleets/ev-jargon-buster.html](https://www.alphabet.com/en-gb/small-medium-fleet/electric-advice-for-fleets/ev-jargon-buster.html). Accessed December 25, 2026.
-6. <a id="endnote-6"></a> "EV Glossary." Electricarly. Published 2026. [https://electricarly.info/ev-glossary](https://electricarly.info/ev-glossary). Published 2026. Accessed December 25, 2026.
-7. <a id="endnote-7"></a> "Electric Car Jargon Busted: The A to Z of EV." AutoTrader. [https://www.autotrader.co.uk/content/features/electric-vehicle-terms-explained](https://www.autotrader.co.uk/content/features/electric-vehicle-terms-explained). Published 2021. Accessed December 25, 2026.
-8. <a id="endnote-8"></a> "How to Choose an EV Charger for Your Car Model." BestChargers. Published 2026. [https://www.bestchargers.co.uk/do-all-ev-chargers-work-with-all-cars/](https://www.bestchargers.co.uk/do-all-ev-chargers-work-with-all-cars/). Published 2025. Accessed December 25, 2026.
+1. <a id="endnote-1"></a> "50 Electric Car Terms Explained: EV Jargon Buster." EV Compared. [https://www.evcompared.co.uk/news/ev-jargon-buster-50-electric-car-terms/](https://www.evcompared.co.uk/news/ev-jargon-buster-50-electric-car-terms/). Published 2026. Accessed December 26, 2026.
+2. <a id="endnote-2"></a> "Electric Vehicle Glossary: Terms & Definitions." General Motors. [https://www.gm.com/innovation/electric-vehicles/glossary](https://www.gm.com/innovation/electric-vehicles/glossary). Accessed December 26, 2026.
+3. <a id="endnote-3"></a> "EV Glossary: Electric Vehicle Terms Explained." GreenCars. [https://www.greencars.com/greencars-101/making-sense-of-electric-car-terminology](https://www.greencars.com/greencars-101/making-sense-of-electric-car-terminology). Published 2024. Accessed December 26, 2026.
+4. <a id="endnote-4"></a> "TG's big EV glossary: the A to Z of what every electric car term means." Top Gear. [https://www.topgear.com/car-news/electric/tgs-big-ev-glossary-z-what-every-electric-car-term-means](https://www.topgear.com/car-news/electric/tgs-big-ev-glossary-z-what-every-electric-car-term-means). Published 2020. Accessed December 26, 2026.
+5. <a id="endnote-5"></a> "Electric Vehicle Glossary & Jargon Buster." Alphabet UK. [https://www.alphabet.com/en-gb/small-medium-fleet/electric-advice-for-fleets/ev-jargon-buster.html](https://www.alphabet.com/en-gb/small-medium-fleet/electric-advice-for-fleets/ev-jargon-buster.html). Accessed December 26, 2026.
+6. <a id="endnote-6"></a> "EV Glossary." Electricarly. Published 2026. [https://electricarly.info/ev-glossary](https://electricarly.info/ev-glossary). Published 2026. Accessed December 26, 2026.
+7. <a id="endnote-7"></a> "Electric Car Jargon Busted: The A to Z of EV." AutoTrader. [https://www.autotrader.co.uk/content/features/electric-vehicle-terms-explained](https://www.autotrader.co.uk/content/features/electric-vehicle-terms-explained). Published 2021. Accessed December 26, 2026.
+8. <a id="endnote-8"></a> "How to Choose an EV Charger for Your Car Model." BestChargers. Published 2026. [https://www.bestchargers.co.uk/do-all-ev-chargers-work-with-all-cars/](https://www.bestchargers.co.uk/do-all-ev-chargers-work-with-all-cars/). Published 2025. Accessed December 26, 2026.
 9. <a id="endnote-9"></a> Vehicle tax for electric, zero and low emission vehicles. GOV.UK. Published 2024. [https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles](https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles). Accessed 25 December 2026.
 10. <a id="endnote-10"></a> Electric vehicle charging infrastructure statistics: 1 October 2026. GOV.UK. Published 2026. [https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026](https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026). Accessed 25 December 2026.
 11. <a id="endnote-11"></a> The Public Charge Point Regulations 2023. legislation.gov.uk. Published 2023. [https://www.legislation.gov.uk/uksi/2023/1168/contents/made](https://www.legislation.gov.uk/uksi/2023/1168/contents/made). Accessed 25 December 2026.

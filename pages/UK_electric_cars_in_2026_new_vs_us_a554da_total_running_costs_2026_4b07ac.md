@@ -539,7 +539,9 @@ image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_total_running_co
 share_hook: 'The short answer: what an electric car costs to run in 2026'
 social_card_layout: image
 social_image_alt: 'Preview card for "Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol", with the selected article image beside the title.'
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - In 2026, an electric car charged at home on an overnight tariff costs about 1.8p a mile in electricity, against 7.1p on the standard price cap, 22.4p on public rapid charging and about 17.5p for a 40mpg petrol car.
   - But energy is only one line in total running costs.
@@ -562,6 +564,25 @@ decision_summary:
   - A typical EV is estimated to cost £1,300-£1,800 a year to run, roughly £700-£1,200 less than an equivalent petrol car, but public rapid charging can narrow or reverse that [8].
   - EV servicing is estimated at £165 a year against £205-£300 for petrol, while insurance is generally higher for EVs [3][4][8].
   - VED is £200 a year for most EVs, with a £440 expensive-car supplement for cars over £50,000 list price, and 3p a mile pay-per-mile tax is due from April 2028 [3][5].
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: what an electric car costs to run in 2026'
+    href: '#the-short-answer-what-an-electric-car-costs-to-run-in-2026'
+  - label: Running costs line by line
+    href: '#running-costs-line-by-line'
+  - label: Cost per mile at 5,000, 10,000 and 15,000 miles
+    href: '#cost-per-mile-at-5000-10000-and-15000-miles'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -592,11 +613,11 @@ Other 2026 estimates bracket those figures because they assume different real-wo
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/which-driver-are-you/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which driver are you?</span><span class="article-branch-link-heading">Which electric car and charging setup suits your driving? Recommendations by driver type</span></a></li>
 <li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Electric cars in the UK in 2026: common questions and myths</span></a></li>
@@ -928,15 +949,15 @@ For very low mileage, the fixed costs and depreciation dominate. At 5,000 miles 
 
 ## Endnotes {#endnotes}
 
-1. <a id="endnote-1"></a> "Electric Car Running Costs UK 2026: Charging, Tax & Servicing." Car Affordability Calculator. Updated 2026. [https://caraffordabilitycalculator.co.uk/electric-car-running-costs-uk/](https://caraffordabilitycalculator.co.uk/electric-car-running-costs-uk/). Accessed December 25, 2026.
-2. <a id="endnote-2"></a> "UK's EV Readiness Index climbs on back of cost savings and surging used demand." Fleet World. Published 2026. [https://fleetworld.co.uk/uks-ev-readiness-index-climbs-on-back-of-cost-savings-and-surging-used-demand/](https://fleetworld.co.uk/uks-ev-readiness-index-climbs-on-back-of-cost-savings-and-surging-used-demand/). Published 2026. Accessed December 25, 2026.
-3. <a id="endnote-3"></a> "Electric Car Running Costs UK (2026): The Real Numbers." Car Cost Check. Updated 2026. [https://www.carcostcheck.co.uk/blog/electric-car-running-costs-uk](https://www.carcostcheck.co.uk/blog/electric-car-running-costs-uk). Accessed December 25, 2026.
-4. <a id="endnote-4"></a> "Electric vs Petrol Running Costs UK 2026: Which Is Cheaper?" Car Cost Check. Updated 2026. [https://www.carcostcheck.co.uk/blog/electric-car-vs-petrol-running-costs](https://www.carcostcheck.co.uk/blog/electric-car-vs-petrol-running-costs). Published 2026. Accessed December 25, 2026.
-5. <a id="endnote-5"></a> "EV vs Petrol: The Complete UK Running Cost Comparison 2026." Cost Per Mile. Published 2026. [https://www.costpermile.co.uk/guides/ev-vs-petrol](https://www.costpermile.co.uk/guides/ev-vs-petrol). Accessed December 25, 2026.
-6. <a id="endnote-6"></a> "How Much Does It Cost to Run an Electric Car? (UK 2026)." evstats.org. Published 2026. [https://evstats.org/blog/electric-car-running-costs](https://evstats.org/blog/electric-car-running-costs). Accessed December 25, 2026.
-7. <a id="endnote-7"></a> "Electric vs Petrol Running Costs UK (2026) — Full Comparison." UKCalc. Updated 2026. [https://www.ukcalc.uk/guides/electric-vs-petrol-running-costs/](https://www.ukcalc.uk/guides/electric-vs-petrol-running-costs/). Accessed December 25, 2026.
-8. <a id="endnote-8"></a> "Electric Car Running Costs in the UK: The Real Numbers (2026)." Evallday. Published 2026. [https://evallday.com/ev-guides/electric-car-running-costs](https://evallday.com/ev-guides/electric-car-running-costs). Accessed December 25, 2026.
-9. <a id="endnote-9"></a> "Total Cost of Ownership for Electric Vehicles Passenger cars in India and alternatives to reduce the operating cost." IOP Conference Series: Earth and Environmental Science. Published 2022. [https://iopscience.iop.org/article/10.1088/1755-1315/1100/1/012008](https://iopscience.iop.org/article/10.1088/1755-1315/1100/1/012008). Published 2022. Accessed December 25, 2026.
+1. <a id="endnote-1"></a> "Electric Car Running Costs UK 2026: Charging, Tax & Servicing." Car Affordability Calculator. Updated 2026. [https://caraffordabilitycalculator.co.uk/electric-car-running-costs-uk/](https://caraffordabilitycalculator.co.uk/electric-car-running-costs-uk/). Accessed December 26, 2026.
+2. <a id="endnote-2"></a> "UK's EV Readiness Index climbs on back of cost savings and surging used demand." Fleet World. Published 2026. [https://fleetworld.co.uk/uks-ev-readiness-index-climbs-on-back-of-cost-savings-and-surging-used-demand/](https://fleetworld.co.uk/uks-ev-readiness-index-climbs-on-back-of-cost-savings-and-surging-used-demand/). Published 2026. Accessed December 26, 2026.
+3. <a id="endnote-3"></a> "Electric Car Running Costs UK (2026): The Real Numbers." Car Cost Check. Updated 2026. [https://www.carcostcheck.co.uk/blog/electric-car-running-costs-uk](https://www.carcostcheck.co.uk/blog/electric-car-running-costs-uk). Accessed December 26, 2026.
+4. <a id="endnote-4"></a> "Electric vs Petrol Running Costs UK 2026: Which Is Cheaper?" Car Cost Check. Updated 2026. [https://www.carcostcheck.co.uk/blog/electric-car-vs-petrol-running-costs](https://www.carcostcheck.co.uk/blog/electric-car-vs-petrol-running-costs). Published 2026. Accessed December 26, 2026.
+5. <a id="endnote-5"></a> "EV vs Petrol: The Complete UK Running Cost Comparison 2026." Cost Per Mile. Published 2026. [https://www.costpermile.co.uk/guides/ev-vs-petrol](https://www.costpermile.co.uk/guides/ev-vs-petrol). Accessed December 26, 2026.
+6. <a id="endnote-6"></a> "How Much Does It Cost to Run an Electric Car? (UK 2026)." evstats.org. Published 2026. [https://evstats.org/blog/electric-car-running-costs](https://evstats.org/blog/electric-car-running-costs). Accessed December 26, 2026.
+7. <a id="endnote-7"></a> "Electric vs Petrol Running Costs UK (2026) — Full Comparison." UKCalc. Updated 2026. [https://www.ukcalc.uk/guides/electric-vs-petrol-running-costs/](https://www.ukcalc.uk/guides/electric-vs-petrol-running-costs/). Accessed December 26, 2026.
+8. <a id="endnote-8"></a> "Electric Car Running Costs in the UK: The Real Numbers (2026)." Evallday. Published 2026. [https://evallday.com/ev-guides/electric-car-running-costs](https://evallday.com/ev-guides/electric-car-running-costs). Accessed December 26, 2026.
+9. <a id="endnote-9"></a> "Total Cost of Ownership for Electric Vehicles Passenger cars in India and alternatives to reduce the operating cost." IOP Conference Series: Earth and Environmental Science. Published 2022. [https://iopscience.iop.org/article/10.1088/1755-1315/1100/1/012008](https://iopscience.iop.org/article/10.1088/1755-1315/1100/1/012008). Published 2022. Accessed December 26, 2026.
 10. <a id="endnote-10"></a> Vehicle tax for electric, zero and low emission vehicles. GOV.UK. Published 2024. [https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles](https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles). Accessed 25 December 2026.
 11. <a id="endnote-11"></a> Energy price cap and standing charges explained. Ofgem. Published 2021. Updated 2026. [https://www.ofgem.gov.uk/energy-price-cap](https://www.ofgem.gov.uk/energy-price-cap). Accessed 25 December 2026.
 12. <a id="endnote-12"></a> Quarterly Energy Prices: December 2026. GOV.UK. Published 2026. [https://www.gov.uk/government/statistics/quarterly-energy-prices-december-2026](https://www.gov.uk/government/statistics/quarterly-energy-prices-december-2026). Accessed 25 December 2026.

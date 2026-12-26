@@ -489,9 +489,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da
-  title: 'UK Electric Cars in 2026: New vs Used, Charging...'
+  title: UK electric cars in 2026 new vs used charging at h
   permalink: /uk-electric-cars-in-2026-new-vs-used/
-  short_title: 'UK Electric Cars in 2026: New vs Used, Charging...'
+  short_title: UK electric cars in 2026 new vs used charging at h
   heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
 toc_items:
 - level: 2
@@ -548,7 +548,9 @@ image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_elec
 share_hook: The four buying routes compared
 social_card_layout: image
 social_image_alt: 'Preview card for "New vs used electric car: which is cheaper and which suits you?", with the selected article image beside the title.'
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - The new-versus-used question in 2026 is no longer simply about sticker price.
   - The average new electric car was advertised at £42,620 in April 2026 after discounts, £785 below the average new petrol car at £43,405.
@@ -571,6 +573,27 @@ decision_summary:
   - An ICCT study found an electric Golf was 5% cheaper to own than a diesel Golf in the UK over four years at 8,000 miles a year — the smallest saving of five European countries studied [5].
   - Used EV sales grew 67% in Q2 2026, and some dealers are selling used EVs in under 30 days [3][4].
   - Used leasing can be cheaper because the first depreciation has already happened, and salary sacrifice can cut the monthly cost further [6][7].
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: used usually wins on cash, new can win on package'
+    href: '#the-short-answer-used-usually-wins-on-cash-new-can-win-on-package'
+  - label: The four buying routes compared
+    href: '#the-four-buying-routes-compared'
+  - label: Purchase price, monthly cost and total cost
+    href: '#purchase-price-monthly-cost-and-total-cost'
+  - label: How to compare without being misled
+    href: '#how-to-compare-without-being-misled'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -589,14 +612,14 @@ The new-versus-used question in 2026 is no longer simply about sticker price. Th
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
 <li><a href="{{ '/electric-car-glossary-key-terms-units/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Electric car glossary: key terms, units and standards</span></a></li>
+<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
 <li><a href="{{ '/used-ev-prices-and-battery-health/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Used EV prices and battery health</span><span class="article-branch-link-heading">Used electric car prices, battery health and how to buy safely in 2026</span></a></li>
 <li><a href="{{ '/new-ev-prices-2026/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">New EV prices 2026</span><span class="article-branch-link-heading">New electric car prices and deals in the UK in 2026</span></a></li>
 <li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>
@@ -791,15 +814,15 @@ The cheapest route is not a fixed answer. It depends on how long you keep the ca
 
 ## Endnotes {#endnotes}
 
-1. <a id="endnote-1"></a> "New electric cars now ‘cheaper than petrol models’." Fleet News. Published 2026. [https://www.fleetnews.co.uk/news/new-electric-cars-now-cheaper-than-petrol-models](https://www.fleetnews.co.uk/news/new-electric-cars-now-cheaper-than-petrol-models). Published 2026. Accessed December 25, 2026.
-2. <a id="endnote-2"></a> "Electric Car Grant vs buying used: does £3,750 make new cheaper?" The EV Calculator. [https://theevcalculator.co.uk/blog/electric-car-grant-vs-used-ev/](https://theevcalculator.co.uk/blog/electric-car-grant-vs-used-ev/). Published 2026. Accessed December 25, 2026.
-3. <a id="endnote-3"></a> "Are used electric cars worth it? 2026 data." Octopus EV. Updated 2026. [https://octopusev.com/ev-hub/used-electric-cars-worth-it](https://octopusev.com/ev-hub/used-electric-cars-worth-it). Accessed December 25, 2026.
-4. <a id="endnote-4"></a> "Used electric cars are now selling twice as fast as demand surges, says new research." Express. Published 2026. [https://www.express.co.uk/life-style/cars/2251146/used-electric-cars-are-now](https://www.express.co.uk/life-style/cars/2251146/used-electric-cars-are-now). Published 2026. Accessed December 25, 2026.
-5. <a id="endnote-5"></a> "Electric cars cheaper than petrols and diesels, study finds." DrivingElectric. [https://www.drivingelectric.com/news/873/electric-cars-cheaper-petrols-and-diesels-study-finds](https://www.drivingelectric.com/news/873/electric-cars-cheaper-petrols-and-diesels-study-finds). Published 2019. Accessed December 25, 2026.
-6. <a id="endnote-6"></a> "Used vs New Electric Car Leasing in 2025: What's Better for Your Budget?" Car Leasing Made Simple. Published 2025. [https://www.carleasingmadesimple.com/blogposts/used-vs-new-electric-car-leasing-in-2025-whats-better-for-your-budget/](https://www.carleasingmadesimple.com/blogposts/used-vs-new-electric-car-leasing-in-2025-whats-better-for-your-budget/). Accessed December 25, 2026.
-7. <a id="endnote-7"></a> "Electric cars: could leasing a used EV help you afford one?" The Guardian. Published 2025. [https://www.theguardian.com/money/2025/nov/08/electric-cars-leasing-used-ev-secondhand](https://www.theguardian.com/money/2025/nov/08/electric-cars-leasing-used-ev-secondhand). Published 2025. Accessed December 25, 2026.
-8. <a id="endnote-8"></a> "Will electric cars get cheaper in 2026/2027?" EV Helper. [https://www.evhelper.co.uk/knowledge-base/will-electric-cars-get-cheaper-2026](https://www.evhelper.co.uk/knowledge-base/will-electric-cars-get-cheaper-2026). Accessed December 25, 2026.
-9. <a id="endnote-9"></a> "Future of Electric and Hydrogen Cars and Trucks: An Overview." Energies (MDPI). Published 2023. [https://www.mdpi.com/1996-1073/16/7/3230](https://www.mdpi.com/1996-1073/16/7/3230). Accessed December 25, 2026.
+1. <a id="endnote-1"></a> "New electric cars now ‘cheaper than petrol models’." Fleet News. Published 2026. [https://www.fleetnews.co.uk/news/new-electric-cars-now-cheaper-than-petrol-models](https://www.fleetnews.co.uk/news/new-electric-cars-now-cheaper-than-petrol-models). Published 2026. Accessed December 26, 2026.
+2. <a id="endnote-2"></a> "Electric Car Grant vs buying used: does £3,750 make new cheaper?" The EV Calculator. [https://theevcalculator.co.uk/blog/electric-car-grant-vs-used-ev/](https://theevcalculator.co.uk/blog/electric-car-grant-vs-used-ev/). Published 2026. Accessed December 26, 2026.
+3. <a id="endnote-3"></a> "Are used electric cars worth it? 2026 data." Octopus EV. Updated 2026. [https://octopusev.com/ev-hub/used-electric-cars-worth-it](https://octopusev.com/ev-hub/used-electric-cars-worth-it). Accessed December 26, 2026.
+4. <a id="endnote-4"></a> "Used electric cars are now selling twice as fast as demand surges, says new research." Express. Published 2026. [https://www.express.co.uk/life-style/cars/2251146/used-electric-cars-are-now](https://www.express.co.uk/life-style/cars/2251146/used-electric-cars-are-now). Published 2026. Accessed December 26, 2026.
+5. <a id="endnote-5"></a> "Electric cars cheaper than petrols and diesels, study finds." DrivingElectric. [https://www.drivingelectric.com/news/873/electric-cars-cheaper-petrols-and-diesels-study-finds](https://www.drivingelectric.com/news/873/electric-cars-cheaper-petrols-and-diesels-study-finds). Published 2019. Accessed December 26, 2026.
+6. <a id="endnote-6"></a> "Used vs New Electric Car Leasing in 2025: What's Better for Your Budget?" Car Leasing Made Simple. Published 2025. [https://www.carleasingmadesimple.com/blogposts/used-vs-new-electric-car-leasing-in-2025-whats-better-for-your-budget/](https://www.carleasingmadesimple.com/blogposts/used-vs-new-electric-car-leasing-in-2025-whats-better-for-your-budget/). Accessed December 26, 2026.
+7. <a id="endnote-7"></a> "Electric cars: could leasing a used EV help you afford one?" The Guardian. Published 2025. [https://www.theguardian.com/money/2025/nov/08/electric-cars-leasing-used-ev-secondhand](https://www.theguardian.com/money/2025/nov/08/electric-cars-leasing-used-ev-secondhand). Published 2025. Accessed December 26, 2026.
+8. <a id="endnote-8"></a> "Will electric cars get cheaper in 2026/2027?" EV Helper. [https://www.evhelper.co.uk/knowledge-base/will-electric-cars-get-cheaper-2026](https://www.evhelper.co.uk/knowledge-base/will-electric-cars-get-cheaper-2026). Accessed December 26, 2026.
+9. <a id="endnote-9"></a> "Future of Electric and Hydrogen Cars and Trucks: An Overview." Energies (MDPI). Published 2023. [https://www.mdpi.com/1996-1073/16/7/3230](https://www.mdpi.com/1996-1073/16/7/3230). Accessed December 26, 2026.
 10. <a id="endnote-10"></a> Zero emission vehicles eligible for a grant. GOV.UK. Published 2012. [https://www.gov.uk/plug-in-car-van-grants](https://www.gov.uk/plug-in-car-van-grants). Accessed 25 December 2026.
 11. <a id="endnote-11"></a> Vehicle licensing statistics: 2025. GOV.UK. Published 2026. [https://www.gov.uk/government/statistics/vehicle-licensing-statistics-2025](https://www.gov.uk/government/statistics/vehicle-licensing-statistics-2025). Accessed 25 December 2026.
 12. <a id="endnote-12"></a> Vehicle tax for electric, zero and low emission vehicles. GOV.UK. Published 2024. [https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles](https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles). Accessed 25 December 2026.

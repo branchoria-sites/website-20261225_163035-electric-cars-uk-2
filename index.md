@@ -5,7 +5,7 @@ page_heading_title: "UK Electric Cars in 2026: New vs Used, Charging and Total R
 heading_title: "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 22:57:44"
+last_modified_at: "2026-12-26 00:18:58"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -375,10 +375,16 @@ header:
 image: /assets/images/social-preview-social-9295e0e24b.jpg
 social_image_alt: 'Preview card for "UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs", with the article title in UK Electric Cars Guide 2026 branding.'
 social_card_layout: image
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  role: home
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-index" data-home-public-intro>
 <div class="home-structure-intro-copy">
-<p class="home-structure-intro-kicker">Guide</p>
+<p class="home-structure-intro-kicker">Consumer guide</p>
 <h1 class="home-structure-intro-title">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</h1>
 <p class="home-structure-intro-summary">An independent, evidence-led guide to buying and running an electric car in the UK in 2026: new vs used prices, home and public...</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
@@ -409,10 +415,10 @@ social_card_layout: image
 </dl>
 </section>
 
-<section class="ed-home ed-home--generic" data-editorial-home data-editorial-archetype="generic" aria-labelledby="ed-home-title">
+<section class="ed-home ed-home--consumer_research" data-editorial-home data-editorial-archetype="consumer_research" aria-labelledby="ed-home-title">
 <header class="ed-home-head">
-<h2 class="ed-home-title" id="ed-home-title">Start here</h2>
-<p class="ed-home-lede">These pages are the shortest route into the subject, ordered from the overall picture to the detail.</p>
+<h2 class="ed-home-title" id="ed-home-title">Start with the decision you are making</h2>
+<p class="ed-home-lede">These pages follow the order a buying decision is usually made in: see the options side by side, weigh the trade-offs, check what to look for, then confirm the details that apply to you.</p>
 </header>
 <ol class="ed-home-route">
 <li class="ed-home-step">
@@ -421,8 +427,8 @@ social_card_layout: image
 <img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da-Illustration-1-dark.svg' | relative_url }}" alt="In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}">UK electric cars in 2026 new vs used charging at h</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</a></h3>
 <p class="ed-home-card-summary">In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an off-peak tariff.</p>
 </div>
 </article>
@@ -433,8 +439,8 @@ social_card_layout: image
 <img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0-Illustration-1-dark.svg' | relative_url }}" alt="An FAQ page for UK drivers that answers the most common questions and corrects myths about electric cars, costs, charging…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/faq-and-myths/' | relative_url }}">FAQ and myths</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/faq-and-myths/' | relative_url }}">Electric cars in the UK in 2026: common questions and myths</a></h3>
 <p class="ed-home-card-summary">An FAQ page for UK drivers that answers the most common questions and corrects myths about electric cars, costs, charging, grants, battery life and resale in 2026, with a page-level decision summary.</p>
 </div>
 </article>
@@ -445,8 +451,8 @@ social_card_layout: image
 <img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d-Illustration-1-dark.svg' | relative_url }}" alt="A sources page for UK drivers that lists the official datasets, regulations, reports and independent sources behind this…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/sources-and-verification/' | relative_url }}">Sources and verification</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/sources-and-verification/' | relative_url }}">Sources, official data and how to verify claims</a></h3>
 <p class="ed-home-card-summary">A sources page for UK drivers that lists the official datasets, regulations, reports and independent sources behind this guide, including GOV.UK, DVLA, DVSA, OZEV, HMRC, Ofgem, the Department for Transport, Zapmap, SMMT and the Energy…</p>
 </div>
 </article>
@@ -457,7 +463,7 @@ social_card_layout: image
 <img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257-Illustration-1-dark.svg' | relative_url }}" alt="A glossary page for UK drivers that defines the key electric car terms, units, standards and certifications in plain English." loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
 <h3 class="ed-home-card-title"><a href="{{ '/electric-car-glossary-key-terms-units/' | relative_url }}">Electric car glossary: key terms, units and standards</a></h3>
 <p class="ed-home-card-summary">A glossary page for UK drivers that defines the key electric car terms, units, standards and certifications in plain English.</p>
 </div>
@@ -469,8 +475,8 @@ social_card_layout: image
 <img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089-Illustration-1-dark.svg' | relative_url }}" alt="A decision guide for UK drivers that gives a clear recommendation by driver type (low-mileage driver, high-mileage…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/which-driver-are-you/' | relative_url }}">Which driver are you?</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/which-driver-are-you/' | relative_url }}">Which electric car and charging setup suits your driving? Recommendations by driver type</a></h3>
 <p class="ed-home-card-summary">A decision guide for UK drivers that gives a clear recommendation by driver type (low-mileage driver, high-mileage commuter, driver with no off-street parking, company-car or salary-sacrifice driver, family with children) on new vs used…</p>
 </div>
 </article>
@@ -482,7 +488,7 @@ social_card_layout: image
 <section id="home-full-index" class="home-mode-panel is-active home-adaptive-secondary" data-home-mode-panel="vertical" data-home-mode-label="Vertical">
 <section id="home-vertical-view" class="home-hierarchy-band home-vertical-shell" data-home-vertical-map aria-labelledby="home-vertical-heading" data-home-vertical-l1-count="13" data-home-vertical-top-count="1">
 <div class="home-hierarchy-band-head">
-<h2 class="home-band-heading" id="home-vertical-heading">Every page in this guide</h2>
+<h2 class="home-band-heading" id="home-vertical-heading">Explore the guide</h2>
 </div>
 <div class="home-vertical-tree" data-home-vertical-tree>
 <div class="home-vertical-node is-expanded is-locked-open" data-depth="1" data-level="1" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da" data-semantic-level="root" data-home-vertical-locked-open="true" id="topic-vertical-uk-electric-cars-in-2026-new-vs-us-a554da">
@@ -491,7 +497,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-root" data-depth="1" data-level="1" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da" data-node-kind="root" data-semantic-level="root">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" title="UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da-Illustration-1-dark.svg' | relative_url }}" alt="In 2026, the cheapest way to run an electric car in the UK is usually to buy used or nearly new and charge it at home on an off-peak tariff." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">UK Electric Cars Guide 2026</span>
@@ -512,7 +518,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-glossary-407257" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'electric-car-glossary-key-terms-units/' | relative_url }}" title="Electric car glossary: key terms, units and standards | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_glossary_407257-Illustration-1-dark.svg' | relative_url }}" alt="A glossary page for UK drivers that defines the key electric car terms, units, standards and certifications in plain English." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Electric car glossary: key terms, units...</span>
@@ -532,7 +538,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-faq-e75bc0" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'faq-and-myths/' | relative_url }}" title="Electric cars in the UK in 2026: common questions and myths | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_faq_e75bc0-Illustration-1-dark.svg' | relative_url }}" alt="An FAQ page for UK drivers that answers the most common questions and corrects myths about electric cars, costs, charging, grants, battery life..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">FAQ and myths</span>
@@ -552,7 +558,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-grants-tax-and-salary-sacrifice-1730ef" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'grants-tax-and-salary-sacrifice-savings/' | relative_url }}" title="Grants, tax and salary sacrifice savings for electric cars in the UK in 2026 | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef-Illustration-1-dark.svg' | relative_url }}" alt="An explainer page for UK drivers that answers which grants, tax breaks and salary-sacrifice savings are available for electric cars in 2026,..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Grants, tax and salary sacrifice</span>
@@ -572,7 +578,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-home-charging-costs-and-tariffs-86e276" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'home-charging-costs-and-the-cheapest/' | relative_url }}" title="Home charging costs and the cheapest tariffs for electric cars in the UK in 2026 | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276-Illustration-1-dark.svg' | relative_url }}" alt="An explainer page for UK electric car owners that answers how much home charging costs in 2026, which off-peak EV tariffs are cheapest, what a home..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Home charging and tariffs</span>
@@ -592,7 +598,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-how-electric-cars-work-c04d76" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'how-electric-cars-work-and-what-a-uk/' | relative_url }}" title="How electric cars work and what a UK driver can expect in 2026 | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_cars_work_c04d76-Illustration-1-dark.svg' | relative_url }}" alt="An explainer page for UK drivers that explains how a battery electric car works, what range, battery sizes and charging speeds a typical driver can..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">How electric cars work and what a UK driver can...</span>
@@ -612,7 +618,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-new-electric-car-prices-2026-d22401" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'new-ev-prices-2026/' | relative_url }}" title="New electric car prices and deals in the UK in 2026 | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401-Illustration-1-dark.svg' | relative_url }}" alt="An explainer page for UK buyers that answers what new electric cars cost in 2026 by segment, what grants, VAT treatment and discounts apply..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">New EV prices 2026</span>
@@ -632,7 +638,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-new-vs-used-electric-car-0d9d1c" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'new-vs-used-electric-car/' | relative_url }}" title="New vs used electric car: which is cheaper and which suits you? | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_new_vs_used_electric_car_0d9d1c-Illustration-1-dark.svg' | relative_url }}" alt="A comparison page for UK buyers that compares buying a new electric car, a used electric car, a new EV on PCP and leasing on purchase price,..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">New vs used</span>
@@ -652,7 +658,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-public-charging-costs-2026-3a2948" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'public-charging-costs-on-the-road/' | relative_url }}" title="Public charging costs on the road in 2026: rapid, ultra rapid and destination charging | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_public_charging_costs_2026_3a2948-Illustration-1-dark.svg' | relative_url }}" alt="An explainer page for UK electric car drivers that answers what public charging costs in 2026 for slow, fast, rapid and ultra-rapid chargers, how..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Public charging costs</span>
@@ -672,7 +678,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-sources-bce16d" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'sources-and-verification/' | relative_url }}" title="Sources, official data and how to verify claims | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d-Illustration-1-dark.svg' | relative_url }}" alt="A sources page for UK drivers that lists the official datasets, regulations, reports and independent sources behind this guide, including GOV.UK,..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Sources and verification</span>
@@ -692,7 +698,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-the-big-picture-how-uk-electric-ca-f643be" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'the-big-picture-how-uk-electric-cars/' | relative_url }}" title="The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_the_big_picture_how_uk_electric_ca_f643be-Illustration-1-dark.svg' | relative_url }}" alt="A section overview page for UK drivers and households considering buying or running an electric car in 2026 — private buyers, commuters, families..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">The big picture</span>
@@ -712,7 +718,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-total-running-costs-2026-4b07ac" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'total-running-costs-of-an-electric-car/' | relative_url }}" title="Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_total_running_costs_2026_4b07ac-Illustration-1-dark.svg' | relative_url }}" alt="An explainer page for UK drivers that answers what an electric car costs to run per year and per mile in 2026, including charging, insurance,..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Total running costs of an electric car in the UK...</span>
@@ -732,7 +738,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-used-electric-car-prices-and-batte-e5d92a" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'used-ev-prices-and-battery-health/' | relative_url }}" title="Used electric car prices, battery health and how to buy safely in 2026 | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_car_prices_and_batte_e5d92a-Illustration-1-dark.svg' | relative_url }}" alt="An explainer page for UK buyers that answers what used electric cars cost in 2026 by age and budget, how to check battery state of health (SoH),..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Used EV prices and battery health</span>
@@ -752,7 +758,7 @@ social_card_layout: image
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-uk-electric-cars-in-2026-new-vs-us-a554da-which-driver-are-you-372089" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'which-driver-are-you/' | relative_url }}" title="Which electric car and charging setup suits your driving? Recommendations by driver type | UK Electric Cars Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are_you_372089-Illustration-1-dark.svg' | relative_url }}" alt="A decision guide for UK drivers that gives a clear recommendation by driver type (low-mileage driver, high-mileage commuter, driver with no..." loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Which driver are you?</span>

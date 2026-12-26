@@ -543,7 +543,9 @@ image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_which_driver_are
 share_hook: Recommended setups by driver type
 social_card_layout: image
 social_image_alt: Preview card for "Which electric car and charging setup suits your driving? Recommendations by driver type", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - Can you charge where you park? A driveway or garage makes a home wallbox possible. Without one, map on-street, workplace and destination charging before choosing a car.
   - How many miles do you cover, and what is your longest regular trip? Low mileage favours a smaller battery and a cheaper used car; high mileage favours range, charging speed and a reliable home routine.
@@ -565,6 +567,21 @@ decision_summary:
   - Without off-street parking, the Energy Saving Trust points drivers to public on-street chargepoints near home [2].
   - Government guidance helps councils develop policies for safe cross-pavement charging solutions, but permission is local, not automatic [3].
   - There were 126,140 public charge points at the end of October 2026, including 30,060 rapid or ultra-rapid points [4].
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: charging access picks the setup'
+    href: '#the-short-answer-charging-access-picks-the-setup'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -586,11 +603,11 @@ For most UK drivers in 2026, the right electric car follows from the right charg
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Electric cars in the UK in 2026: common questions and myths</span></a></li>
 <li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>
@@ -859,19 +876,19 @@ These recommendations are derived from charging access, network data, charger co
 
 ## Endnotes {#endnotes}
 
-1. <a id="endnote-1"></a> "Electric car charging at home." Which?. [https://www.which.co.uk/reviews/new-and-used-cars/article/electric-car-charging-guide/electric-car-charging-at-home-aPmMW7E7bVCn](https://www.which.co.uk/reviews/new-and-used-cars/article/electric-car-charging-guide/electric-car-charging-at-home-aPmMW7E7bVCn). Published 2021. Accessed December 25, 2026.
-2. <a id="endnote-2"></a> "Charging electric vehicles." Energy Saving Trust. [https://energysavingtrust.org.uk/advice/charging-electric-vehicles/](https://energysavingtrust.org.uk/advice/charging-electric-vehicles/). Published 2020. Accessed December 25, 2026.
-3. <a id="endnote-3"></a> "Cross-pavement solutions for charging electric vehicles." GOV.UK. [https://www.gov.uk/government/publications/cross-pavement-solutions-for-charging-electric-vehicles/cross-pavement-solutions-for-charging-electric-vehicles](https://www.gov.uk/government/publications/cross-pavement-solutions-for-charging-electric-vehicles/cross-pavement-solutions-for-charging-electric-vehicles). Published 2024. Accessed December 25, 2026.
-4. <a id="endnote-4"></a> "The UK EV Charging Network: A Complete Guide for 2026." EV Guide. Published 2026. [https://evguide.uk/guides/uk-charging-network](https://evguide.uk/guides/uk-charging-network). Published 2026. Accessed December 25, 2026.
-5. <a id="endnote-5"></a> "EV Car Finder: Find the Right Electric Car for You." EV Compared. [https://www.evcompared.co.uk/cars/](https://www.evcompared.co.uk/cars/). Published 2026. Accessed December 25, 2026.
-6. <a id="endnote-6"></a> "How to Choose an EV Charger for Your Car Model." BestChargers. Published 2026. [https://www.bestchargers.co.uk/do-all-ev-chargers-work-with-all-cars/](https://www.bestchargers.co.uk/do-all-ev-chargers-work-with-all-cars/). Published 2025. Accessed December 25, 2026.
-7. <a id="endnote-7"></a> "What EV Charger Do I Need? Home, Workplace and Portable EV Charging." ITS. Published 2026. [https://hub.its.co.uk/buying-guides/what-ev-charger-do-i-need-home-workplace-and-portable-ev-charging-guide/](https://hub.its.co.uk/buying-guides/what-ev-charger-do-i-need-home-workplace-and-portable-ev-charging-guide/). Published 2026. Accessed December 25, 2026.
-8. <a id="endnote-8"></a> "Electric Cars - A Definitive Owner/Buyer Guide." RAC Drive. [https://www.rac.co.uk/drive/electric-cars/choosing/buyers-guide/](https://www.rac.co.uk/drive/electric-cars/choosing/buyers-guide/). Published 2026. Accessed December 25, 2026.
-9. <a id="endnote-9"></a> "Electric Vehicle Charging Infrastructure Analysis." Worcester Polytechnic Institute. Published 2020. [https://digital.wpi.edu/concern/student\_works/db78tf38p?locale=en](https://digital.wpi.edu/concern/student_works/db78tf38p?locale=en). Published 2020. Accessed December 25, 2026.
-10. <a id="endnote-10"></a> "Optimal scheduling for charging electric vehicles with fixed setup costs." University of Louisville. Published 2015. [https://ir.library.louisville.edu/etd/1607/](https://ir.library.louisville.edu/etd/1607/). Accessed December 25, 2026.
-11. <a id="endnote-11"></a> "Electric Cars for Balancing Variable Power on Gotland." Lund University. Published 2019. [https://lup.lub.lu.se/student-papers/search/publication/8974353](https://lup.lub.lu.se/student-papers/search/publication/8974353). Accessed December 25, 2026.
-12. <a id="endnote-12"></a> "Big rise in electric vehicle charging cable thefts." BBC News. Published 2025. [https://www.bbc.co.uk/news/articles/cq5zp064948o](https://www.bbc.co.uk/news/articles/cq5zp064948o). Published 2025. Accessed December 25, 2026.
-13. <a id="endnote-13"></a> "Electric Car Charger Installation: Everything You Need to Know in 2026." EV Power Point. [https://evpp.co.uk/electric-car-charger-installation-guide-2026/](https://evpp.co.uk/electric-car-charger-installation-guide-2026/). Published 2026. Accessed December 25, 2026.
+1. <a id="endnote-1"></a> "Electric car charging at home." Which?. [https://www.which.co.uk/reviews/new-and-used-cars/article/electric-car-charging-guide/electric-car-charging-at-home-aPmMW7E7bVCn](https://www.which.co.uk/reviews/new-and-used-cars/article/electric-car-charging-guide/electric-car-charging-at-home-aPmMW7E7bVCn). Published 2021. Accessed December 26, 2026.
+2. <a id="endnote-2"></a> "Charging electric vehicles." Energy Saving Trust. [https://energysavingtrust.org.uk/advice/charging-electric-vehicles/](https://energysavingtrust.org.uk/advice/charging-electric-vehicles/). Published 2020. Accessed December 26, 2026.
+3. <a id="endnote-3"></a> "Cross-pavement solutions for charging electric vehicles." GOV.UK. [https://www.gov.uk/government/publications/cross-pavement-solutions-for-charging-electric-vehicles/cross-pavement-solutions-for-charging-electric-vehicles](https://www.gov.uk/government/publications/cross-pavement-solutions-for-charging-electric-vehicles/cross-pavement-solutions-for-charging-electric-vehicles). Published 2024. Accessed December 26, 2026.
+4. <a id="endnote-4"></a> "The UK EV Charging Network: A Complete Guide for 2026." EV Guide. Published 2026. [https://evguide.uk/guides/uk-charging-network](https://evguide.uk/guides/uk-charging-network). Published 2026. Accessed December 26, 2026.
+5. <a id="endnote-5"></a> "EV Car Finder: Find the Right Electric Car for You." EV Compared. [https://www.evcompared.co.uk/cars/](https://www.evcompared.co.uk/cars/). Published 2026. Accessed December 26, 2026.
+6. <a id="endnote-6"></a> "How to Choose an EV Charger for Your Car Model." BestChargers. Published 2026. [https://www.bestchargers.co.uk/do-all-ev-chargers-work-with-all-cars/](https://www.bestchargers.co.uk/do-all-ev-chargers-work-with-all-cars/). Published 2025. Accessed December 26, 2026.
+7. <a id="endnote-7"></a> "What EV Charger Do I Need? Home, Workplace and Portable EV Charging." ITS. Published 2026. [https://hub.its.co.uk/buying-guides/what-ev-charger-do-i-need-home-workplace-and-portable-ev-charging-guide/](https://hub.its.co.uk/buying-guides/what-ev-charger-do-i-need-home-workplace-and-portable-ev-charging-guide/). Published 2026. Accessed December 26, 2026.
+8. <a id="endnote-8"></a> "Electric Cars - A Definitive Owner/Buyer Guide." RAC Drive. [https://www.rac.co.uk/drive/electric-cars/choosing/buyers-guide/](https://www.rac.co.uk/drive/electric-cars/choosing/buyers-guide/). Published 2026. Accessed December 26, 2026.
+9. <a id="endnote-9"></a> "Electric Vehicle Charging Infrastructure Analysis." Worcester Polytechnic Institute. Published 2020. [https://digital.wpi.edu/concern/student\_works/db78tf38p?locale=en](https://digital.wpi.edu/concern/student_works/db78tf38p?locale=en). Published 2020. Accessed December 26, 2026.
+10. <a id="endnote-10"></a> "Optimal scheduling for charging electric vehicles with fixed setup costs." University of Louisville. Published 2015. [https://ir.library.louisville.edu/etd/1607/](https://ir.library.louisville.edu/etd/1607/). Accessed December 26, 2026.
+11. <a id="endnote-11"></a> "Electric Cars for Balancing Variable Power on Gotland." Lund University. Published 2019. [https://lup.lub.lu.se/student-papers/search/publication/8974353](https://lup.lub.lu.se/student-papers/search/publication/8974353). Accessed December 26, 2026.
+12. <a id="endnote-12"></a> "Big rise in electric vehicle charging cable thefts." BBC News. Published 2025. [https://www.bbc.co.uk/news/articles/cq5zp064948o](https://www.bbc.co.uk/news/articles/cq5zp064948o). Published 2025. Accessed December 26, 2026.
+13. <a id="endnote-13"></a> "Electric Car Charger Installation: Everything You Need to Know in 2026." EV Power Point. [https://evpp.co.uk/electric-car-charger-installation-guide-2026/](https://evpp.co.uk/electric-car-charger-installation-guide-2026/). Published 2026. Accessed December 26, 2026.
 14. <a id="endnote-14"></a> Electric vehicle charging infrastructure statistics: 1 October 2026. GOV.UK. Published 2026. [https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026](https://www.gov.uk/government/statistics/electric-vehicle-charging-infrastructure-statistics-1-october-2026). Accessed 25 December 2026.
 15. <a id="endnote-15"></a> Workplace Charging Scheme: guidance for installers. GOV.UK. Published 2021. [https://www.gov.uk/guidance/workplace-charging-scheme-guidance-for-installers](https://www.gov.uk/guidance/workplace-charging-scheme-guidance-for-installers). Accessed 25 December 2026.
 16. <a id="endnote-16"></a> Electric vehicle chargepoint grants. GOV.UK. Published 2025. [https://www.gov.uk/guidance/electric-vehicle-chargepoint-grants](https://www.gov.uk/guidance/electric-vehicle-chargepoint-grants). Accessed 25 December 2026.

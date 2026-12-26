@@ -28,13 +28,13 @@
    "id": "/home-charging-costs-and-the-cheapest/",
    "label": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026",
    "kind": "page",
-   "words": 2138
+   "words": 2153
   },
   {
    "id": "/how-electric-cars-work-and-what-a-uk/",
    "label": "How electric cars work and what a UK driver can expect in 2026",
    "kind": "page",
-   "words": 1487
+   "words": 1484
   },
   {
    "id": "/new-ev-prices-2026/",
@@ -52,7 +52,7 @@
    "id": "/public-charging-costs-on-the-road/",
    "label": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging",
    "kind": "page",
-   "words": 1591
+   "words": 1605
   },
   {
    "id": "/sources-and-verification/",
@@ -64,7 +64,7 @@
    "id": "/the-big-picture-how-uk-electric-cars/",
    "label": "The big picture: how UK electric cars in 2026: new vs used, charging at home and on the road, and total running costs fits together",
    "kind": "page",
-   "words": 1831
+   "words": 1820
   },
   {
    "id": "/total-running-costs-of-an-electric-car/",
@@ -1358,27 +1358,62 @@
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://energybilltoolkit.co.uk/guides/electric-vehicle-charger-costs-home-vs-garage-vs-driveway/",
+   "target": "https://octopus.energy/smart/intelligent-octopus-go/",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evcablehub.co.uk/blogs/journal/ev-tariff-index",
+   "target": "https://www.eonnext.com/electric-vehicles",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evtariff.co.uk/blog/best-ev-tariffs-uk-2026/",
+   "target": "https://www.zapmap.com/ev-stats/charging-price-index",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://www.loveelectric.cars/blog/best-ev-tariff-uk",
+   "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://energybilltoolkit.co.uk/guides/electric-vehicle-charger-costs-home-vs-garage-vs-driveway/",
+   "target": "https://octopus.energy/smart/intelligent-octopus-go/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.eonnext.com/electric-vehicles",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.edfenergy.com/electric-cars/tariffs",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://octopus.energy/smart/intelligent-octopus-go/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.eonnext.com/electric-vehicles",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.zapmap.com/ev-stats/charging-price-index",
    "kind": "cites"
   },
   {
@@ -1388,27 +1423,27 @@
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://www.loveelectric.cars/blog/best-ev-tariff-uk",
+   "target": "https://octopus.energy/smart/intelligent-octopus-go/",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evcablehub.co.uk/blogs/journal/ev-tariff-index",
+   "target": "https://www.eonnext.com/electric-vehicles",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evtariff.co.uk/blog/best-ev-tariffs-uk-2026/",
+   "target": "https://www.edfenergy.com/electric-cars/tariffs",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
    "target": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-explained",
-   "kind": "cites"
-  },
-  {
-   "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://www.ofgem.gov.uk/energy-price-cap",
    "kind": "cites"
   },
   {
@@ -1428,7 +1463,17 @@
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evcablehub.co.uk/blogs/journal/ev-tariff-index",
+   "target": "https://octopus.energy/smart/intelligent-octopus-go/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.eonnext.com/electric-vehicles",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.edfenergy.com/electric-cars/tariffs",
    "kind": "cites"
   },
   {
@@ -1443,42 +1488,12 @@
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://www.loveelectric.cars/blog/best-ev-tariff-uk",
-   "kind": "cites"
-  },
-  {
-   "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evcablehub.co.uk/blogs/journal/ev-tariff-index",
-   "kind": "cites"
-  },
-  {
-   "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evtariff.co.uk/blog/best-ev-tariffs-uk-2026/",
-   "kind": "cites"
-  },
-  {
-   "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://www.ukhomeenergy.co.uk/guides/best-ev-tariff-uk/",
+   "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
    "target": "https://www.edfenergy.com/electric-cars/tariffs",
-   "kind": "cites"
-  },
-  {
-   "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://www.ukhomeenergy.co.uk/guides/best-ev-tariff-uk/",
-   "kind": "cites"
-  },
-  {
-   "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evcablehub.co.uk/blogs/journal/ev-tariff-index",
-   "kind": "cites"
-  },
-  {
-   "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evtariff.co.uk/blog/best-ev-tariffs-uk-2026/",
    "kind": "cites"
   },
   {
@@ -1493,32 +1508,27 @@
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evcablehub.co.uk/blogs/journal/ev-tariff-index",
+   "target": "https://octopus.energy/smart/intelligent-octopus-go/",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://www.ukhomeenergy.co.uk/guides/best-ev-tariff-uk/",
+   "target": "https://www.eonnext.com/electric-vehicles",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://energybilltoolkit.co.uk/guides/electric-vehicle-charger-costs-home-vs-garage-vs-driveway/",
+   "target": "https://www.edfenergy.com/electric-cars/tariffs",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://energybilltoolkit.co.uk/guides/electric-vehicle-charger-costs-home-vs-garage-vs-driveway/",
+   "target": "https://octopus.energy/smart/intelligent-octopus-go/",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://energybilltoolkit.co.uk/guides/electric-vehicle-charger-costs-home-vs-garage-vs-driveway/",
-   "kind": "cites"
-  },
-  {
-   "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://energybilltoolkit.co.uk/guides/electric-vehicle-charger-costs-home-vs-garage-vs-driveway/",
+   "target": "https://www.eonnext.com/electric-vehicles",
    "kind": "cites"
   },
   {
@@ -1533,7 +1543,32 @@
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://energybilltoolkit.co.uk/guides/electric-vehicle-charger-costs-home-vs-garage-vs-driveway/",
+   "target": "https://www.zapmap.com/ev-stats/charging-price-index",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://energysavingtrust.org.uk/advice/smart-charging-electric-vehicles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.gov.uk/guidance/electric-vehicle-chargepoint-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.gov.uk/electric-vehicle-chargepoint-grant-household",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.zapmap.com/ev-stats/charging-price-index",
    "kind": "cites"
   },
   {
@@ -1543,32 +1578,67 @@
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://www.ukhomeenergy.co.uk/guides/best-ev-tariff-uk/",
+   "target": "https://octopus.energy/smart/intelligent-octopus-go/",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evcablehub.co.uk/blogs/journal/ev-tariff-index",
+   "target": "https://www.eonnext.com/electric-vehicles",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://energybilltoolkit.co.uk/guides/electric-vehicle-charger-costs-home-vs-garage-vs-driveway/",
+   "target": "https://www.edfenergy.com/electric-cars/tariffs",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evcablehub.co.uk/blogs/journal/ev-tariff-index",
+   "target": "https://octopus.energy/smart/intelligent-octopus-go/",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://evtariff.co.uk/blog/best-ev-tariffs-uk-2026/",
+   "target": "https://www.eonnext.com/electric-vehicles",
    "kind": "cites"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "https://www.loveelectric.cars/blog/best-ev-tariff-uk",
+   "target": "https://www.edfenergy.com/electric-cars/tariffs",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://energysavingtrust.org.uk/advice/smart-charging-electric-vehicles/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.gov.uk/guidance/electric-vehicle-chargepoint-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.gov.uk/electric-vehicle-chargepoint-grant-household",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://octopus.energy/smart/intelligent-octopus-go/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.eonnext.com/electric-vehicles",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "https://www.edfenergy.com/electric-cars/tariffs",
    "kind": "cites"
   },
   {
@@ -2208,12 +2278,7 @@
   },
   {
    "source": "/public-charging-costs-on-the-road/",
-   "target": "https://evcablehub.co.uk/blogs/journal/ev-charging-cost-comparison",
-   "kind": "cites"
-  },
-  {
-   "source": "/public-charging-costs-on-the-road/",
-   "target": "https://evcablehub.co.uk/blogs/journal/ev-charging-cost-comparison",
+   "target": "https://www.zapmap.com/ev-stats/charging-price-index",
    "kind": "cites"
   },
   {
@@ -2333,7 +2398,7 @@
   },
   {
    "source": "/public-charging-costs-on-the-road/",
-   "target": "https://evcablehub.co.uk/blogs/journal/ev-charging-cost-comparison",
+   "target": "https://www.zapmap.com/ev-stats/charging-price-index",
    "kind": "cites"
   },
   {
@@ -2918,7 +2983,7 @@
   },
   {
    "source": "/the-big-picture-how-uk-electric-cars/",
-   "target": "https://evcablehub.co.uk/blogs/journal/uk-ev-market-statistics",
+   "target": "https://www.gov.uk/government/statistics/vehicle-licensing-statistics-april-to-june-2026/vehicle-licensing-statistics-april-to-june-2026",
    "kind": "cites"
   },
   {
@@ -2933,7 +2998,7 @@
   },
   {
    "source": "/the-big-picture-how-uk-electric-cars/",
-   "target": "https://evcablehub.co.uk/blogs/journal/uk-ev-market-statistics",
+   "target": "https://www.gov.uk/government/statistics/vehicle-licensing-statistics-april-to-june-2026/vehicle-licensing-statistics-april-to-june-2026",
    "kind": "cites"
   },
   {
@@ -2958,7 +3023,7 @@
   },
   {
    "source": "/the-big-picture-how-uk-electric-cars/",
-   "target": "https://evcablehub.co.uk/blogs/journal/uk-ev-market-statistics",
+   "target": "https://www.gov.uk/government/statistics/vehicle-licensing-statistics-april-to-june-2026/vehicle-licensing-statistics-april-to-june-2026",
    "kind": "cites"
   },
   {
@@ -2998,7 +3063,7 @@
   },
   {
    "source": "/the-big-picture-how-uk-electric-cars/",
-   "target": "https://evcablehub.co.uk/blogs/journal/uk-ev-market-statistics",
+   "target": "https://www.gov.uk/government/statistics/vehicle-licensing-statistics-april-to-june-2026/vehicle-licensing-statistics-april-to-june-2026",
    "kind": "cites"
   },
   {

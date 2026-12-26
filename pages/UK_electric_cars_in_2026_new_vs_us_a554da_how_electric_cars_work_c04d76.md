@@ -493,9 +493,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da
-  title: UK electric cars in 2026 new vs used charging at h
+  title: 'UK Electric Cars in 2026: New vs Used, Charging...'
   permalink: /uk-electric-cars-in-2026-new-vs-used/
-  short_title: UK electric cars in 2026 new vs used charging at h
+  short_title: 'UK Electric Cars in 2026: New vs Used, Charging...'
   heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
 toc_items:
 - level: 2
@@ -546,7 +546,9 @@ image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_how_electric_car
 share_hook: Range, battery sizes and charging speeds in 2026
 social_card_layout: image
 social_image_alt: Preview card for "How electric cars work and what a UK driver can expect in 2026", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - 'A battery electric car in 2026 is mechanically simpler than a petrol or diesel car: a high-voltage battery stores energy, power electronics feed one or more electric motors, and the car recharges by plugging in rather than refuelling.'
   - For a typical UK driver, the practical question is not whether the technology works but what range, charging speed and efficiency can be relied on.
@@ -569,12 +571,27 @@ decision_summary:
   - Rapid charging is quoted at 220kW for the Model 3, an 18-minute rapid charge for the EV6, and up to 400kW for the BMW iX3, although very few UK rapid chargers can deliver 400kW today.
   - At 4 mi/kWh, home charging at 6.5p/kWh costs about 1.6p per mile; at the 26.32p/kWh price-cap rate it costs about 6.6p per mile.
   - The average UK commute is well under 30 miles a day, so a 250-mile WLTP car can cover a week of winter commuting; longer trips and cold weather still reduce the margin.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: range is rarely the daily problem'
+    href: '#the-short-answer-range-is-rarely-the-daily-problem'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=12 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [New EV prices 2026]({{ 'new-ev-prices-2026/' | relative_url }}), [Home charging and tariffs]({{ 'home-charging-costs-and-the-cheapest/' | relative_url }}) and [Glossary]({{ 'electric-car-glossary-key-terms-units/' | relative_url }}).
+Compare with: [New EV prices 2026]({{ 'new-ev-prices-2026/' | relative_url }}), [Home charging and tariffs]({{ 'home-charging-costs-and-the-cheapest/' | relative_url }}) and [Glossary]({{ 'electric-car-glossary-key-terms-units/' | relative_url }}).
 
 
 
@@ -588,14 +605,14 @@ A battery electric car in 2026 is mechanically simpler than a petrol or diesel c
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
 <li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
+<li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
 <li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
 <li><a href="{{ '/electric-car-glossary-key-terms-units/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Electric car glossary: key terms, units and standards</span></a></li>
 <li><a href="{{ '/which-driver-are-you/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which driver are you?</span><span class="article-branch-link-heading">Which electric car and charging setup suits your driving? Recommendations by driver type</span></a></li>

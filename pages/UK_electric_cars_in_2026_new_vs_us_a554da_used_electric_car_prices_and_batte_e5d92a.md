@@ -545,7 +545,9 @@ image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_used_electric_ca
 share_hook: 'The short answer: what a used electric car costs in 2026'
 social_card_layout: image
 social_image_alt: Preview card for "Used electric car prices, battery health and how to buy safely in 2026", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - In 2026 the used electric car market stopped being a niche.
   - Used EV sales in the UK grew 67% in the second quarter of 2026 while used diesel sales fell 7.2%, and early examples of the Hyundai Ioniq 5, named Used Car of the Year in Auto Express's 2026 awards, now start at around £13,000.
@@ -568,6 +570,27 @@ decision_summary:
   - 'Age is the dominant price driver: German listing data points to roughly 12-13% per year of age, with a smaller mileage effect [6].'
   - A 10 kWh larger battery is worth about 15% more across models but only 6-9% within the same model range [6].
   - Most makers offer an 8-year/100,000-mile battery warranty that transfers, but few dealers publish SoH; MPs want standardised certification [1][3][10].
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: what a used electric car costs in 2026'
+    href: '#the-short-answer-what-a-used-electric-car-costs-in-2026'
+  - label: Used electric car prices by age and budget
+    href: '#used-electric-car-prices-by-age-and-budget'
+  - label: The battery and history checklist
+    href: '#the-battery-and-history-checklist'
+  - label: Warranties, write-offs and the paper trail
+    href: '#warranties-write-offs-and-the-paper-trail'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -588,11 +611,11 @@ The short answer is that used [electric cars in]({{ 'faq-and-myths/' | relative_
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
 <li><a href="{{ '/grants-tax-and-salary-sacrifice-savings/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants, tax and salary sacrifice</span><span class="article-branch-link-heading">Grants, tax and salary sacrifice savings for electric cars in the UK in 2026</span></a></li>
@@ -796,15 +819,15 @@ Two useful comparisons sit outside this page's scope but drive the same decision
 
 ## Endnotes {#endnotes}
 
-1. <a id="endnote-1"></a> "It's time to be clear and honest about battery health on used electric cars." Auto Express. Published 2026. [https://www.autoexpress.co.uk/opinion/368959/its-time-to-be-clear-and-honest-about-battery-health-used-electric-cars](https://www.autoexpress.co.uk/opinion/368959/its-time-to-be-clear-and-honest-about-battery-health-used-electric-cars). Published 2026. Accessed December 25, 2026.
-2. <a id="endnote-2"></a> "Are used electric cars worth it? 2026 data." Octopus EV. [https://octopusev.com/ev-hub/used-electric-cars-worth-it](https://octopusev.com/ev-hub/used-electric-cars-worth-it). Published 2026. Accessed December 25, 2026.
-3. <a id="endnote-3"></a> "Buying a Used EV UK 2026: Battery Health & Range Guide." isitagoodcar.com. [https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026](https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026). Accessed December 25, 2026.
-4. <a id="endnote-4"></a> "Used electric cars in 2026: Is it finally time to buy?" AutoTrader. [https://www.autotrader.co.uk/content/features/buying-a-used-electric-car](https://www.autotrader.co.uk/content/features/buying-a-used-electric-car). Published 2023. Accessed December 25, 2026.
-5. <a id="endnote-5"></a> "Used Car of the Year 2026 is the Hyundai Ioniq 5." Auto Express. Published 2026. [https://www.autoexpress.co.uk/hyundai/ioniq-5/370714/used-car-year-2026-hyundai-ioniq-5](https://www.autoexpress.co.uk/hyundai/ioniq-5/370714/used-car-year-2026-hyundai-ioniq-5). Published 2026. Accessed December 25, 2026.
-6. <a id="endnote-6"></a> "Prices and Resale Values of Used Battery Electric Vehicles: Evidence from Germany." World Electric Vehicle Journal (Fraunhofer Institute for Systems and Innovation Research ISI). Published 2026. [https://www.mdpi.com/2032-6653/18/1/2](https://www.mdpi.com/2032-6653/18/1/2). Published 2026. Accessed December 25, 2026.
-7. <a id="endnote-7"></a> "Buying a used electric car? These are five things you must check before handing over money." Express. Published 2026. [https://www.express.co.uk/life-style/cars/2228975/buying-used-electric-car-these](https://www.express.co.uk/life-style/cars/2228975/buying-used-electric-car-these). Published 2026. Accessed December 25, 2026.
-8. <a id="endnote-8"></a> "Used EV Battery Degradation UK 2026 \| Health Check Guide." Carsa. [https://www.carsa.co.uk/blog/used-ev-battery-degradation-health-check-uk-2026](https://www.carsa.co.uk/blog/used-ev-battery-degradation-health-check-uk-2026). Accessed December 25, 2026.
-9. <a id="endnote-9"></a> "Electric vehicle battery." Wikipedia. [https://en.wikipedia.org/wiki/Electric\_vehicle\_battery](https://en.wikipedia.org/wiki/Electric_vehicle_battery). Published 2008. Accessed December 25, 2026.
-10. <a id="endnote-10"></a> "MPs call for used EV grants, battery health certification and RV guarantees." AM-online. Published 2026. [https://www.am-online.com/news/mps-call-for-used-ev-grants-battery-health-certification-and-rv-guarantees](https://www.am-online.com/news/mps-call-for-used-ev-grants-battery-health-certification-and-rv-guarantees). Published 2026. Accessed December 25, 2026.
+1. <a id="endnote-1"></a> "It's time to be clear and honest about battery health on used electric cars." Auto Express. Published 2026. [https://www.autoexpress.co.uk/opinion/368959/its-time-to-be-clear-and-honest-about-battery-health-used-electric-cars](https://www.autoexpress.co.uk/opinion/368959/its-time-to-be-clear-and-honest-about-battery-health-used-electric-cars). Published 2026. Accessed December 26, 2026.
+2. <a id="endnote-2"></a> "Are used electric cars worth it? 2026 data." Octopus EV. [https://octopusev.com/ev-hub/used-electric-cars-worth-it](https://octopusev.com/ev-hub/used-electric-cars-worth-it). Published 2026. Accessed December 26, 2026.
+3. <a id="endnote-3"></a> "Buying a Used EV UK 2026: Battery Health & Range Guide." isitagoodcar.com. [https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026](https://isitagoodcar.com/blog/buying-used-ev-uk-battery-health-range-guide-2026). Accessed December 26, 2026.
+4. <a id="endnote-4"></a> "Used electric cars in 2026: Is it finally time to buy?" AutoTrader. [https://www.autotrader.co.uk/content/features/buying-a-used-electric-car](https://www.autotrader.co.uk/content/features/buying-a-used-electric-car). Published 2023. Accessed December 26, 2026.
+5. <a id="endnote-5"></a> "Used Car of the Year 2026 is the Hyundai Ioniq 5." Auto Express. Published 2026. [https://www.autoexpress.co.uk/hyundai/ioniq-5/370714/used-car-year-2026-hyundai-ioniq-5](https://www.autoexpress.co.uk/hyundai/ioniq-5/370714/used-car-year-2026-hyundai-ioniq-5). Published 2026. Accessed December 26, 2026.
+6. <a id="endnote-6"></a> "Prices and Resale Values of Used Battery Electric Vehicles: Evidence from Germany." World Electric Vehicle Journal (Fraunhofer Institute for Systems and Innovation Research ISI). Published 2026. [https://www.mdpi.com/2032-6653/18/1/2](https://www.mdpi.com/2032-6653/18/1/2). Published 2026. Accessed December 26, 2026.
+7. <a id="endnote-7"></a> "Buying a used electric car? These are five things you must check before handing over money." Express. Published 2026. [https://www.express.co.uk/life-style/cars/2228975/buying-used-electric-car-these](https://www.express.co.uk/life-style/cars/2228975/buying-used-electric-car-these). Published 2026. Accessed December 26, 2026.
+8. <a id="endnote-8"></a> "Used EV Battery Degradation UK 2026 \| Health Check Guide." Carsa. [https://www.carsa.co.uk/blog/used-ev-battery-degradation-health-check-uk-2026](https://www.carsa.co.uk/blog/used-ev-battery-degradation-health-check-uk-2026). Accessed December 26, 2026.
+9. <a id="endnote-9"></a> "Electric vehicle battery." Wikipedia. [https://en.wikipedia.org/wiki/Electric\_vehicle\_battery](https://en.wikipedia.org/wiki/Electric_vehicle_battery). Published 2008. Accessed December 26, 2026.
+10. <a id="endnote-10"></a> "MPs call for used EV grants, battery health certification and RV guarantees." AM-online. Published 2026. [https://www.am-online.com/news/mps-call-for-used-ev-grants-battery-health-certification-and-rv-guarantees](https://www.am-online.com/news/mps-call-for-used-ev-grants-battery-health-certification-and-rv-guarantees). Published 2026. Accessed December 26, 2026.
 11. <a id="endnote-11"></a> Getting an MOT. GOV.UK. Published 2012. [https://www.gov.uk/getting-an-mot](https://www.gov.uk/getting-an-mot). Accessed 25 December 2026.
 12. <a id="endnote-12"></a> Electric vehicles: all you need to know. Energy Saving Trust. Published 2026. [https://energysavingtrust.org.uk/advice/electric-vehicles/](https://energysavingtrust.org.uk/advice/electric-vehicles/). Accessed 25 December 2026.

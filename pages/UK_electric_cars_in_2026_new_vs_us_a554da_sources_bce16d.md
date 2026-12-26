@@ -489,9 +489,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da
-  title: UK electric cars in 2026 new vs used charging at h
+  title: 'UK Electric Cars in 2026: New vs Used, Charging...'
   permalink: /uk-electric-cars-in-2026-new-vs-used/
-  short_title: UK electric cars in 2026 new vs used charging at h
+  short_title: 'UK Electric Cars in 2026: New vs Used, Charging...'
   heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
 toc_items:
 - level: 2
@@ -542,7 +542,9 @@ image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_sources_bce16d-o
 share_hook: Independent research and consumer bodies
 social_card_layout: image
 social_image_alt: Preview card for "Sources, official data and how to verify claims", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - Name the claim precisely. "An electric car costs 1.4p a mile" is incomplete. At 6.5p/kWh and 4.2 miles per kWh, energy costs 1.55p a mile before charging losses; add roughly 10% for losses and it is about 1.7p.
   - 'Recalculate in the same units. For 10,000 miles at 4.0 miles per kWh you need 2,500 kWh: about £163 at 6.5p/kWh off-peak, about £658 at a 26.3p/kWh capped rate, and about £2,075 at 83p/kWh rapid charging.'
@@ -565,6 +567,19 @@ decision_summary:
   - 'Independent sources are strongest on practice, not entitlement: Zapmap for charging prices by speed band, CAP HPI for resale values, Geotab for fleet degradation averages, Which? for independent range tests.'
   - Most bad EV numbers come from mixing lab specifications with real-world results, mixing years, or comparing pence per mile built on different fuel and efficiency assumptions.
   - 'Some claims genuinely cannot be verified to a single number: dealer discounts, individual battery health and long-run projections should be labelled as estimates.'
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps: []
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -591,11 +606,11 @@ The first test is competence: is this the body that makes the rule, measures the
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
 <li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>

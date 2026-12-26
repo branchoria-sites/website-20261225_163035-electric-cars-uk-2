@@ -47,7 +47,7 @@ homepage_copy_policy: 'polished'
 home_layout_mode: 'vertical'
 auto_home_layout_mode: 'catalog'
 hierarchy_viz_mode: 'cluster-diagram'
-ui_bundle_version: 'build-1798239454'
+ui_bundle_version: 'build-1798244332'
 google_site_verification: ''
 phoenix_network_hub_url: ''
 phoenix_network_hub_label: ''
@@ -63,7 +63,7 @@ defaults:
       path: ""
     values:
       layout: default
-      image: '/assets/images/social-preview-social-ec13290ccd.jpg'
+      image: '/assets/images/social-preview-social-9295e0e24b.jpg'
 ui_strings:
   home: Home
   overview: Overview

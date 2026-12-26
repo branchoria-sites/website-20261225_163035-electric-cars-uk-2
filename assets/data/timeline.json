@@ -105,8 +105,8 @@
   "date": "2023",
   "text": "Consumer protection also improved: the Public Charge Point Regulations 2023, in force since 24 November 2023, require contactless payment on new public charge points of 8 kW and above and on all existing 50 kW and above chargers, a 99% reliability average across each operator's rapid network, and a free 24/7 helpline advertised at every charge point .",
   "markers": [
-   11,
-   12
+   10,
+   11
   ],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
@@ -250,7 +250,7 @@
  {
   "year": 2025,
   "date": "2025",
-  "text": "The Department for Transport\u2019s 2025 zero-emission share was 22.8%, while one market monitor put battery electric registrations at 27.4% in the first half of 2026 . These are not necessarily conflicting measurements.",
+  "text": "The Department for Transport\u2019s 2025 zero-emission share was 22.8%, and its April to June 2026 release put zero emission cars at 27.3% of all new car registrations . These are not necessarily conflicting measurements.",
   "markers": [
    4,
    6,
@@ -776,7 +776,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "For the wider context, see Electric cars in the UK in 2026: common questions and myths.",
+  "text": "For the wider context, see Electric cars in the UK in 2026: common questions and myths, and Sources, official data and how to verify claims for a related branch.",
   "markers": [],
   "page": "/home-charging-costs-and-the-cheapest/",
   "page_title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026"
@@ -792,21 +792,12 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Late in 2026, dedicated EV overnight rates clustered around 6.5p\u20136.7p/kWh, while standard capped rates were roughly 24.67p\u201326.32p/kWh depending on the date and region .",
+  "text": "Late in 2026, dedicated EV overnight rates clustered around 6.5p\u20136.66p/kWh , while the capped standard rate was 26.32p/kWh from October to December 2026 and rose to 32.69p/kWh from January 2027 .",
   "markers": [
-   2,
-   3,
-   5
-  ],
-  "page": "/home-charging-costs-and-the-cheapest/",
-  "page_title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Energy Bill Toolkit\u2019s 2026 figures put 7,000 miles of charging at about \u00a3130 on a 6.5p/kWh smart EV tariff, about \u00a3525 on the standard price cap, and about \u00a31,640 if you rely on public rapid chargers .",
-  "markers": [
-   1
+   11,
+   12,
+   13,
+   15
   ],
   "page": "/home-charging-costs-and-the-cheapest/",
   "page_title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026"
@@ -822,9 +813,12 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "In March 2026, Love Electric verified off-peak EV rates of 7.9p\u20138p/kWh against an April price cap of 24.67p/kWh, saving \u00a3400\u2013\u00a3500 a year for a typical driver .",
+  "text": "By late 2026, headline EV rates on the main suppliers\u2019 dedicated tariffs were around 6.5p\u20136.66p/kWh , against a capped standard rate of 26.32p/kWh \u2014 a gap of about 20p/kWh, or roughly \u00a3400 a year for a driver using 2,000 kWh.",
   "markers": [
-   5
+   11,
+   12,
+   13,
+   15
   ],
   "page": "/home-charging-costs-and-the-cheapest/",
   "page_title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026"
@@ -832,18 +826,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "By late 2026, headline EV rates had fallen to around 6.5p\u20136.7p/kWh in several comparisons .",
-  "markers": [
-   2,
-   3
-  ],
-  "page": "/home-charging-costs-and-the-cheapest/",
-  "page_title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "The standard price cap itself moved during 2026, and sources quote different figures depending on when they checked.",
+  "text": "The standard price cap itself moved during 2026.",
   "markers": [],
   "page": "/home-charging-costs-and-the-cheapest/",
   "page_title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026"
@@ -851,11 +834,9 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Love Electric cites 24.67p/kWh for April 2026 , EV Cable Hub uses 25.7p in its November calculation , and EV Tariff cites 26.32p in its October comparison .",
+  "text": "Ofgem\u2019s cap sets a maximum unit rate that varies by region and payment method: the average Direct Debit electricity rate was 26.32p/kWh from 1 October to 31 December 2026 and 32.69p/kWh from 1 January to 31 March 2027 .",
   "markers": [
-   2,
-   3,
-   5
+   15
   ],
   "page": "/home-charging-costs-and-the-cheapest/",
   "page_title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026"
@@ -863,19 +844,12 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Illustrative annual charging costs use Energy Bill Toolkit's 2026 figures for 7,000 miles: \u00a3130 at 6.5p/kWh, \u00a3525 on the standard price cap and \u00a31,640 on public rapid charging.",
-  "markers": [],
-  "page": "/home-charging-costs-and-the-cheapest/",
-  "page_title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "Rates changed repeatedly during 2026, from around 7.9p\u20138p in March to around 6.5p\u20136.7p late in the year .",
+  "text": "Rates change frequently: the capped standard rate rose from 26.32p/kWh in October\u2013December 2026 to 32.69p/kWh from January 2027 , while the main EV tariffs headline around 6.5p\u20136.66p/kWh .",
   "markers": [
-   2,
-   3,
-   5
+   11,
+   12,
+   13,
+   15
   ],
   "page": "/home-charging-costs-and-the-cheapest/",
   "page_title": "Home charging costs and the cheapest tariffs for electric cars in the UK in 2026"
@@ -883,7 +857,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Related pages in this guide: New EV prices 2026, Home charging and tariffs and Glossary.",
+  "text": "Compare with: New EV prices 2026, Home charging and tariffs and Glossary.",
   "markers": [],
   "page": "/how-electric-cars-work-and-what-a-uk/",
   "page_title": "How electric cars work and what a UK driver can expect in 2026"
@@ -1239,19 +1213,9 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "EV Cable Hub tracked 46,820 UK charging sessions in the first half of 2026 and found that overnight home charging cost 2.31p a mile, while public ultra-rapid charging cost 23.10p a mile \u2014 ten times as much .",
+  "text": "Zapmap\u2019s Price Index, based on usage data covering around 75% of UK public chargers and about three million charging sessions a month, put the weighted average pay-as-you-go price at 83p/kWh for rapid and ultra-rapid chargers in November 2026 \u2014 which it equates to about 25p a mile for an average-efficiency EV, against 16p a mile on slower standard chargers .",
   "markers": [
-   5
-  ],
-  "page": "/public-charging-costs-on-the-road/",
-  "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
- },
- {
-  "year": 2026,
-  "date": "2026",
-  "text": "The same analysis concluded that public-only charging cost 20.2% more than petrol per mile in 2026 .",
-  "markers": [
-   5
+   1
   ],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
@@ -1261,7 +1225,7 @@
   "date": "2026",
   "text": "Zapmap counted 128,430 public charge points at 49,090 locations across the UK at the end of November 2026, 10.7% more than a year earlier .",
   "markers": [
-   6
+   5
   ],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
@@ -1279,7 +1243,7 @@
   "date": "2026",
   "text": "The AA\u2019s EV Recharge report, published in January 2026, found that off-peak ultra-rapid charging fell 10% (5p/kWh) to an average 45p/kWh, putting it on par with or cheaper than all other charging speeds at off-peak times; peak ultra-rapid fell 1p/kWh, while off-peak rapid rose 3p/kWh to 58p/kWh .",
   "markers": [
-   7
+   6
   ],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
@@ -1289,7 +1253,7 @@
   "date": "2026",
   "text": "The government published its review into public charging costs alongside the Autumn Budget 2026, proposing \u201cporting\u201d where drivers could charge local public infrastructure to their home tariff, and targeted financial support for operators, with the potential to cut local public charging costs by up to 20p/kWh \u2014 or about \u00a312 for a full charge of a typical EV .",
   "markers": [
-   8
+   7
   ],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
@@ -1299,7 +1263,7 @@
   "date": "2026",
   "text": "The same review confirmed that VAT on public charging would stay at 20% rather than being cut to the 5% domestic rate, with the current rate to be enshrined in the Finance Bill 2026\u201327 .",
   "markers": [
-   8
+   7
   ],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
@@ -1317,7 +1281,7 @@
   "date": "2026",
   "text": "Zapmap counted 128,430 public charge points at the end of November 2026, up 10.7% year on year, with rapid and ultra-rapid points making up about 24% of the total .",
   "markers": [
-   6
+   5
   ],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
@@ -1327,7 +1291,7 @@
   "date": "2026",
   "text": "However, The Guardian reported that charger companies installed 5,100 public charge points in the first half of 2026, pushing the total to 121,171 \u2014 only 10% growth, well below the rates above 40% seen in 2024 and short of the pace needed for the government\u2019s 300,000-charger target by 2030 .",
   "markers": [
-   9
+   8
   ],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
@@ -1367,6 +1331,16 @@
   "date": "2026",
   "text": "For a driver relying mainly on rapid public charging, the answer in 2026 is that it is close to or above petrol on energy cost per mile.",
   "markers": [],
+  "page": "/public-charging-costs-on-the-road/",
+  "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
+ },
+ {
+  "year": 2026,
+  "date": "2026",
+  "text": "Zapmap\u2019s Price Index, based on usage data covering around 75% of UK public chargers, put the weighted average rapid and ultra-rapid price at 83p/kWh in November 2026, which it equates to about 25p a mile for an average-efficiency EV .",
+  "markers": [
+   1
+  ],
   "page": "/public-charging-costs-on-the-road/",
   "page_title": "Public charging costs on the road in 2026: rapid, ultra rapid and destination charging"
  },
@@ -1461,7 +1435,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Battery electric cars were about 1.94 million to 2.02 million of the UK car parc at the end of June 2026, roughly 5.85% of all cars on the road, while total plug-in cars including hybrids reached about 2.912 million .",
+  "text": "At the end of June 2026 the Department for Transport counted 2,017,000 licensed zero emission cars, and zero emission vehicles were 5.4% of all 42.9 million licensed vehicles .",
   "markers": [
    4,
    6
@@ -1491,7 +1465,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "By June 2026 battery electric cars were still only about 5.85% of the car parc , so the average EV owner is still not the average driver.",
+  "text": "By June 2026 zero emission vehicles were still only 5.4% of all licensed vehicles , so the average EV owner is still not the average driver.",
   "markers": [
    6
   ],
@@ -1530,7 +1504,7 @@
  {
   "year": 2026,
   "date": "2026",
-  "text": "Roughly 27% of new cars were battery electric in SMMT\u2019s January-November 2026 count, but only about 5.85% of cars on the road were battery electric at 30 June 2026 .",
+  "text": "Roughly 27% of new cars were battery electric in SMMT\u2019s January-November 2026 count, but zero emission vehicles were only 5.4% of all licensed vehicles at 30 June 2026 .",
   "markers": [
    4,
    6

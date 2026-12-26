@@ -543,7 +543,9 @@ image: /assets/images/UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_s
 share_hook: VED and Benefit in Kind in 2026 27
 social_card_layout: image
 social_image_alt: Preview card for "Grants, tax and salary sacrifice savings for electric cars in the UK in 2026", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - EV incentives in 2026 are not one grant but a stack of separate mechanisms, each aimed at a different buyer.
   - A private buyer of a new electric car can get up to £3,750 off the purchase price because the dealer applies the Electric Car Grant at the point of sale.
@@ -566,6 +568,25 @@ decision_summary:
   - Electric cars registered on or after 1 April 2025 pay £10 in their first year and £200 a year thereafter in 2026/27 [6].
   - Benefit-in-Kind on pure electric cars is 4% of P11D value in 2026/27, rising to 10% by 2030/31, though two sources still quote lower rates [1][5][7][10].
   - Salary sacrifice currently saves 21.6% to 41.3% against the gross amount sacrificed, depending on tax band [5].
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: what support is worth in 2026'
+    href: '#the-short-answer-what-support-is-worth-in-2026'
+  - label: Grants for electric cars and chargers
+    href: '#grants-for-electric-cars-and-chargers'
+  - label: 'Salary sacrifice: how the saving is actually calculated'
+    href: '#salary-sacrifice-how-the-saving-is-actually-calculated'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -584,11 +605,11 @@ EV incentives in 2026 are not one grant but a stack of separate mechanisms, each
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
 <li><a href="{{ '/which-driver-are-you/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which driver are you?</span><span class="article-branch-link-heading">Which electric car and charging setup suits your driving? Recommendations by driver type</span></a></li>
@@ -763,16 +784,16 @@ A private cash buyer of a used electric car, and a homeowner with a driveway, si
 
 ## Endnotes {#endnotes}
 
-1. <a id="endnote-1"></a> "Electric Car Grants UK 2026: £3,750 Off and £500 Chargers." Brumble. Updated 2026. [https://brumble.co.uk/guides/what-grants-are-available-for-electric-cars](https://brumble.co.uk/guides/what-grants-are-available-for-electric-cars). Published 2026. Accessed December 25, 2026.
-2. <a id="endnote-2"></a> "Salary sacrifice electric cars: what UK employers should check before signing off." Business Money magazine. Published 2026. [https://bmmagazine.co.uk/business/salary-sacrifice-electric-cars-uk-employers/](https://bmmagazine.co.uk/business/salary-sacrifice-electric-cars-uk-employers/). Published 2026. Accessed December 25, 2026.
-3. <a id="endnote-3"></a> "EV grants & incentives UK 2026/27." Cox Automotive Europe. Updated 2026. [https://www.coxautoinc.eu/ev-hub/driver-ev-hub/ev-grants-and-incentives-uk-your-guide-to-savings-2026-update/](https://www.coxautoinc.eu/ev-hub/driver-ev-hub/ev-grants-and-incentives-uk-your-guide-to-savings-2026-update/). Accessed December 25, 2026.
-4. <a id="endnote-4"></a> "Salary sacrifice strengthens position as fleet bright spot: 2026 Fleet 200 report." Fleet News. Published 2026. [https://www.fleetnews.co.uk/features/salary-sacrifice-strengthens-position-as-fleet-bright-spot-2026-fleet-200-report](https://www.fleetnews.co.uk/features/salary-sacrifice-strengthens-position-as-fleet-bright-spot-2026-fleet-200-report). Published 2026. Accessed December 25, 2026.
-5. <a id="endnote-5"></a> "Electric Car Salary Sacrifice: 9 Worked UK Examples 2026/27." The Electric Car Scheme. Published 2026. [https://www.electriccarscheme.com/blog/electric-car-salary-sacrifice-examples](https://www.electriccarscheme.com/blog/electric-car-salary-sacrifice-examples). Published 2026. Accessed December 25, 2026.
-6. <a id="endnote-6"></a> "EV Tax and Salary Sacrifice UK 2026: What You Pay." HomeChargeLab. Published 2026. [https://homechargelab.co.uk/uk/grants/ev-tax-salary-sacrifice/](https://homechargelab.co.uk/uk/grants/ev-tax-salary-sacrifice/). Published 2026. Accessed December 25, 2026.
-7. <a id="endnote-7"></a> "Electric Car Grants & Incentives UK 2026." JT Hughes. Published 2026. [https://www.jthughes.co.uk/news/electric-car-grants-and-incentives-uk-what-you-can-claim-in-2026/](https://www.jthughes.co.uk/news/electric-car-grants-and-incentives-uk-what-you-can-claim-in-2026/). Accessed December 25, 2026.
+1. <a id="endnote-1"></a> "Electric Car Grants UK 2026: £3,750 Off and £500 Chargers." Brumble. Updated 2026. [https://brumble.co.uk/guides/what-grants-are-available-for-electric-cars](https://brumble.co.uk/guides/what-grants-are-available-for-electric-cars). Published 2026. Accessed December 26, 2026.
+2. <a id="endnote-2"></a> "Salary sacrifice electric cars: what UK employers should check before signing off." Business Money magazine. Published 2026. [https://bmmagazine.co.uk/business/salary-sacrifice-electric-cars-uk-employers/](https://bmmagazine.co.uk/business/salary-sacrifice-electric-cars-uk-employers/). Published 2026. Accessed December 26, 2026.
+3. <a id="endnote-3"></a> "EV grants & incentives UK 2026/27." Cox Automotive Europe. Updated 2026. [https://www.coxautoinc.eu/ev-hub/driver-ev-hub/ev-grants-and-incentives-uk-your-guide-to-savings-2026-update/](https://www.coxautoinc.eu/ev-hub/driver-ev-hub/ev-grants-and-incentives-uk-your-guide-to-savings-2026-update/). Accessed December 26, 2026.
+4. <a id="endnote-4"></a> "Salary sacrifice strengthens position as fleet bright spot: 2026 Fleet 200 report." Fleet News. Published 2026. [https://www.fleetnews.co.uk/features/salary-sacrifice-strengthens-position-as-fleet-bright-spot-2026-fleet-200-report](https://www.fleetnews.co.uk/features/salary-sacrifice-strengthens-position-as-fleet-bright-spot-2026-fleet-200-report). Published 2026. Accessed December 26, 2026.
+5. <a id="endnote-5"></a> "Electric Car Salary Sacrifice: 9 Worked UK Examples 2026/27." The Electric Car Scheme. Published 2026. [https://www.electriccarscheme.com/blog/electric-car-salary-sacrifice-examples](https://www.electriccarscheme.com/blog/electric-car-salary-sacrifice-examples). Published 2026. Accessed December 26, 2026.
+6. <a id="endnote-6"></a> "EV Tax and Salary Sacrifice UK 2026: What You Pay." HomeChargeLab. Published 2026. [https://homechargelab.co.uk/uk/grants/ev-tax-salary-sacrifice/](https://homechargelab.co.uk/uk/grants/ev-tax-salary-sacrifice/). Published 2026. Accessed December 26, 2026.
+7. <a id="endnote-7"></a> "Electric Car Grants & Incentives UK 2026." JT Hughes. Published 2026. [https://www.jthughes.co.uk/news/electric-car-grants-and-incentives-uk-what-you-can-claim-in-2026/](https://www.jthughes.co.uk/news/electric-car-grants-and-incentives-uk-what-you-can-claim-in-2026/). Accessed December 26, 2026.
 8. <a id="endnote-8"></a> Salary sacrifice for employers. GOV.UK. [https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye](https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye). Accessed 25 December 2026.
-9. <a id="endnote-9"></a> "Electric Vehicle Salary Sacrifice Scheme: 2026 Guide." OVL Group. Published 2026. [https://www.ovl.co.uk/news/electric-vehicle-salary-sacrifice-scheme](https://www.ovl.co.uk/news/electric-vehicle-salary-sacrifice-scheme). Accessed December 25, 2026.
-10. <a id="endnote-10"></a> "Drivers give reasons for sourcing their car through salary sacrifice." Fleet News. Published 2025. [https://www.fleetnews.co.uk/news/drivers-give-reasons-for-sourcing-their-car-through-salary-sacrifice](https://www.fleetnews.co.uk/news/drivers-give-reasons-for-sourcing-their-car-through-salary-sacrifice). Published 2025. Accessed December 25, 2026.
+9. <a id="endnote-9"></a> "Electric Vehicle Salary Sacrifice Scheme: 2026 Guide." OVL Group. Published 2026. [https://www.ovl.co.uk/news/electric-vehicle-salary-sacrifice-scheme](https://www.ovl.co.uk/news/electric-vehicle-salary-sacrifice-scheme). Accessed December 26, 2026.
+10. <a id="endnote-10"></a> "Drivers give reasons for sourcing their car through salary sacrifice." Fleet News. Published 2025. [https://www.fleetnews.co.uk/news/drivers-give-reasons-for-sourcing-their-car-through-salary-sacrifice](https://www.fleetnews.co.uk/news/drivers-give-reasons-for-sourcing-their-car-through-salary-sacrifice). Published 2025. Accessed December 26, 2026.
 11. <a id="endnote-11"></a> Electric vehicle chargepoint grants. GOV.UK. Published 2025. [https://www.gov.uk/guidance/electric-vehicle-chargepoint-grants](https://www.gov.uk/guidance/electric-vehicle-chargepoint-grants). Accessed 25 December 2026.
 12. <a id="endnote-12"></a> Zero emission vehicles eligible for a grant. GOV.UK. Published 2012. [https://www.gov.uk/plug-in-car-van-grants](https://www.gov.uk/plug-in-car-van-grants). Accessed 25 December 2026.
 13. <a id="endnote-13"></a> Vehicle tax for electric, zero and low emission vehicles. GOV.UK. Published 2024. [https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles](https://www.gov.uk/guidance/vehicle-tax-for-electric-and-low-emissions-vehicles). Accessed 25 December 2026.
