@@ -1,10 +1,10 @@
 {
   "version": 10,
-  "generated_at_utc": "2026-12-26T03:43:08.007315Z",
+  "generated_at_utc": "2026-12-26T04:00:58.025645Z",
   "incremental_enabled": true,
   "files": {
     "UK_electric_cars_in_2026_new_vs_us_a554da": {
-      "fingerprint": "455656db4c398d9323ca862786357e2f6ace63d0c0924b788321852846b44432",
+      "fingerprint": "0c48079fb05b14724e97e196660fc9b749a95ccec78c8c9cf51fde218a17e298",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "UK_electric_cars_in_2026_new_vs_us_a554da",
@@ -20,7 +20,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 116,
         "dependencies": {
-          "UK_electric_cars_in_2026_new_vs_us_a554da.md": "e76b56e4f0bd51d65ef36995d8614877432fd013dd9eebf2001373d20e0c845a",
+          "UK_electric_cars_in_2026_new_vs_us_a554da.md": "61d9da2366ad8108103117092380717f0c31a6f6c96ed900b154ae17d1a0a58d",
           "UK_electric_cars_in_2026_new_vs_us_a554da.manifest.json": "2d5e47cb697f1ecb160c00bff4b9be7f8f0619ebec8fa2e691d45897b77a10b8",
           "UK_electric_cars_in_2026_new_vs_us_a554da_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "UK_electric_cars_in_2026_new_vs_us_a554da_metadata.json": "a4d397ceeda86bc1380e706f82ce2a91bfa5b3e67a0a19cc07c1db95878ccb4e",
@@ -139,16 +139,16 @@
         }
       },
       "output_page": "pages/UK_electric_cars_in_2026_new_vs_us_a554da.md",
-      "artifact_sha256": "b18e20500496cae9032fc4f767d041c9a6d728c09c0eacfefe1673252af415cb",
+      "artifact_sha256": "e41b619a7af4c20c86c05d929a2a31f4b61758871f8f65045ac7bb6cc9ab35b6",
       "quality_record": {
         "basename": "UK_electric_cars_in_2026_new_vs_us_a554da",
         "title": "UK electric cars in 2026: new vs used, charging and costs",
         "permalink": "/uk-electric-cars-in-2026-new-vs-used/",
-        "word_count": 6325,
+        "word_count": 6324,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "23ecab5b662e275392a0953cb0d8d1f121cf8a9c686702a52b6ad31d73d37c59",
-        "char_count": 87704,
-        "readability_grade": 19.355711884722897,
+        "word_count_input_sha256": "6e3ac2b61ae2ea4284ee20cc598fea0990f059ac4e21ac1335bc030ee9ad9097",
+        "char_count": 87696,
+        "readability_grade": 19.354284156564173,
         "line_count": 240,
         "heading_count": 13,
         "h2_count": 13,
@@ -203,13 +203,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 6325,
+        "commercial_word_count": 6324,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 6325
+          "raw_word_count": 6324
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -352,7 +352,7 @@
           "endnote_entry_count": 17,
           "uncited_endnote_count": 0,
           "uncited_endnote_ids": [],
-          "body_word_count": 4137,
+          "body_word_count": 4136,
           "citations_per_100_body_words": 1.692,
           "max_consecutive_cited_sentences": 3,
           "reference_block_boundary": "## Endnotes\n"
@@ -376,10 +376,10 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 7151,
+          "tokens": 7150,
           "type_token_ratio": 0.1266,
-          "prose_sentences": 223,
-          "distinct_prose_sentences": 211,
+          "prose_sentences": 222,
+          "distinct_prose_sentences": 210,
           "worst_repeated_sentence": "7    ev compared   how much does it cost to run an electric car",
           "worst_repeat_count": 10,
           "repeated_span_token_share": 0.0182,
@@ -3898,7 +3898,7 @@
     "rebuilt_pages": 14,
     "error_pages": 0,
     "removed_stale_pages": 0,
-    "removed_superseded_png_assets": 56,
+    "removed_superseded_png_assets": 57,
     "partial": false,
     "total_tracked_pages": 14,
     "other_pages": 0,

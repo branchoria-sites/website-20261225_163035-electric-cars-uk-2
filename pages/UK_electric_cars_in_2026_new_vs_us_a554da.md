@@ -754,7 +754,7 @@ The right answer depends on four variables: annual mileage, charging access, whe
 </ul>
 
 <p class="decision-card-price">New; check scheme fees, early-termination terms and whether the car is under the £37,000 grant cap.</p>
-<a class="decision-card-link" href="{{ '/grants-tax-and-salary-sacrifice-savings/' | relative_url }}">Grants, tax and salary sacrifice</a>
+<a class="decision-card-link" href="{{ '/grants-tax-and-salary-sacrifice/' | relative_url }}">Grants, tax and salary sacrifice</a>
 </article>
 
 <article class="decision-recommendation-card" data-recommendation-card>

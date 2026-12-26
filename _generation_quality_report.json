@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T03:45:51.384306Z",
+  "generated_at_utc": "2026-12-26T04:03:46.265110Z",
   "report_schema_version": 1,
   "commerce_render_census": {
     "schema_version": 1,
@@ -288,11 +288,11 @@
       "basename": "UK_electric_cars_in_2026_new_vs_us_a554da",
       "title": "UK electric cars in 2026: new vs used, charging and costs",
       "permalink": "/uk-electric-cars-in-2026-new-vs-used/",
-      "word_count": 6325,
+      "word_count": 6324,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "23ecab5b662e275392a0953cb0d8d1f121cf8a9c686702a52b6ad31d73d37c59",
-      "char_count": 87704,
-      "readability_grade": 19.355711884722897,
+      "word_count_input_sha256": "6e3ac2b61ae2ea4284ee20cc598fea0990f059ac4e21ac1335bc030ee9ad9097",
+      "char_count": 87696,
+      "readability_grade": 19.354284156564173,
       "line_count": 240,
       "heading_count": 13,
       "h2_count": 13,
@@ -347,13 +347,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 6325,
+      "commercial_word_count": 6324,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 6325
+        "raw_word_count": 6324
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -496,7 +496,7 @@
         "endnote_entry_count": 17,
         "uncited_endnote_count": 0,
         "uncited_endnote_ids": [],
-        "body_word_count": 4137,
+        "body_word_count": 4136,
         "citations_per_100_body_words": 1.692,
         "max_consecutive_cited_sentences": 3,
         "reference_block_boundary": "## Endnotes\n"
@@ -520,10 +520,10 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 7151,
+        "tokens": 7150,
         "type_token_ratio": 0.1266,
-        "prose_sentences": 223,
-        "distinct_prose_sentences": 211,
+        "prose_sentences": 222,
+        "distinct_prose_sentences": 210,
         "worst_repeated_sentence": "7    ev compared   how much does it cost to run an electric car",
         "worst_repeat_count": 10,
         "repeated_span_token_share": 0.0182,
@@ -3593,7 +3593,7 @@
   },
   "brand_coherence": {
     "schema_version": 2,
-    "generated_at": "2026-12-26T03:45:51",
+    "generated_at": "2026-12-26T04:03:46",
     "brand_name": "UK Electric Cars Guide 2026",
     "brand_tokens_searched": [
       "uk",
