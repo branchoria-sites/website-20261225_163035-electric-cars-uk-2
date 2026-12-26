@@ -489,9 +489,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da
-  title: 'UK Electric Cars in 2026: New vs Used, Charging...'
+  title: UK electric cars in 2026 new vs used charging at h
   permalink: /uk-electric-cars-in-2026-new-vs-used/
-  short_title: 'UK Electric Cars in 2026: New vs Used, Charging...'
+  short_title: UK electric cars in 2026 new vs used charging at h
   heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
 toc_items:
 - level: 2

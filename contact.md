@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of UK Electric Cars Guide 2026."
-last_modified_at: "2026-12-26 00:18:55"
+last_modified_at: "2026-12-26 01:18:14"
 structured_data_article: false
 toc_items:
   - level: 2

@@ -489,9 +489,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da
-  title: UK electric cars in 2026 new vs used charging at h
+  title: 'UK Electric Cars in 2026: New vs Used, Charging...'
   permalink: /uk-electric-cars-in-2026-new-vs-used/
-  short_title: UK electric cars in 2026 new vs used charging at h
+  short_title: 'UK Electric Cars in 2026: New vs Used, Charging...'
   heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
 toc_items:
 - level: 2
@@ -618,8 +618,8 @@ The new-versus-used question in 2026 is no longer simply about sticker price. Th
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/electric-car-glossary-key-terms-units/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Electric car glossary: key terms, units and standards</span></a></li>
 <li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
+<li><a href="{{ '/electric-car-glossary-key-terms-units/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Electric car glossary: key terms, units and standards</span></a></li>
 <li><a href="{{ '/used-ev-prices-and-battery-health/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Used EV prices and battery health</span><span class="article-branch-link-heading">Used electric car prices, battery health and how to buy safely in 2026</span></a></li>
 <li><a href="{{ '/new-ev-prices-2026/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">New EV prices 2026</span><span class="article-branch-link-heading">New electric car prices and deals in the UK in 2026</span></a></li>
 <li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>

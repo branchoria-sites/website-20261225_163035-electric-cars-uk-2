@@ -692,6 +692,7 @@ html:has(body[data-site-identity="consumer"]) {
   --brand: #7aa7ff;
   --brand-dark: #a5c4ff;
   --accent: #fdba74;
+  --on-accent: #1c1308;
   --accent-soft: #3b2410;
   --border: #3d5070;
   --surface-border: rgba(230, 237, 247, 0.28);

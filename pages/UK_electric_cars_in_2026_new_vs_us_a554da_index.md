@@ -13,8 +13,8 @@ description: 'Guide to sub-topic pages of UK electric cars in 2026 new vs used c
   at h, covering FAQ and myths, Electric car glossary: key terms, units and standards
   and Grants, tax and salary sacrifice and more.'
 breadcrumb_title: 'UK electric cars in 2026 new vs used charging at h: All Topics'
-date: '2026-12-26 00:17:00'
-last_modified_at: '2026-12-26 00:17:00'
+date: '2026-12-26 01:16:43'
+last_modified_at: '2026-12-26 01:16:43'
 media_optional: true
 layout: default
 is_topic_index: true

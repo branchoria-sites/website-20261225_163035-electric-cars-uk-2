@@ -1338,17 +1338,17 @@
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
+   "target": "/new-ev-prices-2026/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/home-charging-costs-and-the-cheapest/",
    "target": "/public-charging-costs-on-the-road/",
    "kind": "links_to"
   },
   {
    "source": "/home-charging-costs-and-the-cheapest/",
    "target": "/sources-and-verification/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/home-charging-costs-and-the-cheapest/",
-   "target": "/total-running-costs-of-an-electric-car/",
    "kind": "links_to"
   },
   {
@@ -1898,17 +1898,7 @@
   },
   {
    "source": "/new-ev-prices-2026/",
-   "target": "/electric-car-glossary-key-terms-units/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/new-ev-prices-2026/",
    "target": "/how-electric-cars-work-and-what-a-uk/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/new-ev-prices-2026/",
-   "target": "/new-vs-used-electric-car/",
    "kind": "links_to"
   },
   {
@@ -1924,6 +1914,11 @@
   {
    "source": "/new-ev-prices-2026/",
    "target": "/uk-electric-cars-in-2026-new-vs-used/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/new-ev-prices-2026/",
+   "target": "/used-ev-prices-and-battery-health/",
    "kind": "links_to"
   },
   {
@@ -2213,12 +2208,17 @@
   },
   {
    "source": "/public-charging-costs-on-the-road/",
+   "target": "/electric-car-glossary-key-terms-units/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/public-charging-costs-on-the-road/",
    "target": "/home-charging-costs-and-the-cheapest/",
    "kind": "links_to"
   },
   {
    "source": "/public-charging-costs-on-the-road/",
-   "target": "/how-electric-cars-work-and-what-a-uk/",
+   "target": "/new-vs-used-electric-car/",
    "kind": "links_to"
   },
   {
@@ -2879,6 +2879,11 @@
   {
    "source": "/the-big-picture-how-uk-electric-cars/",
    "target": "/new-vs-used-electric-car/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-big-picture-how-uk-electric-cars/",
+   "target": "/public-charging-costs-on-the-road/",
    "kind": "links_to"
   },
   {

@@ -489,9 +489,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /uk-electric-cars-in-2026-new-vs-used-charging-at-h/contents/
 up_link:
   basename: UK_electric_cars_in_2026_new_vs_us_a554da
-  title: 'UK Electric Cars in 2026: New vs Used, Charging...'
+  title: UK electric cars in 2026 new vs used charging at h
   permalink: /uk-electric-cars-in-2026-new-vs-used/
-  short_title: 'UK Electric Cars in 2026: New vs Used, Charging...'
+  short_title: UK electric cars in 2026 new vs used charging at h
   heading_title: 'UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs'
 toc_items:
 - level: 2
@@ -619,11 +619,11 @@ Charging at home remained the cheapest way to run an electric car in the UK in 2
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
-<li><a href="{{ '/public-charging-costs-on-the-road/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Public charging costs</span><span class="article-branch-link-heading">Public charging costs on the road in 2026: rapid, ultra rapid and destination charging</span></a></li>
 <li><a href="{{ '/how-electric-cars-work-and-what-a-uk/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How electric cars work and what a UK driver can expect in 2026</span></a></li>
 <li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
-<li><a href="{{ '/total-running-costs-of-an-electric-car/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Total running costs of an electric car in the UK in 2026</span><span class="article-branch-link-heading">Total running costs of an electric car in the UK in 2026: per year, per mile, insurance, depreciation and vs petrol</span></a></li>
+<li><a href="{{ '/new-ev-prices-2026/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">New EV prices 2026</span><span class="article-branch-link-heading">New electric car prices and deals in the UK in 2026</span></a></li>
+<li><a href="{{ '/uk-electric-cars-in-2026-new-vs-used/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">UK electric cars in 2026 new vs used charging at h</span><span class="article-branch-link-heading">UK Electric Cars in 2026: New vs Used, Charging and Total Running Costs</span></a></li>
+<li><a href="{{ '/public-charging-costs-on-the-road/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Public charging costs</span><span class="article-branch-link-heading">Public charging costs on the road in 2026: rapid, ultra rapid and destination charging</span></a></li>
 </ul>
 </section>
 </div>
