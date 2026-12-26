@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:35:11",
+  "generated_at": "2026-12-26T03:32:07",
   "gate": "stage4_built_site_commerce",
   "mode": "fail",
   "passed": true,
@@ -8,7 +8,7 @@
   "site_roots": [
     "D:\\Pholi2\\worktrees\\pm-ev-2026\\output\\_WORKFLOW_2026-12-25_114851\\_stage4_publish_repo_20261225_213232\\_site_local_smoke"
   ],
-  "html_pages": 23,
+  "html_pages": 26,
   "rendered_totals": {
     "amazon_book_cards": 0,
     "ebay_listing_cards": 0,

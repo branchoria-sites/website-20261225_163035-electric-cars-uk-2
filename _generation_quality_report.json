@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T03:13:30.484713Z",
+  "generated_at_utc": "2026-12-26T03:45:51.384306Z",
   "report_schema_version": 1,
   "commerce_render_census": {
     "schema_version": 1,
@@ -234,7 +234,7 @@
     "total_entity_encoded_liquid_hits": 0,
     "pages_hidden_from_navigation": 0,
     "average_word_count": 4449,
-    "median_readability_grade": 18.5882836641034,
+    "median_readability_grade": 18.54889140728334,
     "pages_with_endnotes_heading": 14,
     "pages_with_structured_content_panels": 2,
     "total_content_enhancement_panels": 0,
@@ -977,11 +977,11 @@
       "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_grants_tax_and_salary_sacrifice_1730ef",
       "title": "Grants, tax and salary sacrifice for electric cars in 2026",
       "permalink": "/grants-tax-and-salary-sacrifice/",
-      "word_count": 4979,
+      "word_count": 4977,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "b6d5fa063fe03a53df2bae184310eb7632aa651a4e0b3f58f7a61e276a180517",
-      "char_count": 65838,
-      "readability_grade": 17.67274119259371,
+      "word_count_input_sha256": "c05ecaec52870067a0c47c8bb620f1e5a33bf94fa50eef386f6072a3c6cf9109",
+      "char_count": 65829,
+      "readability_grade": 17.6718071616357,
       "line_count": 206,
       "heading_count": 9,
       "h2_count": 9,
@@ -1036,13 +1036,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 4979,
+      "commercial_word_count": 4977,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 4979
+        "raw_word_count": 4977
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1177,8 +1177,8 @@
         "uncited_endnote_ids": [
           "endnote-7"
         ],
-        "body_word_count": 3634,
-        "citations_per_100_body_words": 1.431,
+        "body_word_count": 3632,
+        "citations_per_100_body_words": 1.432,
         "max_consecutive_cited_sentences": 4,
         "reference_block_boundary": "## Endnotes\n"
       },
@@ -1201,13 +1201,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 5602,
-        "type_token_ratio": 0.1508,
+        "tokens": 5600,
+        "type_token_ratio": 0.1509,
         "prose_sentences": 175,
         "distinct_prose_sentences": 175,
-        "worst_repeated_sentence": "criterion   ask your employer for the p11d value and the bik rate for your tax year   why   bik is charged on p11d value  the rate rises to 10  by 2030 31   mus",
+        "worst_repeated_sentence": "criterion   establish the car s ved position from its registration   why   cars registered on or after 1 april 2025 pay  10 first year then  200  but older regi",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0091,
+        "repeated_span_token_share": 0.0089,
         "judged": true,
         "filler_suspect": false
       },
@@ -1218,11 +1218,11 @@
       "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_home_charging_costs_and_tariffs_86e276",
       "title": "Home charging costs and the cheapest EV tariffs in 2026",
       "permalink": "/home-charging-costs-and-the-cheapest-ev/",
-      "word_count": 5503,
+      "word_count": 5501,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "7abcd3a195dbb7df573add00df6931a0a34988e19f70a1fd9122aeef40204958",
-      "char_count": 74869,
-      "readability_grade": 14.123719123633112,
+      "word_count_input_sha256": "1561109eddb0797de328c6e3c448673d3d012aa1239ba31ff6bcf813d6a2cf38",
+      "char_count": 74845,
+      "readability_grade": 14.117444154492471,
       "line_count": 219,
       "heading_count": 9,
       "h2_count": 9,
@@ -1277,13 +1277,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 5503,
+      "commercial_word_count": 5501,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 5503
+        "raw_word_count": 5501
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1408,8 +1408,8 @@
         "endnote_entry_count": 15,
         "uncited_endnote_count": 0,
         "uncited_endnote_ids": [],
-        "body_word_count": 3880,
-        "citations_per_100_body_words": 1.469,
+        "body_word_count": 3878,
+        "citations_per_100_body_words": 1.47,
         "max_consecutive_cited_sentences": 2,
         "reference_block_boundary": "## Endnotes\n"
       },
@@ -1426,7 +1426,7 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 6127,
+        "tokens": 6125,
         "type_token_ratio": 0.1358,
         "prose_sentences": 190,
         "distinct_prose_sentences": 187,
@@ -1680,11 +1680,11 @@
       "basename": "UK_electric_cars_in_2026_new_vs_us_a554da_new_electric_car_prices_2026_d22401",
       "title": "New electric car prices and deals in the UK in 2026",
       "permalink": "/new-ev-prices-2026/",
-      "word_count": 3499,
+      "word_count": 3497,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "1072dcf01d22d352d7fb562c142266c3e62928bccef354d0551993c1f8dd3638",
-      "char_count": 42828,
-      "readability_grade": 18.14113064259161,
+      "word_count_input_sha256": "0e3a3c28ac2fa23ec5c364b375fcd074762008b073b4230bcb430c82af587958",
+      "char_count": 42813,
+      "readability_grade": 18.133816642230297,
       "line_count": 165,
       "heading_count": 7,
       "h2_count": 7,
@@ -1739,13 +1739,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 3499,
+      "commercial_word_count": 3497,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3499
+        "raw_word_count": 3497
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1874,8 +1874,8 @@
         "endnote_entry_count": 12,
         "uncited_endnote_count": 0,
         "uncited_endnote_ids": [],
-        "body_word_count": 2737,
-        "citations_per_100_body_words": 1.096,
+        "body_word_count": 2735,
+        "citations_per_100_body_words": 1.097,
         "max_consecutive_cited_sentences": 3,
         "reference_block_boundary": "## Endnotes\n"
       },
@@ -1898,13 +1898,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 3988,
-        "type_token_ratio": 0.1838,
+        "tokens": 3986,
+        "type_token_ratio": 0.1839,
         "prose_sentences": 139,
         "distinct_prose_sentences": 138,
         "worst_repeated_sentence": "criterion   confirm the exact version is on the current grant list   why   grant is version specific  the official list had 21 band 1 and 48 band 2 entries on 5",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0133,
+        "repeated_span_token_share": 0.0128,
         "judged": true,
         "filler_suspect": false
       },
@@ -2154,9 +2154,9 @@
       "permalink": "/public-charging-costs-on-the-road/",
       "word_count": 3759,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "4c503f38c4d9538757dc27617296308bb4294271d8199d45d10ade6263b0ba3f",
+      "word_count_input_sha256": "08b6d9cff8f9cd50d88a031105ad39c0b3b50cf5dbcac224c0c7c519976e4477",
       "char_count": 47020,
-      "readability_grade": 18.95657351980415,
+      "readability_grade": 18.877789006164026,
       "line_count": 163,
       "heading_count": 8,
       "h2_count": 8,
@@ -2175,7 +2175,7 @@
       "untracked_book_cards_suppressed": 0,
       "ebay_listing_card_count": 0,
       "affiliate_search_block_count": 0,
-      "conclusion_sentence_count": 69,
+      "conclusion_sentence_count": 70,
       "conclusion_repeats_introduction": false,
       "conclusion_repeats_earlier_prose": true,
       "conclusion_intro_jaccard": 0.061,
@@ -2361,9 +2361,9 @@
         }
       ],
       "citation_balance_claim_citation_coverage": {
-        "sentences_total": 164,
+        "sentences_total": 165,
         "sentences_cited": 31,
-        "uncited_sentence_count": 133,
+        "uncited_sentence_count": 134,
         "uncited_examples": [
           "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
           "Public charging in the UK in 2026 is fast, plentiful and increasingly expensive relative to charging at home.",
@@ -2374,8 +2374,8 @@
       "content_distinctiveness": {
         "tokens": 4212,
         "type_token_ratio": 0.1614,
-        "prose_sentences": 146,
-        "distinct_prose_sentences": 139,
+        "prose_sentences": 147,
+        "distinct_prose_sentences": 140,
         "worst_repeated_sentence": "updated 2026  uk ev charging price index 2026  cost per kwh",
         "worst_repeat_count": 6,
         "repeated_span_token_share": 0.0157,
@@ -3593,7 +3593,7 @@
   },
   "brand_coherence": {
     "schema_version": 2,
-    "generated_at": "2026-12-26T03:13:30",
+    "generated_at": "2026-12-26T03:45:51",
     "brand_name": "UK Electric Cars Guide 2026",
     "brand_tokens_searched": [
       "uk",
@@ -3747,7 +3747,7 @@
         "schema_version": 1,
         "kind": "stage3_branding_fallback",
         "reason": "placeholder_replaced_by_site_title",
-        "site_url_host": "branchoria-sites.github.io",
+        "site_url_host": "",
         "placeholder_brand": "Branchoria",
         "resolved_brand": "UK Electric Cars Guide 2026",
         "grants_authority": false

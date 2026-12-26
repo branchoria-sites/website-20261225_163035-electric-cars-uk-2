@@ -5,7 +5,7 @@ page_heading_title: "UK electric cars in 2026: new vs used, charging and costs"
 heading_title: "UK electric cars in 2026: new vs used, charging and costs"
 permalink: /
 home: true
-last_modified_at: "2026-12-26 03:12:21"
+last_modified_at: "2026-12-26 03:44:30"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
