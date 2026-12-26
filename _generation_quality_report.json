@@ -21,6 +21,7 @@
     "total_rendered_commerce_units": 0,
     "total_pages": 14,
     "status": "commerce_disabled",
+    "expected_commerce_units": 0,
     "cta_gate": null,
     "cta_gate_enabled": true,
     "cta_suppression_reason_counts": {}
@@ -3747,11 +3748,35 @@
         "schema_version": 1,
         "kind": "stage3_branding_fallback",
         "reason": "placeholder_replaced_by_site_title",
-        "site_url_host": "",
+        "site_url_host": "branchoria-sites.github.io",
         "placeholder_brand": "Branchoria",
         "resolved_brand": "UK Electric Cars Guide 2026",
         "grants_authority": false
       }
     ]
+  },
+  "commerce_render_census_built_site": {
+    "schema_version": 1,
+    "kind": "built_site_dom_commerce_census",
+    "render_basis": "rendered_dom",
+    "measured": true,
+    "site_roots": [
+      "D:\\Pholi2\\worktrees\\pm-ev-2026\\output\\_WORKFLOW_2026-12-25_114851\\_stage4_publish_repo_20261225_213232\\_site_local_smoke"
+    ],
+    "html_pages": 23,
+    "totals": {
+      "amazon_book_cards": 0,
+      "ebay_listing_cards": 0,
+      "affiliate_search_blocks": 0,
+      "total_rendered_commerce_units": 0
+    },
+    "pre_build_totals": {
+      "amazon_book_cards": 0,
+      "ebay_listing_cards": 0,
+      "affiliate_search_blocks": 0,
+      "total_rendered_commerce_units": 0
+    },
+    "pre_build_status": "commerce_disabled",
+    "refreshed_at_utc": "2026-12-26T01:50:15.383708Z"
   }
 }
